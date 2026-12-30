@@ -1,0 +1,23 @@
+{
+  "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf": {
+    "DocumentId": "TESLA Katalog 1",
+    "Revision": "1986",
+    "LastAccessed": "2026-12-30",
+    "Sha256": "6b99b2e11e7439096d1cea2f41afe3f0728c2b7517243b1c22588b398676388b",
+    "Bytes": 36822334
+  },
+  "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf": {
+    "DocumentId": "TESLA Katalog 5",
+    "Revision": "1989",
+    "LastAccessed": "2026-12-30",
+    "Sha256": "d9949396a102affee2ac64d31aa555b665f21bbbad514748f5a1082658dcc72c",
+    "Bytes": 49876662
+  },
+  "https://www.tvsat.com.pl/pdf/m/mhb8804_tesla.pdf": {
+    "DocumentId": "MHB 8804",
+    "Revision": "版不明",
+    "LastAccessed": "2026-12-30",
+    "Sha256": "6b6496e3b6f6697e278aa7d2bf6fedc6195ec3db8679560854be54737eae3cfa",
+    "Bytes": 1638194
+  }
+}

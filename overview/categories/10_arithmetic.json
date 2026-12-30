@@ -1,0 +1,78 @@
+[
+  {
+    "PartNumber": "MH100",
+    "LogicNumber": "MH100",
+    "Category": "10_arithmetic",
+    "Description": "Circular interpolator",
+    "Description_JP": "円弧補間演算器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "I²L",
+    "Package": "IO-19（端子数・外形要照合）",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=740",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=152",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  },
+  {
+    "PartNumber": "MH102",
+    "LogicNumber": "MH102",
+    "Category": "10_arithmetic",
+    "Description": "8 × 8 hardware multiplier with byte-wide I/O",
+    "Description_JP": "8ビット入出力の8×8ビット乗算器。74x508/516との直接交換は未確認",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "I²L",
+    "Package": "16端子（資料図。寸法未照合）",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=743",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=156",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 16
+  },
+  {
+    "PartNumber": "MH3002",
+    "LogicNumber": "MH3002",
+    "Category": "10_arithmetic",
+    "Description": "Central processing element",
+    "Description_JP": "演算処理要素",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-28",
+    "Classification": "other-family",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=127"
+    ],
+    "Pins": 28,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7001",
+    "LogicNumber": "MHB7001",
+    "Category": "10_arithmetic",
+    "Description": "Pocket calculator circuit",
+    "Description_JP": "ポケット電卓用演算・制御回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=228",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=778"
+    ]
+  }
+]

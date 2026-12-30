@@ -1,0 +1,256 @@
+[
+  {
+    "PartNumber": "MH54ALS02",
+    "LogicNumber": "74x02",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x02"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=183",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS27",
+    "LogicNumber": "74x27",
+    "Category": "03_nor_or_gates",
+    "Description": "Triple 3-input NOR gate",
+    "Description_JP": "3回路3入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x27"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH54ALS32",
+    "LogicNumber": "74x32",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input OR gate",
+    "Description_JP": "4回路2入力ORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x32"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "preliminary",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=199",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH74ALS02",
+    "LogicNumber": "74x02",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x02"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=183",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS27",
+    "LogicNumber": "74x27",
+    "Category": "03_nor_or_gates",
+    "Description": "Triple 3-input NOR gate",
+    "Description_JP": "3回路3入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x27"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74ALS32",
+    "LogicNumber": "74x32",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input OR gate",
+    "Description_JP": "4回路2入力ORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x32"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "preliminary",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=199",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MHB4001",
+    "LogicNumber": "4001",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4001"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4002",
+    "LogicNumber": "4002",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input NOR gate",
+    "Description_JP": "2回路4入力NORゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4002"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4001BC",
+    "LogicNumber": "4001",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4001"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4002BC",
+    "LogicNumber": "4002",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input NOR gate",
+    "Description_JP": "2回路4入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4002"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4001B",
+    "LogicNumber": "4001",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4001"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4002B",
+    "LogicNumber": "4002",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input NOR gate",
+    "Description_JP": "2回路4入力NORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4002"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  }
+]

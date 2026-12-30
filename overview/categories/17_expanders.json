@@ -1,0 +1,131 @@
+[
+  {
+    "PartNumber": "MH5460",
+    "LogicNumber": "74x60",
+    "Category": "17_expanders",
+    "Description": "Dual four-input expander",
+    "Description_JP": "2回路4入力エキスパンダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5460S",
+    "LogicNumber": "74x60",
+    "Category": "17_expanders",
+    "Description": "Dual four-input expander",
+    "Description_JP": "2回路4入力エキスパンダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7460",
+    "LogicNumber": "74x60",
+    "Category": "17_expanders",
+    "Description": "Dual four-input expander",
+    "Description_JP": "2回路4入力エキスパンダ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7460S",
+    "LogicNumber": "74x60",
+    "Category": "17_expanders",
+    "Description": "Dual four-input expander",
+    "Description_JP": "2回路4入力エキスパンダ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8460",
+    "LogicNumber": "74x60",
+    "Category": "17_expanders",
+    "Description": "Dual four-input expander",
+    "Description_JP": "2回路4入力エキスパンダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8460S",
+    "LogicNumber": "74x60",
+    "Category": "17_expanders",
+    "Description": "Dual four-input expander",
+    "Description_JP": "2回路4入力エキスパンダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  }
+]

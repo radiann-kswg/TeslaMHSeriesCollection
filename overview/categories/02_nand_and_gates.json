@@ -1,0 +1,2601 @@
+[
+  {
+    "PartNumber": "MH5400",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5400S",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5403",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5403S",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5410",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5410S",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5420",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5420S",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5430",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5430S",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5450",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5450S",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5451",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5451S",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5453",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5453S",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5454",
+    "LogicNumber": "74x54",
+    "Category": "02_nand_and_gates",
+    "Description": "Four-term AND-OR-invert gate",
+    "Description_JP": "4組の積を使う積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x54"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5454S",
+    "LogicNumber": "74x54",
+    "Category": "02_nand_and_gates",
+    "Description": "Four-term AND-OR-invert gate",
+    "Description_JP": "4組の積を使う積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x54"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS00",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=181",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS03",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS08",
+    "LogicNumber": "74x08",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x08"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=191",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS10",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=193",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS20",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=195",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS30",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS51",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "announcement",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH54S00",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S00S",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S03",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S03S",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S10",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S10S",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S20",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S20S",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S51",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S51S",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S64",
+    "LogicNumber": "74x64",
+    "Category": "02_nand_and_gates",
+    "Description": "4-2-3-2 AND-OR-invert gate",
+    "Description_JP": "4・2・3・2入力の積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x64"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S64S",
+    "LogicNumber": "74x64",
+    "Category": "02_nand_and_gates",
+    "Description": "4-2-3-2 AND-OR-invert gate",
+    "Description_JP": "4・2・3・2入力の積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x64"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7400",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7400S",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7403",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7403S",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7410",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7410S",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7420",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7420S",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7430",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7430S",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7450",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7450S",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7451",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7451S",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7453",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7453S",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7454",
+    "LogicNumber": "74x54",
+    "Category": "02_nand_and_gates",
+    "Description": "Four-term AND-OR-invert gate",
+    "Description_JP": "4組の積を使う積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x54"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7454S",
+    "LogicNumber": "74x54",
+    "Category": "02_nand_and_gates",
+    "Description": "Four-term AND-OR-invert gate",
+    "Description_JP": "4組の積を使う積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x54"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS00",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=181",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS03",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS08",
+    "LogicNumber": "74x08",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x08"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=191",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS10",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=193",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS20",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=195",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS30",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS51",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "announcement",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74S00",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S00S",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S03",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S03S",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S10",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S10S",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S20",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S20S",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S51",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S51S",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S64",
+    "LogicNumber": "74x64",
+    "Category": "02_nand_and_gates",
+    "Description": "4-2-3-2 AND-OR-invert gate",
+    "Description_JP": "4・2・3・2入力の積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x64"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S64S",
+    "LogicNumber": "74x64",
+    "Category": "02_nand_and_gates",
+    "Description": "4-2-3-2 AND-OR-invert gate",
+    "Description_JP": "4・2・3・2入力の積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x64"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8400",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8400S",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8403",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8403S",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8410",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8410S",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8420",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8420S",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8430",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8430S",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8450",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8450S",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8451",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8451S",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8453",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8453S",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8454",
+    "LogicNumber": "74x54",
+    "Category": "02_nand_and_gates",
+    "Description": "Four-term AND-OR-invert gate",
+    "Description_JP": "4組の積を使う積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x54"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8454S",
+    "LogicNumber": "74x54",
+    "Category": "02_nand_and_gates",
+    "Description": "Four-term AND-OR-invert gate",
+    "Description_JP": "4組の積を使う積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x54"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S00",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S00S",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S03",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S03S",
+    "LogicNumber": "74x03",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate with open-collector outputs",
+    "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S10",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S10S",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S20",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S20S",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S51",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S51S",
+    "LogicNumber": "74x51",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual AND-OR-invert gate",
+    "Description_JP": "2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x51"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S64",
+    "LogicNumber": "74x64",
+    "Category": "02_nand_and_gates",
+    "Description": "4-2-3-2 AND-OR-invert gate",
+    "Description_JP": "4・2・3・2入力の積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x64"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S64S",
+    "LogicNumber": "74x64",
+    "Category": "02_nand_and_gates",
+    "Description": "4-2-3-2 AND-OR-invert gate",
+    "Description_JP": "4・2・3・2入力の積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x64"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHA111",
+    "LogicNumber": "74x00",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  },
+  {
+    "PartNumber": "MHB111",
+    "LogicNumber": "74x10",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  },
+  {
+    "PartNumber": "MHB4011",
+    "LogicNumber": "4011",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4011"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4012",
+    "LogicNumber": "4012",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4012"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4068",
+    "LogicNumber": "4068",
+    "Category": "02_nand_and_gates",
+    "Description": "Eight-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4068"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4081",
+    "LogicNumber": "4081",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4081"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC111",
+    "LogicNumber": "74x20",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  },
+  {
+    "PartNumber": "MHC4011BC",
+    "LogicNumber": "4011",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4011"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4012BC",
+    "LogicNumber": "4012",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4012"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4068BC",
+    "LogicNumber": "4068",
+    "Category": "02_nand_and_gates",
+    "Description": "Eight-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4068"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4081BC",
+    "LogicNumber": "4081",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4081"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHD111",
+    "LogicNumber": "74x30",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  },
+  {
+    "PartNumber": "MHF111",
+    "LogicNumber": "74x50",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual expandable AND-OR-invert gate",
+    "Description_JP": "拡張入力付き2回路積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  },
+  {
+    "PartNumber": "MHF4011B",
+    "LogicNumber": "4011",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4011"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4012B",
+    "LogicNumber": "4012",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4012"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4068B",
+    "LogicNumber": "4068",
+    "Category": "02_nand_and_gates",
+    "Description": "Eight-input NAND gate",
+    "Description_JP": "8入力NANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4068"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4081B",
+    "LogicNumber": "4081",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4081"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHG111",
+    "LogicNumber": "74x53",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable AND-OR-invert gate",
+    "Description_JP": "拡張可能な積和反転ゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  }
+]

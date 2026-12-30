@@ -1,0 +1,56 @@
+"""Exercise public data and the checker as used by a standalone clone."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read(name):
+    return json.loads((ROOT / name).read_text(encoding="utf-8"))
+
+
+class CatalogTest(unittest.TestCase):
+    def test_number_families_and_original_spelling(self):
+        rows = {r["PartNumber"]: r for r in read("overview/tesla_mh_series_ic_overview.json")}
+        for part, key in [("MH74S03S", "74x03"), ("MH7403S", "74x03"),
+                          ("MH5490AS", "74x90"), ("MHF4030B", "4030"),
+                          ("MHB4032", "MHB4032"), ("MHB2102A/4", "MHB2102A/4")]:
+            self.assertEqual(rows[part]["LogicNumber"], key)
+        self.assertEqual(rows["MH102"]["CompatiblePartNumbers"], [])
+        self.assertIn("8214", rows["MH3214"]["CompatiblePartNumbers"])
+        self.assertIn("74x416", rows["MH3216"]["CompatiblePartNumbers"])
+        self.assertEqual(rows["MH74ALS257"]["Verification"], "planned")
+        self.assertNotIn("74x150", rows["MH74150"]["CompatiblePartNumbers"])
+
+    def test_bad_evidence_rejected(self):
+        from check_overview import MASTER, validate, unique
+        rows = read(MASTER)
+        books = read("datasheets/catalogs.json")
+        evidence = unique(read("docs/rarity-evidence.json"))
+        for field, bad in [("Rarity", ""), ("Package", "DIL-16"), ("DisplayedQuantity", "0")]:
+            proof = dict(evidence)
+            proof["MH74ALS00"] = {**proof["MH74ALS00"], field: bad}
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "MH74ALS00"):
+                validate(rows, books, proof, {})
+
+    def test_published_derived_files_match_master(self):
+        subprocess.run([sys.executable, "scripts/check_overview.py"], cwd=ROOT, check=True)
+        refs = read("overview/compatible_part_numbers.json")
+        self.assertTrue(any(r["PartNumber"] == "MH74S03S" and r["GenericPartNumber"] == "74x03" for r in refs))
+
+    def test_incomplete_external_catalog_fails(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            fake = Path(tmp)/"7400_series_ic_overview.json"
+            fake.write_text("[]", encoding="utf-8")
+            run = subprocess.run([sys.executable, "scripts/check_overview.py", "--crossref", str(fake)],
+                                 cwd=ROOT, capture_output=True)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn(b"74x00", run.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()

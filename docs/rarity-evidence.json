@@ -1,0 +1,1001 @@
+[
+  {
+    "PartNumber": "MH101",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-i2l/",
+    "Package": "未記載",
+    "DisplayedQuantity": "40",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH102",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-i2l/",
+    "Package": "未記載",
+    "DisplayedQuantity": "25",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH112",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-i2l/",
+    "Package": "未記載",
+    "DisplayedQuantity": "60",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH1KK1",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-i2l/",
+    "Package": "未記載",
+    "DisplayedQuantity": "26",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH1SS1",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-magneticke-spinace/",
+    "Package": "未記載",
+    "DisplayedQuantity": "500",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH1ST1",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-logicke-obvody/",
+    "Package": "未記載",
+    "DisplayedQuantity": "200",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH2009",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-analogove-spinace/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "210",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH2009A",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-analogove-spinace/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "72",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH3002",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-procesorove-obvody/",
+    "Package": "DIL-28",
+    "DisplayedQuantity": "2",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH3205",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "3",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH3214",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-24",
+    "DisplayedQuantity": ">100",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH3216",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": ">100",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH3226",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": ">100",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH3SD2",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-magneticke-spinace/",
+    "Package": "未記載",
+    "DisplayedQuantity": "100",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH5442",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh54xx/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "25",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7403",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "100",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7404",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "500",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7405",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "80",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7410",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "250",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7410S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74150",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "120",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH74151S",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "180",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH74188",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-prom/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "150",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74193S",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "250",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH7420",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "220",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7430",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "182",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7430S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "40",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7437",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "290",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7440",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "283",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7440S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "95",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7442",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "100",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH7450",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "166",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7451",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "110",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7451S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "45",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7453",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "184",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7453S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "417",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7454",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "290",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7460",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "35",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7460S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "7",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7472",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "309",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7474",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "350",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7475",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "300",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH7489",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "40",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH7493A",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-",
+    "DisplayedQuantity": "100",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH7496",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "90",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH74ALS00",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74ALS02",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74ALS03",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74ALS20",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "110 / 250",
+    "Reason": "同じ型番に数量の異なる2行があり保留"
+  },
+  {
+    "PartNumber": "MH74ALS30",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "500",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74ALS40",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "250",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74ALS74",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74alsxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "2517",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S00",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "180",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S00S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S03",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "130",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S04",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "15",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S04S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "120",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S112",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-",
+    "DisplayedQuantity": "200",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MH74S20",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "240",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S201",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "35",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S201E",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S287",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-prom/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "200",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S37",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "25",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S51",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "30",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S571",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-prom/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "150",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74S64",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh74sxx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "15",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8224",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "10",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH84150",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "72",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH84193",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "15",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MH8420",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8420S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "38",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8440S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "50",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8450",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "8",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8450S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "95",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8451",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "7",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8453",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-mh84xx/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "10",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB1012",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-40",
+    "DisplayedQuantity": "1",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB1502",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-aproximacni-registry/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "95",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB190",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-pro-tvp/",
+    "Package": "DIL-18",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB1902C",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
+    "Package": "DIL-16 (obr. 2)keramické",
+    "DisplayedQuantity": "50",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MHB191",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-pro-tvp/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "6",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB192",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-pro-tvp/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "3",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB193",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-obvody-pro-tvp/",
+    "Package": "DIL-28",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB2102A",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "2",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB2114",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
+    "Package": "DIL-18",
+    "DisplayedQuantity": "10",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4001",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4002",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "45",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4012",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "80",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MHB4015",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "40",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4020",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "50",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MHB4030",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "80",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4032",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "118",
+    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+  },
+  {
+    "PartNumber": "MHB4035",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4046",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4047",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "8",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4050",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "50",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4052",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "50",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4053",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "30",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4068",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "20",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4076",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "500",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4081",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "70",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4518",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "50",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB8035",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-procesorove-obvody/",
+    "Package": "DIL-40",
+    "DisplayedQuantity": "2",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB8080A",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-procesorove-obvody/",
+    "Package": "DIL-40",
+    "DisplayedQuantity": "1",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB8251",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-28",
+    "DisplayedQuantity": "4",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB8282",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-20",
+    "DisplayedQuantity": "3",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB8287",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-20",
+    "DisplayedQuantity": "100",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB8804",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-analogove-spinace/",
+    "Package": "DIL-24",
+    "DisplayedQuantity": "290",
+    "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB9110",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-telefonni-obvody/",
+    "Package": "未記載",
+    "DisplayedQuantity": "10",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MHB9200",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-telefonni-obvody/",
+    "Package": "未記載",
+    "DisplayedQuantity": "10",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MHB9500",
+    "Rarity": "",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.hezkyden.cz/shop/tesla-telefonni-obvody/",
+    "Package": "未記載",
+    "DisplayedQuantity": "8",
+    "Reason": "外形の記載が空欄・不完全または複合表記"
+  }
+]

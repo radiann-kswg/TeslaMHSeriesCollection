@@ -1,0 +1,111 @@
+[
+  {
+    "PartNumber": "MH54ALS86",
+    "LogicNumber": "74x86",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad 2-input XOR gate",
+    "Description_JP": "4回路2入力XORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x86"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=206",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true,
+    "CatalogYearNote": "1990"
+  },
+  {
+    "PartNumber": "MH74ALS86",
+    "LogicNumber": "74x86",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad 2-input XOR gate",
+    "Description_JP": "4回路2入力XORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x86"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=206",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true,
+    "CatalogYearNote": "1990"
+  },
+  {
+    "PartNumber": "MHB4030",
+    "LogicNumber": "4030",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4030"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4030BC",
+    "LogicNumber": "4030",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4030"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4030B",
+    "LogicNumber": "4030",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4030"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  }
+]

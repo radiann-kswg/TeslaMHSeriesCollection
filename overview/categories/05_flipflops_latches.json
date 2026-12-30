@@ -1,0 +1,1056 @@
+[
+  {
+    "PartNumber": "MH5472",
+    "LogicNumber": "74x72",
+    "Category": "05_flipflops_latches",
+    "Description": "Master-slave JK flip-flop",
+    "Description_JP": "マスタースレーブJKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5472S",
+    "LogicNumber": "74x72",
+    "Category": "05_flipflops_latches",
+    "Description": "Master-slave JK flip-flop",
+    "Description_JP": "マスタースレーブJKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5474",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5474S",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5475",
+    "LogicNumber": "74x75",
+    "Category": "05_flipflops_latches",
+    "Description": "4-bit bistable latch",
+    "Description_JP": "4ビットバイスタブルラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5475S",
+    "LogicNumber": "74x75",
+    "Category": "05_flipflops_latches",
+    "Description": "4-bit bistable latch",
+    "Description_JP": "4ビットバイスタブルラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS112",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=221",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS112A",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "CatalogYearNote": "1990"
+  },
+  {
+    "PartNumber": "MH54ALS174",
+    "LogicNumber": "74x174",
+    "Category": "05_flipflops_latches",
+    "Description": "Hex D-type flip-flop",
+    "Description_JP": "6回路D型フリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x174"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS175",
+    "LogicNumber": "74x175",
+    "Category": "05_flipflops_latches",
+    "Description": "Quad D-type flip-flop",
+    "Description_JP": "4回路D型フリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x175"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS273",
+    "LogicNumber": "74x273",
+    "Category": "05_flipflops_latches",
+    "Description": "Octal D-type flip-flop with clear",
+    "Description_JP": "8ビットD型フリップフロップ（クリア付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x273"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH54ALS373",
+    "LogicNumber": "74x373",
+    "Category": "05_flipflops_latches",
+    "Description": "Octal transparent latch, 3-state outputs",
+    "Description_JP": "8ビットトランスペアレントラッチ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x373"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 20,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH54ALS374",
+    "LogicNumber": "74x374",
+    "Category": "05_flipflops_latches",
+    "Description": "Octal D-type flip-flop, 3-state outputs",
+    "Description_JP": "8ビットD型フリップフロップ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x374"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 20,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH54ALS74",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S74",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S74S",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7472",
+    "LogicNumber": "74x72",
+    "Category": "05_flipflops_latches",
+    "Description": "Master-slave JK flip-flop",
+    "Description_JP": "マスタースレーブJKフリップフロップ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7472S",
+    "LogicNumber": "74x72",
+    "Category": "05_flipflops_latches",
+    "Description": "Master-slave JK flip-flop",
+    "Description_JP": "マスタースレーブJKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7474",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7474S",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7475",
+    "LogicNumber": "74x75",
+    "Category": "05_flipflops_latches",
+    "Description": "4-bit bistable latch",
+    "Description_JP": "4ビットバイスタブルラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7475S",
+    "LogicNumber": "74x75",
+    "Category": "05_flipflops_latches",
+    "Description": "4-bit bistable latch",
+    "Description_JP": "4ビットバイスタブルラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS112",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=221",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS112A",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "CatalogYearNote": "1990"
+  },
+  {
+    "PartNumber": "MH74ALS174",
+    "LogicNumber": "74x174",
+    "Category": "05_flipflops_latches",
+    "Description": "Hex D-type flip-flop",
+    "Description_JP": "6回路D型フリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x174"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS175",
+    "LogicNumber": "74x175",
+    "Category": "05_flipflops_latches",
+    "Description": "Quad D-type flip-flop",
+    "Description_JP": "4回路D型フリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x175"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS273",
+    "LogicNumber": "74x273",
+    "Category": "05_flipflops_latches",
+    "Description": "Octal D-type flip-flop with clear",
+    "Description_JP": "8ビットD型フリップフロップ（クリア付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x273"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74ALS373",
+    "LogicNumber": "74x373",
+    "Category": "05_flipflops_latches",
+    "Description": "Octal transparent latch, 3-state outputs",
+    "Description_JP": "8ビットトランスペアレントラッチ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x373"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 20,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH74ALS374",
+    "LogicNumber": "74x374",
+    "Category": "05_flipflops_latches",
+    "Description": "Octal D-type flip-flop, 3-state outputs",
+    "Description_JP": "8ビットD型フリップフロップ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x374"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 20,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH74ALS74",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S112",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "外形要照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ]
+  },
+  {
+    "PartNumber": "MH74S112S",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH74S74",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S74S",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8472",
+    "LogicNumber": "74x72",
+    "Category": "05_flipflops_latches",
+    "Description": "Master-slave JK flip-flop",
+    "Description_JP": "マスタースレーブJKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8472S",
+    "LogicNumber": "74x72",
+    "Category": "05_flipflops_latches",
+    "Description": "Master-slave JK flip-flop",
+    "Description_JP": "マスタースレーブJKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8474",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8474S",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8475",
+    "LogicNumber": "74x75",
+    "Category": "05_flipflops_latches",
+    "Description": "4-bit bistable latch",
+    "Description_JP": "4ビットバイスタブルラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8475S",
+    "LogicNumber": "74x75",
+    "Category": "05_flipflops_latches",
+    "Description": "4-bit bistable latch",
+    "Description_JP": "4ビットバイスタブルラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S112",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "外形要照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ]
+  },
+  {
+    "PartNumber": "MH84S112S",
+    "LogicNumber": "74x112",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK flip-flop",
+    "Description_JP": "2回路JKフリップフロップ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH84S74",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S74S",
+    "LogicNumber": "74x74",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
+    "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4013",
+    "LogicNumber": "4013",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D-type flip-flop with set and reset",
+    "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4013"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4099",
+    "LogicNumber": "4099",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit addressable latch",
+    "Description_JP": "8ビットアドレス指定ラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4099"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHC4013BC",
+    "LogicNumber": "4013",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D-type flip-flop with set and reset",
+    "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4013"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4099BC",
+    "LogicNumber": "4099",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit addressable latch",
+    "Description_JP": "8ビットアドレス指定ラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4099"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHF4013B",
+    "LogicNumber": "4013",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D-type flip-flop with set and reset",
+    "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4013"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4099B",
+    "LogicNumber": "4099",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit addressable latch",
+    "Description_JP": "8ビットアドレス指定ラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4099"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  }
+]

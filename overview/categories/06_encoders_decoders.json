@@ -1,0 +1,668 @@
+[
+  {
+    "PartNumber": "MH103",
+    "LogicNumber": "MH103",
+    "Category": "06_encoders_decoders",
+    "Description": "Keyboard controller",
+    "Description_JP": "非接触キーボード制御",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "樹脂40端子（ピン配置未確認）",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=744",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 40
+  },
+  {
+    "PartNumber": "MH103A",
+    "LogicNumber": "MH103A",
+    "Category": "06_encoders_decoders",
+    "Description": "Keyboard controller",
+    "Description_JP": "キーボード制御",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (candidate)",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-i2l/"
+    ]
+  },
+  {
+    "PartNumber": "MH1082",
+    "LogicNumber": "MH1082",
+    "Category": "06_encoders_decoders",
+    "Description": "Nine-digit LED display decoder/driver",
+    "Description_JP": "9桁LED表示用デコーダ兼ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=110",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  },
+  {
+    "PartNumber": "MH113",
+    "LogicNumber": "MH113",
+    "Category": "06_encoders_decoders",
+    "Description": "Programmable keyboard controller",
+    "Description_JP": "プログラマブルキーボード制御",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=744",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 40
+  },
+  {
+    "PartNumber": "MH1KK1",
+    "LogicNumber": "MH1KK1",
+    "Category": "06_encoders_decoders",
+    "Description": "Contactless keyboard encoder",
+    "Description_JP": "非接触キーボード用16→4エンコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "I²L",
+    "Package": "IO-15",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=739",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=740",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=152",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 24
+  },
+  {
+    "PartNumber": "MH3205",
+    "LogicNumber": "MH3205",
+    "Category": "06_encoders_decoders",
+    "Description": "One-of-eight decoder",
+    "Description_JP": "3入力8出力デコーダ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-16",
+    "Classification": "other-family",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54154",
+    "LogicNumber": "74x154",
+    "Category": "06_encoders_decoders",
+    "Description": "4-to-16 line decoder/demultiplexer",
+    "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54154S",
+    "LogicNumber": "74x154",
+    "Category": "06_encoders_decoders",
+    "Description": "4-to-16 line decoder/demultiplexer",
+    "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5442",
+    "LogicNumber": "74x42",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder",
+    "Description_JP": "BCD-10進デコーダ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x42"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5442S",
+    "LogicNumber": "74x42",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder",
+    "Description_JP": "BCD-10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x42"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS138",
+    "LogicNumber": "74x138",
+    "Category": "06_encoders_decoders",
+    "Description": "3-to-8 line decoder/demultiplexer",
+    "Description_JP": "3入力8出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x138"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH74141",
+    "LogicNumber": "74x141",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder/driver for cold-cathode indicator or Nixie tube",
+    "Description_JP": "BCD-10進デコーダ/ドライバー（冷陰極表示器/ニキシー管用）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x141"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74154",
+    "LogicNumber": "74x154",
+    "Category": "06_encoders_decoders",
+    "Description": "4-to-16 line decoder/demultiplexer",
+    "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74154S",
+    "LogicNumber": "74x154",
+    "Category": "06_encoders_decoders",
+    "Description": "4-to-16 line decoder/demultiplexer",
+    "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7442",
+    "LogicNumber": "74x42",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder",
+    "Description_JP": "BCD-10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x42"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7442S",
+    "LogicNumber": "74x42",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder",
+    "Description_JP": "BCD-10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x42"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS138",
+    "LogicNumber": "74x138",
+    "Category": "06_encoders_decoders",
+    "Description": "3-to-8 line decoder/demultiplexer",
+    "Description_JP": "3入力8出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x138"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH84154",
+    "LogicNumber": "74x154",
+    "Category": "06_encoders_decoders",
+    "Description": "4-to-16 line decoder/demultiplexer",
+    "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84154S",
+    "LogicNumber": "74x154",
+    "Category": "06_encoders_decoders",
+    "Description": "4-to-16 line decoder/demultiplexer",
+    "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8442",
+    "LogicNumber": "74x42",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder",
+    "Description_JP": "BCD-10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x42"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8442S",
+    "LogicNumber": "74x42",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD to decimal decoder",
+    "Description_JP": "BCD-10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x42"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB190",
+    "LogicNumber": "MHB190",
+    "Category": "06_encoders_decoders",
+    "Description": "16-key encoder with memory",
+    "Description_JP": "記憶機能付き16キーエンコーダ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=29",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB191",
+    "LogicNumber": "MHB191",
+    "Category": "06_encoders_decoders",
+    "Description": "Television tuning and band display controller",
+    "Description_JP": "テレビの同調・バンド表示制御",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=33",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB192",
+    "LogicNumber": "MHB192",
+    "Category": "06_encoders_decoders",
+    "Description": "1½-digit LED decoder/driver",
+    "Description_JP": "1桁半のLED表示デコーダ兼ドライバ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=38",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4311",
+    "LogicNumber": "4311",
+    "Category": "06_encoders_decoders",
+    "Description": "Hexadecimal seven-segment decoder and driver",
+    "Description_JP": "16進表示用7セグメントデコーダ兼ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "ExternalNumbers": [
+      "4311"
+    ]
+  },
+  {
+    "PartNumber": "MHB4543",
+    "LogicNumber": "4543",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
+    "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4543"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ]
+  },
+  {
+    "PartNumber": "MHB4555",
+    "LogicNumber": "4555",
+    "Category": "06_encoders_decoders",
+    "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
+    "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4555"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ]
+  },
+  {
+    "PartNumber": "MHC4311BC",
+    "LogicNumber": "4311",
+    "Category": "06_encoders_decoders",
+    "Description": "Hexadecimal seven-segment decoder and driver",
+    "Description_JP": "16進表示用7セグメントデコーダ兼ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ],
+    "ExternalNumbers": [
+      "4311"
+    ]
+  },
+  {
+    "PartNumber": "MHC4543BC",
+    "LogicNumber": "4543",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
+    "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4543"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4555BC",
+    "LogicNumber": "4555",
+    "Category": "06_encoders_decoders",
+    "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
+    "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4555"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4311B",
+    "LogicNumber": "4311",
+    "Category": "06_encoders_decoders",
+    "Description": "Hexadecimal seven-segment decoder and driver",
+    "Description_JP": "16進表示用7セグメントデコーダ兼ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ],
+    "ExternalNumbers": [
+      "4311"
+    ]
+  },
+  {
+    "PartNumber": "MHF4543B",
+    "LogicNumber": "4543",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
+    "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4543"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4555B",
+    "LogicNumber": "4555",
+    "Category": "06_encoders_decoders",
+    "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
+    "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4555"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  }
+]

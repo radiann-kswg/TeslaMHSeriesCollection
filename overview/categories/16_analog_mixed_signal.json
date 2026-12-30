@@ -1,0 +1,575 @@
+[
+  {
+    "PartNumber": "MH1SD1",
+    "LogicNumber": "MH1SD1",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Magnetic proximity switch, pulse output",
+    "Description_JP": "パルス出力の磁気近接スイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=354",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  },
+  {
+    "PartNumber": "MH1SS1",
+    "LogicNumber": "MH1SS1",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Magnetic proximity switch, static output",
+    "Description_JP": "静的出力の磁気近接スイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=354",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  },
+  {
+    "PartNumber": "MH1ST1",
+    "LogicNumber": "MH1ST1",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Schmitt trigger",
+    "Description_JP": "シュミットトリガ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "IO-51",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=357",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=354"
+    ]
+  },
+  {
+    "PartNumber": "MH2009",
+    "LogicNumber": "MH2009",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Six-channel P-channel MOS switch",
+    "Description_JP": "PチャネルMOSスイッチ6回路",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "MOS",
+    "Package": "DIP-14",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=82",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=166",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 14
+  },
+  {
+    "PartNumber": "MH2009A",
+    "LogicNumber": "MH2009A",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Six-channel P-channel MOS switch",
+    "Description_JP": "PチャネルMOSスイッチ6回路",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "MOS",
+    "Package": "DIP-16（資料図）",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=82",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=166",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 16
+  },
+  {
+    "PartNumber": "MH3SD2",
+    "LogicNumber": "MH3SD2",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Magnetic proximity switch, pulse output",
+    "Description_JP": "パルス出力の磁気近接スイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=354",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  },
+  {
+    "PartNumber": "MH3SS2",
+    "LogicNumber": "MH3SS2",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Magnetic proximity switch, static output",
+    "Description_JP": "静的出力の磁気近接スイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=354",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  },
+  {
+    "PartNumber": "MH3ST2",
+    "LogicNumber": "MH3ST2",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Schmitt trigger",
+    "Description_JP": "シュミットトリガ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "IO-54",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=357",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=160",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=354"
+    ]
+  },
+  {
+    "PartNumber": "MHB14413",
+    "LogicNumber": "MHB14413",
+    "Category": "16_analog_mixed_signal",
+    "Description": "PCM transmit and receive filter",
+    "Description_JP": "PCM送受信用フィルタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB4046",
+    "LogicNumber": "4046",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Micropower phase-locked loop with VCO",
+    "Description_JP": "低消費電力PLL（VCO内蔵）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4046"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHB4047",
+    "LogicNumber": "4047",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Low-power monostable/astable multivibrator",
+    "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4047"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4066",
+    "LogicNumber": "4066",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4066"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHB576",
+    "LogicNumber": "MHB576",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Resistive load dimmer controller",
+    "Description_JP": "抵抗負荷用調光制御",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-8",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=145",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=877"
+    ],
+    "Pins": 8,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7106",
+    "LogicNumber": "MHB7106",
+    "Category": "16_analog_mixed_signal",
+    "Description": "3½-digit A/D converter",
+    "Description_JP": "3桁半のA/Dコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-40",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7524",
+    "LogicNumber": "MHB7524",
+    "Category": "16_analog_mixed_signal",
+    "Description": "8-bit multiplying D/A converter",
+    "Description_JP": "8ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7524J",
+    "LogicNumber": "MHB7524J",
+    "Category": "16_analog_mixed_signal",
+    "Description": "8-bit multiplying D/A converter",
+    "Description_JP": "8ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7524K",
+    "LogicNumber": "MHB7524K",
+    "Category": "16_analog_mixed_signal",
+    "Description": "8-bit multiplying D/A converter",
+    "Description_JP": "8ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7533",
+    "LogicNumber": "MHB7533",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7533J",
+    "LogicNumber": "MHB7533J",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7533K",
+    "LogicNumber": "MHB7533K",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB7533L",
+    "LogicNumber": "MHB7533L",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB8804",
+    "LogicNumber": "MHB8804",
+    "Category": "16_analog_mixed_signal",
+    "Description": "8 × 4 analogue switching matrix",
+    "Description_JP": "8行4列のアナログスイッチマトリクス",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "IO-15/1",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://www.tvsat.com.pl/pdf/m/mhb8804_tesla.pdf#page=1",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=778"
+    ]
+  },
+  {
+    "PartNumber": "MHC4046BC",
+    "LogicNumber": "4046",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Micropower phase-locked loop with VCO",
+    "Description_JP": "低消費電力PLL（VCO内蔵）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4046"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHC4047BC",
+    "LogicNumber": "4047",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Low-power monostable/astable multivibrator",
+    "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4047"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHC4066BC",
+    "LogicNumber": "4066",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4066"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHF4046B",
+    "LogicNumber": "4046",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Micropower phase-locked loop with VCO",
+    "Description_JP": "低消費電力PLL（VCO内蔵）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4046"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHF4047B",
+    "LogicNumber": "4047",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Low-power monostable/astable multivibrator",
+    "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4047"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF4066B",
+    "LogicNumber": "4066",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4066"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHF7533J",
+    "LogicNumber": "MHF7533J",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF7533K",
+    "LogicNumber": "MHF7533K",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHF7533L",
+    "LogicNumber": "MHF7533L",
+    "Category": "16_analog_mixed_signal",
+    "Description": "10-bit multiplying D/A converter",
+    "Description_JP": "10ビット乗算型D/Aコンバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=724"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  }
+]

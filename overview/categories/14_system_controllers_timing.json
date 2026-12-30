@@ -1,0 +1,387 @@
+[
+  {
+    "PartNumber": "MH106",
+    "LogicNumber": "MH106",
+    "Category": "14_system_controllers_timing",
+    "Description": "General purpose timer",
+    "Description_JP": "時計・計時用制御回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=744",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 40
+  },
+  {
+    "PartNumber": "MH106B",
+    "LogicNumber": "MH106B",
+    "Category": "14_system_controllers_timing",
+    "Description": "Timer",
+    "Description_JP": "計時回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (candidate)",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-i2l/"
+    ]
+  },
+  {
+    "PartNumber": "MH3001",
+    "LogicNumber": "MH3001",
+    "Category": "14_system_controllers_timing",
+    "Description": "Microprogram control unit",
+    "Description_JP": "マイクロプログラム制御部",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-40",
+    "Classification": "other-family",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=127"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH3214",
+    "LogicNumber": "MH3214",
+    "Category": "14_system_controllers_timing",
+    "Description": "Priority interrupt controller",
+    "Description_JP": "8段階優先割り込み制御",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "8214",
+      "74x414"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-24",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=135"
+    ],
+    "Pins": 24,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8224",
+    "LogicNumber": "MH8224",
+    "Category": "14_system_controllers_timing",
+    "Description": "Clock generator and driver for 8080A",
+    "Description_JP": "8080A用クロック生成・駆動",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-16",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "8224"
+    ]
+  },
+  {
+    "PartNumber": "MH8228",
+    "LogicNumber": "MH8228",
+    "Category": "14_system_controllers_timing",
+    "Description": "System controller for 8080A",
+    "Description_JP": "8080A用システム制御器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-28",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132"
+    ],
+    "Pins": 28,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "8228"
+    ]
+  },
+  {
+    "PartNumber": "MHA1116",
+    "LogicNumber": "MHA1116",
+    "Category": "14_system_controllers_timing",
+    "Description": "Timer",
+    "Description_JP": "計時回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=364",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=777"
+    ]
+  },
+  {
+    "PartNumber": "MHB0256",
+    "LogicNumber": "MHB0256",
+    "Category": "14_system_controllers_timing",
+    "Description": "CCD controller",
+    "Description_JP": "CCDセンサー制御",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB0320",
+    "LogicNumber": "MHB0320",
+    "Category": "14_system_controllers_timing",
+    "Description": "Digital frequency synthesizer",
+    "Description_JP": "デジタル周波数シンセサイザ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB1116",
+    "LogicNumber": "MHB1116",
+    "Category": "14_system_controllers_timing",
+    "Description": "Timer",
+    "Description_JP": "計時回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB193",
+    "LogicNumber": "MHB193",
+    "Category": "14_system_controllers_timing",
+    "Description": "Voltage synthesis controller with preset memory",
+    "Description_JP": "選局メモリ付き電圧シンセサイザ制御",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-28",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=41",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 28,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB208",
+    "LogicNumber": "MHB208",
+    "Category": "14_system_controllers_timing",
+    "Description": "Polyphonic keyboard instrument circuit",
+    "Description_JP": "多声音鍵盤楽器用回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB8035",
+    "LogicNumber": "MHB8035",
+    "Category": "14_system_controllers_timing",
+    "Description": "ROMless 8-bit NMOS microcomputer",
+    "Description_JP": "ROMなし8ビットNMOSマイコン",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8035C",
+    "LogicNumber": "MHB8035C",
+    "Category": "14_system_controllers_timing",
+    "Description": "ROMless 8-bit NMOS microcomputer",
+    "Description_JP": "ROMなし8ビットNMOSマイコン",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8048",
+    "LogicNumber": "MHB8048",
+    "Category": "14_system_controllers_timing",
+    "Description": "8-bit NMOS microcomputer with ROM",
+    "Description_JP": "ROM内蔵8ビットNMOSマイコン",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8048C",
+    "LogicNumber": "MHB8048C",
+    "Category": "14_system_controllers_timing",
+    "Description": "8-bit NMOS microcomputer with ROM",
+    "Description_JP": "ROM内蔵8ビットNMOSマイコン",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8080A",
+    "LogicNumber": "MHB8080A",
+    "Category": "14_system_controllers_timing",
+    "Description": "8-bit NMOS microprocessor",
+    "Description_JP": "8ビットNMOSマイクロプロセッサ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-40",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB8080AC",
+    "LogicNumber": "MHB8080AC",
+    "Category": "14_system_controllers_timing",
+    "Description": "8-bit NMOS microprocessor",
+    "Description_JP": "8ビットNMOSマイクロプロセッサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8748C",
+    "LogicNumber": "MHB8748C",
+    "Category": "14_system_controllers_timing",
+    "Description": "8-bit NMOS microcomputer with EPROM",
+    "Description_JP": "EPROM内蔵8ビットNMOSマイコン",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB9110",
+    "LogicNumber": "MHB9110",
+    "Category": "14_system_controllers_timing",
+    "Description": "Dial pulse generator",
+    "Description_JP": "電話ダイヤルパルス生成器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB9500",
+    "LogicNumber": "MHB9500",
+    "Category": "14_system_controllers_timing",
+    "Description": "Dial pulse generator",
+    "Description_JP": "電話ダイヤルパルス生成器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHF0320",
+    "LogicNumber": "MHF0320",
+    "Category": "14_system_controllers_timing",
+    "Description": "Digital frequency synthesizer",
+    "Description_JP": "デジタル周波数シンセサイザ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  }
+]

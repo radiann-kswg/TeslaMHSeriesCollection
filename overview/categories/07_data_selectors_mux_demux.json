@@ -1,0 +1,641 @@
+[
+  {
+    "PartNumber": "MH54150",
+    "LogicNumber": "74x150",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "16-input multiplexer",
+    "Description_JP": "16入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 24,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x150"
+    ]
+  },
+  {
+    "PartNumber": "MH54150S",
+    "LogicNumber": "74x150",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "16-input multiplexer",
+    "Description_JP": "16入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 24,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x150"
+    ]
+  },
+  {
+    "PartNumber": "MH54151",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54151S",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS151",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS153",
+    "LogicNumber": "74x153",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Dual 4-input multiplexer",
+    "Description_JP": "2回路4入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x153"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS157",
+    "LogicNumber": "74x157",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad 2-to-1 multiplexer",
+    "Description_JP": "4回路2入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x157"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH54ALS253",
+    "LogicNumber": "74x253",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Dual 4-to-1 multiplexer with 3-state outputs",
+    "Description_JP": "2回路4入力マルチプレクサ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x253"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH54ALS257",
+    "LogicNumber": "74x257",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad 2-to-1 multiplexer with 3-state outputs",
+    "Description_JP": "4回路2入力マルチプレクサ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x257"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74150",
+    "LogicNumber": "74x150",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "16-input multiplexer",
+    "Description_JP": "16入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 24,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x150"
+    ]
+  },
+  {
+    "PartNumber": "MH74150S",
+    "LogicNumber": "74x150",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "16-input multiplexer",
+    "Description_JP": "16入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 24,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x150"
+    ]
+  },
+  {
+    "PartNumber": "MH74151",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74151S",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS151",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS153",
+    "LogicNumber": "74x153",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Dual 4-input multiplexer",
+    "Description_JP": "2回路4入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x153"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS157",
+    "LogicNumber": "74x157",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad 2-to-1 multiplexer",
+    "Description_JP": "4回路2入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x157"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH74ALS253",
+    "LogicNumber": "74x253",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Dual 4-to-1 multiplexer with 3-state outputs",
+    "Description_JP": "2回路4入力マルチプレクサ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x253"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74ALS257",
+    "LogicNumber": "74x257",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad 2-to-1 multiplexer with 3-state outputs",
+    "Description_JP": "4回路2入力マルチプレクサ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x257"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH84150",
+    "LogicNumber": "74x150",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "16-input multiplexer",
+    "Description_JP": "16入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 24,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x150"
+    ]
+  },
+  {
+    "PartNumber": "MH84150S",
+    "LogicNumber": "74x150",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "16-input multiplexer",
+    "Description_JP": "16入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-24",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 24,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x150"
+    ]
+  },
+  {
+    "PartNumber": "MH84151",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84151S",
+    "LogicNumber": "74x151",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-input multiplexer",
+    "Description_JP": "8入力マルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4051",
+    "LogicNumber": "4051",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4051"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHB4052",
+    "LogicNumber": "4052",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 4-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4052"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHB4053",
+    "LogicNumber": "4053",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Triple 2-channel analog multiplexer/demultiplexer",
+    "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4053"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4051BC",
+    "LogicNumber": "4051",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4051"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4052BC",
+    "LogicNumber": "4052",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 4-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4052"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4053BC",
+    "LogicNumber": "4053",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Triple 2-channel analog multiplexer/demultiplexer",
+    "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4053"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4051B",
+    "LogicNumber": "4051",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4051"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4052B",
+    "LogicNumber": "4052",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 4-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4052"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4053B",
+    "LogicNumber": "4053",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Triple 2-channel analog multiplexer/demultiplexer",
+    "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4053"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  }
+]

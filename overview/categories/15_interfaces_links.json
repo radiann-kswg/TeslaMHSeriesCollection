@@ -1,0 +1,517 @@
+[
+  {
+    "PartNumber": "MH3212",
+    "LogicNumber": "MH3212",
+    "Category": "15_interfaces_links",
+    "Description": "8-bit I/O latch with three-state outputs",
+    "Description_JP": "3状態出力付き8ビット入出力ラッチ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "1989年版のDIL-16と旧資料のIO-15を要照合",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+    ],
+    "ExternalNumbers": [
+      "8212"
+    ]
+  },
+  {
+    "PartNumber": "MH3216",
+    "LogicNumber": "MH3216",
+    "Category": "15_interfaces_links",
+    "Description": "Quad non-inverting bidirectional bus driver",
+    "Description_JP": "4ビット非反転双方向バス送受信器",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "8216",
+      "74x416"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "IO-14（端子数・外形要照合）",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+    ]
+  },
+  {
+    "PartNumber": "MH3226",
+    "LogicNumber": "MH3226",
+    "Category": "15_interfaces_links",
+    "Description": "Quad inverting bidirectional bus driver",
+    "Description_JP": "4ビット反転双方向バスドライバ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "IO-14（端子数・外形要照合）",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+    ],
+    "ExternalNumbers": [
+      "8226"
+    ]
+  },
+  {
+    "PartNumber": "MH54ALS245",
+    "LogicNumber": "74x245",
+    "Category": "15_interfaces_links",
+    "Description": "Octal bidirectional bus transceiver",
+    "Description_JP": "8ビット双方向バス送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x245"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "preliminary",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=283",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 20,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS245",
+    "LogicNumber": "74x245",
+    "Category": "15_interfaces_links",
+    "Description": "Octal bidirectional bus transceiver",
+    "Description_JP": "8ビット双方向バス送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x245"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "preliminary",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=283",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 20,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8641",
+    "LogicNumber": "MH8641",
+    "Category": "15_interfaces_links",
+    "Description": "Quad bus transceiver",
+    "Description_JP": "4回路バス送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-16",
+    "Classification": "other-family",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB1012",
+    "LogicNumber": "MHB1012",
+    "Category": "15_interfaces_links",
+    "Description": "Universal asynchronous receiver/transmitter",
+    "Description_JP": "非同期シリアル送受信器（UART）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-40",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=296",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=171",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB1012A",
+    "LogicNumber": "MHB1012A",
+    "Category": "15_interfaces_links",
+    "Description": "Universal asynchronous receiver/transmitter",
+    "Description_JP": "非同期シリアル送受信器（UART）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-40",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=296",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB1012AC",
+    "LogicNumber": "MHB1012AC",
+    "Category": "15_interfaces_links",
+    "Description": "Universal asynchronous receiver/transmitter",
+    "Description_JP": "非同期シリアル送受信器（UART）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-40",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=296",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB1012C",
+    "LogicNumber": "MHB1012C",
+    "Category": "15_interfaces_links",
+    "Description": "Universal asynchronous receiver/transmitter",
+    "Description_JP": "非同期シリアル送受信器（UART）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-40",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=296",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 40,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB14404",
+    "LogicNumber": "MHB14404",
+    "Category": "15_interfaces_links",
+    "Description": "PCM codec",
+    "Description_JP": "通信用PCMコーデック",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB14418",
+    "LogicNumber": "MHB14418",
+    "Category": "15_interfaces_links",
+    "Description": "Subscriber line interface",
+    "Description_JP": "加入者線インターフェース",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB5085",
+    "LogicNumber": "MHB5085",
+    "Category": "15_interfaces_links",
+    "Description": "Tone dial transmitter",
+    "Description_JP": "プッシュ電話用トーン送信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB5085A",
+    "LogicNumber": "MHB5085A",
+    "Category": "15_interfaces_links",
+    "Description": "Tone dial transmitter",
+    "Description_JP": "プッシュ電話用トーン送信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB8155H",
+    "LogicNumber": "MHB8155H",
+    "Category": "15_interfaces_links",
+    "Description": "I/O expansion for 8080",
+    "Description_JP": "8080用入出力拡張",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8243",
+    "LogicNumber": "MHB8243",
+    "Category": "15_interfaces_links",
+    "Description": "I/O expander for 8048",
+    "Description_JP": "8048用入出力拡張",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8243C",
+    "LogicNumber": "MHB8243C",
+    "Category": "15_interfaces_links",
+    "Description": "I/O expander for 8048",
+    "Description_JP": "8048用入出力拡張",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8251",
+    "LogicNumber": "MHB8251",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable USART",
+    "Description_JP": "プログラマブル同期・非同期シリアル送受信器",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8251A",
+    "LogicNumber": "MHB8251A",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable USART",
+    "Description_JP": "プログラマブル同期・非同期シリアル送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8251AC",
+    "LogicNumber": "MHB8251AC",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable USART",
+    "Description_JP": "プログラマブル同期・非同期シリアル送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8251C",
+    "LogicNumber": "MHB8251C",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable USART",
+    "Description_JP": "プログラマブル同期・非同期シリアル送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8255A",
+    "LogicNumber": "MHB8255A",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable parallel interface",
+    "Description_JP": "プログラマブル並列入出力",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8255AC",
+    "LogicNumber": "MHB8255AC",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable parallel interface",
+    "Description_JP": "プログラマブル並列入出力",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8282",
+    "LogicNumber": "MHB8282",
+    "Category": "15_interfaces_links",
+    "Description": "Octal non-inverting bus driver",
+    "Description_JP": "8ビット非反転バスドライバ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8283",
+    "LogicNumber": "MHB8283",
+    "Category": "15_interfaces_links",
+    "Description": "Octal inverting bus driver",
+    "Description_JP": "8ビット反転バスドライバ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8286",
+    "LogicNumber": "MHB8286",
+    "Category": "15_interfaces_links",
+    "Description": "Octal non-inverting bus transceiver",
+    "Description_JP": "8ビット非反転双方向バス送受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+    ]
+  },
+  {
+    "PartNumber": "MHB8287",
+    "LogicNumber": "MHB8287",
+    "Category": "15_interfaces_links",
+    "Description": "Octal inverting bus transceiver",
+    "Description_JP": "8ビット反転双方向バス送受信器（1989年版でMHB8287表記を確認）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "外形要照合",
+    "Classification": "compatible-candidate",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132"
+    ],
+    "ExternalNumbers": [
+      "8287"
+    ]
+  },
+  {
+    "PartNumber": "MHB8862",
+    "LogicNumber": "MHB8862",
+    "Category": "15_interfaces_links",
+    "Description": "Tone dial receiver",
+    "Description_JP": "プッシュ電話用トーン受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHD148",
+    "LogicNumber": "MHD148",
+    "Category": "15_interfaces_links",
+    "Description": "Ripple control receiver",
+    "Description_JP": "電力線リップル制御受信器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (candidate)",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-logicke-obvody/"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "PartNumber": "MH101",
+    "LogicNumber": "MH101",
+    "Category": "11_error_detection_correction",
+    "Description": "CRC controller",
+    "Description_JP": "CRC生成・検査器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "I²L",
+    "Package": "IO-14（端子数要照合）",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=741",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=152",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ]
+  }
+]

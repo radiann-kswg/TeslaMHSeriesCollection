@@ -1,0 +1,1731 @@
+[
+  {
+    "PartNumber": "MH5404",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5404S",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5405",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5405S",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5437",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5437S",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5438",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5438S",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5440",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5440S",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS04",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS05",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS125",
+    "LogicNumber": "74x125",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad bus buffer, tri-state outputs",
+    "Description_JP": "4回路バスバッファ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x125"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH54ALS240",
+    "LogicNumber": "74x240",
+    "Category": "01_buffers_inverters",
+    "Description": "Octal buffer/line driver, inverting, 3-state outputs",
+    "Description_JP": "8回路バッファ/ラインドライバ（反転、3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x240"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 20,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH54ALS241",
+    "LogicNumber": "74x241",
+    "Category": "01_buffers_inverters",
+    "Description": "Octal buffer/line driver, non-inverting, 3-state outputs",
+    "Description_JP": "8回路バッファ/ラインドライバ（非反転、3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x241"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "preliminary",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=282",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 20,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS244",
+    "LogicNumber": "74x244",
+    "Category": "01_buffers_inverters",
+    "Description": "Octal buffer/line driver, non-inverting, 3-state outputs",
+    "Description_JP": "8回路バッファ/ラインドライバ（非反転、3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x244"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH54ALS37",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS38",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS40",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S04",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S04S",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S37",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S37S",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S38",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S38S",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S40",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54S40S",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7404",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7404S",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7405",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7405S",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7437",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7437S",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7438",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7438S",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7440",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7440S",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS04",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS05",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS125",
+    "LogicNumber": "74x125",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad bus buffer, tri-state outputs",
+    "Description_JP": "4回路バスバッファ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x125"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74ALS240",
+    "LogicNumber": "74x240",
+    "Category": "01_buffers_inverters",
+    "Description": "Octal buffer/line driver, inverting, 3-state outputs",
+    "Description_JP": "8回路バッファ/ラインドライバ（反転、3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x240"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ],
+    "Pins": 20,
+    "isDIP": true,
+    "CatalogYearNote": "1991"
+  },
+  {
+    "PartNumber": "MH74ALS241",
+    "LogicNumber": "74x241",
+    "Category": "01_buffers_inverters",
+    "Description": "Octal buffer/line driver, non-inverting, 3-state outputs",
+    "Description_JP": "8回路バッファ/ラインドライバ（非反転、3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x241"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-20",
+    "Classification": "number-reference",
+    "Verification": "preliminary",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=282",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 20,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS244",
+    "LogicNumber": "74x244",
+    "Category": "01_buffers_inverters",
+    "Description": "Octal buffer/line driver, non-inverting, 3-state outputs",
+    "Description_JP": "8回路バッファ/ラインドライバ（非反転、3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x244"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "planned",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=843"
+    ]
+  },
+  {
+    "PartNumber": "MH74ALS37",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS38",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS40",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S04",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S04S",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S37",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S37S",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S38",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S38S",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S40",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S40S",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8404",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8404S",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8405",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8405S",
+    "LogicNumber": "74x05",
+    "Category": "01_buffers_inverters",
+    "Description": "Six open-collector inverters",
+    "Description_JP": "6回路オープンコレクタ・インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8437",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8437S",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8438",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8438S",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8440",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8440S",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S04",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S04S",
+    "LogicNumber": "74x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter",
+    "Description_JP": "6回路NOTゲート / 6回路インバータ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S37",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S37S",
+    "LogicNumber": "74x37",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer",
+    "Description_JP": "4回路2入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S38",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S38S",
+    "LogicNumber": "74x38",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
+    "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S40",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84S40S",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Schottky TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4049",
+    "LogicNumber": "4049",
+    "Category": "01_buffers_inverters",
+    "Description": "Six inverting buffers",
+    "Description_JP": "6回路反転バッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4049"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHB4050",
+    "LogicNumber": "4050",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4050"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHB4503",
+    "LogicNumber": "4503",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer with 3-state outputs",
+    "Description_JP": "6回路非反転バッファ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4503"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4049BC/UBC",
+    "LogicNumber": "4049",
+    "Category": "01_buffers_inverters",
+    "Description": "Six inverting buffers",
+    "Description_JP": "6回路反転バッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4049"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "grouped",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHC4050BC",
+    "LogicNumber": "4050",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4050"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHC4503BC",
+    "LogicNumber": "4503",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer with 3-state outputs",
+    "Description_JP": "6回路非反転バッファ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4503"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHE111",
+    "LogicNumber": "74x40",
+    "Category": "01_buffers_inverters",
+    "Description": "Dual 4-input NAND buffer",
+    "Description_JP": "2回路4入力NANDバッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-ttl/"
+    ]
+  },
+  {
+    "PartNumber": "MHF4049/UB",
+    "LogicNumber": "4049",
+    "Category": "01_buffers_inverters",
+    "Description": "Six inverting buffers",
+    "Description_JP": "6回路反転バッファ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4049"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "grouped",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHF4050B",
+    "LogicNumber": "4050",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4050"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+    ]
+  },
+  {
+    "PartNumber": "MHF4503B",
+    "LogicNumber": "4503",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer with 3-state outputs",
+    "Description_JP": "6回路非反転バッファ（3状態出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4503"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  }
+]

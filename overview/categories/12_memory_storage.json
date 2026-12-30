@@ -1,0 +1,863 @@
+[
+  {
+    "PartNumber": "MH74188",
+    "LogicNumber": "74x188",
+    "Category": "12_memory_storage",
+    "Description": "32 × 8 bipolar PROM",
+    "Description_JP": "32語×8ビットのバイポーラPROM",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x188"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7489",
+    "LogicNumber": "74x89",
+    "Category": "12_memory_storage",
+    "Description": "16 × 4 bipolar RAM",
+    "Description_JP": "16語×4ビットのバイポーラRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x89"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S187",
+    "LogicNumber": "74x187",
+    "Category": "12_memory_storage",
+    "Description": "256 × 4 bipolar ROM",
+    "Description_JP": "256語×4ビットのバイポーラROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x187"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Bipolar",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S201",
+    "LogicNumber": "74x201",
+    "Category": "12_memory_storage",
+    "Description": "256-bit RAM (256x1)",
+    "Description_JP": "256ビットRAM（256×1）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x201"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Bipolar",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S201E",
+    "LogicNumber": "74x201",
+    "Category": "12_memory_storage",
+    "Description": "256-bit RAM (256x1)",
+    "Description_JP": "256ビットRAM（256×1）",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x201"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Bipolar",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S287",
+    "LogicNumber": "74x287",
+    "Category": "12_memory_storage",
+    "Description": "256 × 4 bipolar PROM",
+    "Description_JP": "256語×4ビットのバイポーラPROM",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Bipolar",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=424",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "74x287"
+    ]
+  },
+  {
+    "PartNumber": "MH74S370",
+    "LogicNumber": "74x370",
+    "Category": "12_memory_storage",
+    "Description": "512 × 4 bipolar ROM",
+    "Description_JP": "512語×4ビットのバイポーラROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x370"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Bipolar",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74S571",
+    "LogicNumber": "74x571",
+    "Category": "12_memory_storage",
+    "Description": "512 × 4 bipolar PROM",
+    "Description_JP": "512語×4ビットのバイポーラPROM",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "74x571"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "Bipolar",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH82S11",
+    "LogicNumber": "MH82S11",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 bipolar RAM",
+    "Description_JP": "1024語×1ビットのバイポーラRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH93425",
+    "LogicNumber": "MH93425",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 bipolar RAM",
+    "Description_JP": "1024語×1ビットのバイポーラRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH93425A",
+    "LogicNumber": "MH93425A",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 bipolar RAM",
+    "Description_JP": "1024語×1ビットのバイポーラRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB1902",
+    "LogicNumber": "MHB1902",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 CMOS SRAM",
+    "Description_JP": "1024語×1ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB1902C",
+    "LogicNumber": "MHB1902C",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 CMOS SRAM",
+    "Description_JP": "1024語×1ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2102",
+    "LogicNumber": "MHB2102",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 NMOS SRAM",
+    "Description_JP": "1024語×1ビットのNMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2102/2",
+    "LogicNumber": "MHB2102/2",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 NMOS SRAM",
+    "Description_JP": "1024語×1ビットのNMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2102A",
+    "LogicNumber": "MHB2102A",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 NMOS SRAM",
+    "Description_JP": "1024語×1ビットのNMOS SRAM",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=374",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2102A/4",
+    "LogicNumber": "MHB2102A/4",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 NMOS SRAM",
+    "Description_JP": "1024語×1ビットのNMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=374",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2114",
+    "LogicNumber": "MHB2114",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 4 NMOS SRAM",
+    "Description_JP": "1024語×4ビットのNMOS SRAM",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=377",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2114/3",
+    "LogicNumber": "MHB2114/3",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 4 NMOS SRAM",
+    "Description_JP": "1024語×4ビットのNMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=377",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB2501",
+    "LogicNumber": "MHB2501",
+    "Category": "12_memory_storage",
+    "Description": "Latin character generator",
+    "Description_JP": "ラテン文字生成器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHB2501A",
+    "LogicNumber": "MHB2501A",
+    "Category": "12_memory_storage",
+    "Description": "Latin character generator",
+    "Description_JP": "ラテン文字生成器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHB2502",
+    "LogicNumber": "MHB2502",
+    "Category": "12_memory_storage",
+    "Description": "Cyrillic character generator",
+    "Description_JP": "キリル文字生成器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHB2502A",
+    "LogicNumber": "MHB2502A",
+    "Category": "12_memory_storage",
+    "Description": "Cyrillic character generator",
+    "Description_JP": "キリル文字生成器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHB2503",
+    "LogicNumber": "MHB2503",
+    "Category": "12_memory_storage",
+    "Description": "ISO-7 and CCITT-2 code converter",
+    "Description_JP": "ISO-7とCCITT-2の符号変換",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHB2503A",
+    "LogicNumber": "MHB2503A",
+    "Category": "12_memory_storage",
+    "Description": "ISO-7 and CCITT-2 code converter",
+    "Description_JP": "ISO-7とCCITT-2の符号変換",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ]
+  },
+  {
+    "PartNumber": "MHB2616",
+    "LogicNumber": "MHB2616",
+    "Category": "12_memory_storage",
+    "Description": "2048 × 8 factory-programmed ROM",
+    "Description_JP": "2048語×8ビットのメーカー書き込みROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHB2716C",
+    "LogicNumber": "MHB2716C",
+    "Category": "12_memory_storage",
+    "Description": "2048 × 8 EPROM",
+    "Description_JP": "2048語×8ビットEPROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHB40114/1",
+    "LogicNumber": "40114",
+    "Category": "12_memory_storage",
+    "Description": "16 × 4 static RAM",
+    "Description_JP": "16語×4ビットのスタティックRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "40114"
+    ]
+  },
+  {
+    "PartNumber": "MHB4116",
+    "LogicNumber": "MHB4116",
+    "Category": "12_memory_storage",
+    "Description": "16K × 1 DRAM",
+    "Description_JP": "16K語×1ビットDRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4116C",
+    "LogicNumber": "MHB4116C",
+    "Category": "12_memory_storage",
+    "Description": "16K × 1 DRAM",
+    "Description_JP": "16K語×1ビットDRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4164",
+    "LogicNumber": "MHB4164",
+    "Category": "12_memory_storage",
+    "Description": "64K × 1 DRAM",
+    "Description_JP": "64K語×1ビットDRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=383",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ]
+  },
+  {
+    "PartNumber": "MHB5514",
+    "LogicNumber": "MHB5514",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 4 CMOS SRAM",
+    "Description_JP": "1024語×4ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=394",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=876"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB5514/4",
+    "LogicNumber": "MHB5514/4",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 4 CMOS SRAM",
+    "Description_JP": "1024語×4ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=394",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=877"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB5902",
+    "LogicNumber": "MHB5902",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 CMOS SRAM",
+    "Description_JP": "1024語×1ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "Technology": "CMOS"
+  },
+  {
+    "PartNumber": "MHB5902/4",
+    "LogicNumber": "MHB5902/4",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 CMOS SRAM",
+    "Description_JP": "1024語×1ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "Technology": "CMOS"
+  },
+  {
+    "PartNumber": "MHB5902/4C",
+    "LogicNumber": "MHB5902/4C",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 CMOS SRAM",
+    "Description_JP": "1024語×1ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "Technology": "CMOS"
+  },
+  {
+    "PartNumber": "MHB5902C",
+    "LogicNumber": "MHB5902C",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 1 CMOS SRAM",
+    "Description_JP": "1024語×1ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-16",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "Technology": "CMOS"
+  },
+  {
+    "PartNumber": "MHB6561",
+    "LogicNumber": "MHB6561",
+    "Category": "12_memory_storage",
+    "Description": "256 × 4 CMOS SRAM",
+    "Description_JP": "256語×4ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=401",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=877"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB6561C",
+    "LogicNumber": "MHB6561C",
+    "Category": "12_memory_storage",
+    "Description": "256 × 4 CMOS SRAM",
+    "Description_JP": "256語×4ビットのCMOS SRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "DIL-18",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=401",
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=877"
+    ],
+    "Pins": 18,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB8608",
+    "LogicNumber": "MHB8608",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 8 factory-programmed ROM",
+    "Description_JP": "1024語×8ビットのメーカー書き込みROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHB8708C",
+    "LogicNumber": "MHB8708C",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 8 EPROM",
+    "Description_JP": "1024語×8ビットEPROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHB9200",
+    "LogicNumber": "MHB9200",
+    "Category": "12_memory_storage",
+    "Description": "Dial pulse memory",
+    "Description_JP": "ダイヤルパルス記憶回路",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744"
+    ]
+  },
+  {
+    "PartNumber": "MHB93448C",
+    "LogicNumber": "MHB93448C",
+    "Category": "12_memory_storage",
+    "Description": "512 × 8 bipolar PROM",
+    "Description_JP": "512語×8ビットのバイポーラPROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHB93451C",
+    "LogicNumber": "MHB93451C",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 4 bipolar PROM",
+    "Description_JP": "1024語×4ビットのバイポーラPROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHC40114C",
+    "LogicNumber": "40114",
+    "Category": "12_memory_storage",
+    "Description": "16 × 4 static RAM",
+    "Description_JP": "16語×4ビットのスタティックRAM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742"
+    ],
+    "Pins": 16,
+    "isDIP": true,
+    "ExternalNumbers": [
+      "40114"
+    ]
+  },
+  {
+    "PartNumber": "MHC93448C",
+    "LogicNumber": "MHC93448C",
+    "Category": "12_memory_storage",
+    "Description": "512 × 8 bipolar PROM",
+    "Description_JP": "512語×8ビットのバイポーラPROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  },
+  {
+    "PartNumber": "MHC93451C",
+    "LogicNumber": "MHC93451C",
+    "Category": "12_memory_storage",
+    "Description": "1024 × 4 bipolar PROM",
+    "Description_JP": "1024語×4ビットのバイポーラPROM",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=743"
+    ]
+  }
+]

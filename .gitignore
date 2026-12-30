@@ -1,0 +1,8 @@
+/getstarting/
+/.temp/
+/datasheets/_download/
+/datasheets/.cache/
+__pycache__/
+*.pyc
+*.pdf
+.venv/

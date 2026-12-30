@@ -1,0 +1,1049 @@
+[
+  {
+    "PartNumber": "MH107",
+    "LogicNumber": "MH107",
+    "Category": "08_counters",
+    "Description": "Dual coordinate measurement circuit",
+    "Description_JP": "2軸位置計測・カウント",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=744",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 40
+  },
+  {
+    "PartNumber": "MH107B",
+    "LogicNumber": "MH107B",
+    "Category": "08_counters",
+    "Description": "Coordinate measurement circuit",
+    "Description_JP": "座標計測",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (candidate)",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-obvody-i2l/"
+    ]
+  },
+  {
+    "PartNumber": "MH112",
+    "LogicNumber": "MH112",
+    "Category": "08_counters",
+    "Description": "Programmable frequency divider",
+    "Description_JP": "プログラマブル分周器",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=744",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=774"
+    ],
+    "Pins": 16
+  },
+  {
+    "PartNumber": "MH54192",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54192S",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54193",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54193S",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5490A",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5490AS",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (catalog designation)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-number",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH5490S",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5493A",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH5493AS",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (catalog designation)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-number",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH5493S",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS192",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH54ALS193",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74192",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74192S",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74193",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74193S",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7490",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-mh74xx/"
+    ]
+  },
+  {
+    "PartNumber": "MH7490A",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7490AS",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (catalog designation)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-number",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH7490S",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7493",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://www.hezkyden.cz/shop/tesla-mh74xx/"
+    ]
+  },
+  {
+    "PartNumber": "MH7493A",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH7493AS",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (catalog designation)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-number",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH7493S",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS192",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH74ALS193",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "ALS TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84192",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84192S",
+    "LogicNumber": "74x192",
+    "Category": "08_counters",
+    "Description": "Presettable decade up/down counter",
+    "Description_JP": "プリセット可能な10進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH84193",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH84193S",
+    "LogicNumber": "74x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット可能な2進アップダウンカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-16",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 16,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8490A",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8490AS",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (catalog designation)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-number",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH8490S",
+    "LogicNumber": "74x90",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8493A",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MH8493AS",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (catalog designation)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-number",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ]
+  },
+  {
+    "PartNumber": "MH8493S",
+    "LogicNumber": "74x93",
+    "Category": "08_counters",
+    "Description": "Binary counter",
+    "Description_JP": "2進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "TTL",
+    "Package": "DIL-14",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+      "https://teslakatalog.cz/download/tesla_katalog_1_1986_bw.pdf#page=119"
+    ],
+    "Pins": 14,
+    "isDIP": true
+  },
+  {
+    "PartNumber": "MHB108",
+    "LogicNumber": "MHB108",
+    "Category": "08_counters",
+    "Description": "Decade counter",
+    "Description_JP": "10進カウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Package": "外形未照合",
+    "Classification": "independent-number",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=167"
+    ]
+  },
+  {
+    "PartNumber": "MHB4020",
+    "LogicNumber": "4020",
+    "Category": "08_counters",
+    "Description": "14-stage binary ripple counter",
+    "Description_JP": "14段2進リップルカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4020"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHB4024",
+    "LogicNumber": "4024",
+    "Category": "08_counters",
+    "Description": "7-stage binary ripple counter",
+    "Description_JP": "7段2進リップルカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4024"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHB4029",
+    "LogicNumber": "4029",
+    "Category": "08_counters",
+    "Description": "Presettable up/down counter, binary or BCD-decade",
+    "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4029"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHB4518",
+    "LogicNumber": "4518",
+    "Category": "08_counters",
+    "Description": "Dual BCD up-counter",
+    "Description_JP": "2回路BCDアップカウンタ",
+    "Rarity": "Rare",
+    "CompatiblePartNumbers": [
+      "4518"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4020BC",
+    "LogicNumber": "4020",
+    "Category": "08_counters",
+    "Description": "14-stage binary ripple counter",
+    "Description_JP": "14段2進リップルカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4020"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4024BC",
+    "LogicNumber": "4024",
+    "Category": "08_counters",
+    "Description": "7-stage binary ripple counter",
+    "Description_JP": "7段2進リップルカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4024"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4029BC",
+    "LogicNumber": "4029",
+    "Category": "08_counters",
+    "Description": "Presettable up/down counter, binary or BCD-decade",
+    "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4029"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHC4518BC",
+    "LogicNumber": "4518",
+    "Category": "08_counters",
+    "Description": "Dual BCD up-counter",
+    "Description_JP": "2回路BCDアップカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4518"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4020B",
+    "LogicNumber": "4020",
+    "Category": "08_counters",
+    "Description": "14-stage binary ripple counter",
+    "Description_JP": "14段2進リップルカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4020"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4024B",
+    "LogicNumber": "4024",
+    "Category": "08_counters",
+    "Description": "7-stage binary ripple counter",
+    "Description_JP": "7段2進リップルカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4024"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4029B",
+    "LogicNumber": "4029",
+    "Category": "08_counters",
+    "Description": "Presettable up/down counter, binary or BCD-decade",
+    "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4029"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  },
+  {
+    "PartNumber": "MHF4518B",
+    "LogicNumber": "4518",
+    "Category": "08_counters",
+    "Description": "Dual BCD up-counter",
+    "Description_JP": "2回路BCDアップカウンタ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4518"
+    ],
+    "Manufacturer": "TESLA (Czechoslovakia)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "number-reference",
+    "Verification": "catalog-function",
+    "Sources": [
+      "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+    ]
+  }
+]
