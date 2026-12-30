@@ -71,10 +71,33 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=135"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=135",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
     "Pins": 24,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "WEMA 印刷16頁の 3214 行を参照。8214 行の UCY74S414N とは機能で比較。"
+  },
+  {
+    "PartNumber": "MH8214",
+    "LogicNumber": "MH8214",
+    "Category": "14_system_controllers_timing",
+    "Description": "Eight-level priority interrupt control unit",
+    "Description_JP": "8段階割込み優先度コントローラ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8214",
+      "74x414"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x414 による。量産・外形は未確認。"
   },
   {
     "PartNumber": "MH8224",
@@ -106,7 +129,10 @@
     "Description": "System controller for 8080A",
     "Description_JP": "8080A用システム制御器",
     "Rarity": "",
-    "CompatiblePartNumbers": [],
+    "CompatiblePartNumbers": [
+      "8228",
+      "74x428"
+    ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "Schottky TTL",
     "Package": "DIL-28",
@@ -114,13 +140,33 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
     "Pins": 28,
     "isDIP": true,
-    "ExternalNumbers": [
-      "8228"
-    ]
+    "ComparisonNote": "WEMA 印刷16頁の 8228 行を参照。原表の MH8228 に * あり（当時の生産予定）。"
+  },
+  {
+    "PartNumber": "MH8238",
+    "LogicNumber": "MH8238",
+    "Category": "14_system_controllers_timing",
+    "Description": "8080A system controller and bus driver with advanced write signals",
+    "Description_JP": "8080A用システムコントローラ兼バスドライバ（書込み信号先行）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8238",
+      "74x438"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x438 による。原表の型番に * あり（当時の生産予定）。量産・外形は未確認。"
   },
   {
     "PartNumber": "MHA1116",

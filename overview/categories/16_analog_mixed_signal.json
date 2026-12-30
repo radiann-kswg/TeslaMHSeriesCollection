@@ -168,7 +168,8 @@
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4046"
+      "4046",
+      "74x4046"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -177,7 +178,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4046 は 4000 系の 4046 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4047",
@@ -208,7 +210,8 @@
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4066"
+      "4066",
+      "74x4066"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -217,7 +220,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB576",
@@ -408,7 +412,8 @@
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4046"
+      "4046",
+      "74x4046"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -417,7 +422,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4046 は 4000 系の 4046 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4047BC",
@@ -448,7 +454,8 @@
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4066"
+      "4066",
+      "74x4066"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -457,7 +464,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4046B",
@@ -467,7 +475,8 @@
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4046"
+      "4046",
+      "74x4046"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -476,7 +485,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4046 は 4000 系の 4046 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4047B",
@@ -507,7 +517,8 @@
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4066"
+      "4066",
+      "74x4066"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -516,7 +527,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF7533J",

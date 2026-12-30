@@ -59,6 +59,26 @@
     "isDIP": true
   },
   {
+    "PartNumber": "MH74184",
+    "LogicNumber": "74x184",
+    "Category": "10_arithmetic",
+    "Description": "BCD to binary converter, open-collector outputs",
+    "Description_JP": "BCD-バイナリ変換器（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x184"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15"
+    ],
+    "ComparisonNote": "WEMA 印刷14頁。機能名は比較先 74x184 による。量産・外形は未確認。"
+  },
+  {
     "PartNumber": "MHB7001",
     "LogicNumber": "MHB7001",
     "Category": "10_arithmetic",

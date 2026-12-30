@@ -1,6 +1,6 @@
 # TeslaMHSeriesCollection
 
-チェコスロバキアの TESLA 製 MH シリーズを、刻印に対応する型番とロジック番号の両方から引ける資料集です。**559型番・222種類のロジック番号**を17分類に整理しています。計画品や調査候補を含むため、製造が確認された品種数とは異なります。
+チェコスロバキアの TESLA 製 MH シリーズを、刻印に対応する型番とロジック番号の両方から引ける資料集です。**567型番・230種類のロジック番号**を17分類に整理しています。計画品や調査候補を含むため、製造が確認された品種数とは異なります。
 
 ## できること
 
@@ -15,6 +15,8 @@
 | 入手性と判断の保留 | [レア度](docs/rarity.md) |
 | 出力段とゲートの接続 | [TeslaMHSeriesStructure](https://github.com/radiann-kswg/TeslaMHSeriesStructure) |
 
+番号別索引は主番号と比較先の両方を掲載します。例として [MHF4051B](usage/parts/MHF4051B/MHF4051B.md) は 4051 と 74x4051 から引けます。[WEMA の対照表](https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17)にのみ見える型番は調査候補です。[収録基準と保留](work-in-progress/2026-12-30_crossref.md)も参照してください。
+
 ## 型番の読み方
 
 ![MH74S03S を MH・74・S・03・S に分け、系列・温度・回路・番号・信頼性の区分として読む。標準 TTL と CMOS 4000 の接頭辞ごとの使用温度と、読み違えやすい MH7403S・MHF4030B・MHB4032・MHB192 の検索キー](docs/design/images/part_number.png)
@@ -27,9 +29,9 @@
 
 ## 収録範囲
 
-[公開マスター](overview/tesla_mh_series_ic_overview.json) の `PartNumber` は TESLA 型番、`LogicNumber` は横断検索用のキーです。74系が336型番、4000系が89型番、元の型番をキーにしたものが134型番です。ファイル名だけは型番中の `/` を `_` に替えています。
+[公開マスター](overview/tesla_mh_series_ic_overview.json) の `PartNumber` は TESLA 型番、`LogicNumber` は横断検索用のキーです。74系が338型番、4000系が90型番、元の型番をキーにしたものが139型番です。ファイル名だけは型番中の `/` を `_` に替えています。
 
-`CompatiblePartNumbers` は他系列のマスターに存在する比較候補です。7400に331件、4000に84件、VariousDIPに2件の計417対応です。未収録の番号は `ExternalNumbers` に分けました。対応先に共通するピン表は各系列の資料を参照してください。
+`CompatiblePartNumbers` は他系列のマスターに存在する比較候補です。7400に375件、4000に85件、VariousDIPに10件の計470対応です。未収録の番号は `ExternalNumbers` に分けました。対応先に共通するピン表は各系列の資料を参照してください。
 
 | Verification | 件数 | 資料から分かること |
 |---|---:|---|
@@ -39,7 +41,7 @@
 | planned | 24 | 計画品。年次注記は量産開始の証明には使わない |
 | announcement | 2 | 予告 |
 | grouped | 2 | 複数の表記をまとめた掲載 |
-| research-lead | 13 | 二次情報のみ。メーカー型番の確認待ち |
+| research-lead | 21 | 二次情報のみ。メーカー型番の確認待ち |
 
 資料の版とページ対応は[出典案内](datasheets/README.md)に記載しています。
 

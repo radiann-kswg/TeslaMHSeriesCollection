@@ -349,7 +349,8 @@
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4015"
+      "4015",
+      "74x4015"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -358,7 +359,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4015 は 4000 系の 4015 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4032",
@@ -483,7 +485,8 @@
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4015"
+      "4015",
+      "74x4015"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -492,7 +495,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4015 は 4000 系の 4015 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4035BC",
@@ -561,7 +565,8 @@
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4015"
+      "4015",
+      "74x4015"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -570,7 +575,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4015 は 4000 系の 4015 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4035B",

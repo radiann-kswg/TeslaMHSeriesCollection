@@ -96,7 +96,10 @@
     "Description": "One-of-eight decoder",
     "Description_JP": "3入力8出力デコーダ",
     "Rarity": "Rare",
-    "CompatiblePartNumbers": [],
+    "CompatiblePartNumbers": [
+      "8205",
+      "74x405"
+    ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "Schottky TTL",
     "Package": "DIL-16",
@@ -104,10 +107,12 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
     "Pins": 16,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "WEMA 印刷16頁の 3205 行を参照。8205 行の UCY74S405N とは機能で比較。"
   },
   {
     "PartNumber": "MH54154",
@@ -349,6 +354,27 @@
     "CatalogYearNote": "1991"
   },
   {
+    "PartNumber": "MH8205",
+    "LogicNumber": "MH8205",
+    "Category": "06_encoders_decoders",
+    "Description": "High-speed 1-out-of-8 binary decoder",
+    "Description_JP": "3入力8出力バイナリデコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8205",
+      "74x405"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x405 による。量産・外形は未確認。"
+  },
+  {
     "PartNumber": "MH84154",
     "LogicNumber": "74x154",
     "Category": "06_encoders_decoders",
@@ -490,6 +516,27 @@
     ],
     "Pins": 16,
     "isDIP": true
+  },
+  {
+    "PartNumber": "MHB4028",
+    "LogicNumber": "4028",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-decimal decoder",
+    "Description_JP": "BCD→10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4028",
+      "74x4028"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=13"
+    ],
+    "ComparisonNote": "WEMA 印刷12頁の CD4028B 行。原表の * は生産予定。74x4028 は 4000 系を介した機能比較。量産・外形は未確認。"
   },
   {
     "PartNumber": "MHB4311",

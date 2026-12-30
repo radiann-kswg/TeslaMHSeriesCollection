@@ -6,7 +6,10 @@
     "Description": "8-bit I/O latch with three-state outputs",
     "Description_JP": "3状態出力付き8ビット入出力ラッチ",
     "Rarity": "",
-    "CompatiblePartNumbers": [],
+    "CompatiblePartNumbers": [
+      "8212",
+      "74x412"
+    ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "Schottky TTL",
     "Package": "1989年版のDIL-16と旧資料のIO-15を要照合",
@@ -14,11 +17,10 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
-    "ExternalNumbers": [
-      "8212"
-    ]
+    "ComparisonNote": "WEMA 印刷16頁の 3212 行を参照。8212 行の UCY74S412N とは機能で比較。"
   },
   {
     "PartNumber": "MH3216",
@@ -38,8 +40,10 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
-    ]
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁の 3216 行を参照。8216 行の UCY74S416N とは機能で比較。"
   },
   {
     "PartNumber": "MH3226",
@@ -107,6 +111,27 @@
     ],
     "Pins": 20,
     "isDIP": true
+  },
+  {
+    "PartNumber": "MH8216",
+    "LogicNumber": "MH8216",
+    "Category": "15_interfaces_links",
+    "Description": "4-bit non-inverting bidirectional bus driver/receiver, three-state outputs",
+    "Description_JP": "4ビット非反転双方向バス送受信器（3ステート出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8216",
+      "74x416"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x416 による。量産・外形は未確認。"
   },
   {
     "PartNumber": "MH8641",

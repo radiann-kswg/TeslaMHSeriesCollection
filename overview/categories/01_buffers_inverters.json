@@ -1546,7 +1546,8 @@
     "Description_JP": "6回路反転バッファ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4049"
+      "4049",
+      "74x4049"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -1555,7 +1556,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4049 は 4000 系の 4049 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4050",
@@ -1565,7 +1567,8 @@
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4050"
+      "4050",
+      "74x4050"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -1574,7 +1577,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4050 は 4000 系の 4050 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4503",
@@ -1603,7 +1607,8 @@
     "Description_JP": "6回路反転バッファ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4049"
+      "4049",
+      "74x4049"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -1612,7 +1617,8 @@
     "Verification": "grouped",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4049 は 4000 系の 4049 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4050BC",
@@ -1622,7 +1628,8 @@
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4050"
+      "4050",
+      "74x4050"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -1631,7 +1638,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4050 は 4000 系の 4050 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4503BC",
@@ -1679,7 +1687,8 @@
     "Description_JP": "6回路反転バッファ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4049"
+      "4049",
+      "74x4049"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -1688,7 +1697,8 @@
     "Verification": "grouped",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4049 は 4000 系の 4049 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4050B",
@@ -1698,7 +1708,8 @@
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4050"
+      "4050",
+      "74x4050"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -1707,7 +1718,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4050 は 4000 系の 4050 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4503B",

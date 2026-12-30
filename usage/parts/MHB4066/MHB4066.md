@@ -8,7 +8,9 @@ Quad bilateral analog switch
 - 分類　[16_analog_mixed_signal](../../../overview/categories/16_analog_mixed_signal.json)
 - 外形　外形未照合
 - 技術　CMOS
+- 対照の根拠　74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。
 - 比較候補　[4066](https://github.com/radiann-kswg/4000SeriesCollection/tree/main/overview)（4000SeriesCollection）
+- 比較候補　[74x4066](https://github.com/radiann-kswg/7400SeriesCollection/tree/main/overview)（7400SeriesCollection）
 
 ## 資料
 

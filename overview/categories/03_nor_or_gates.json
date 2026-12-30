@@ -156,7 +156,8 @@
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4002"
+      "4002",
+      "74x4002"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -167,7 +168,8 @@
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
     ],
     "Pins": 14,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "74 系の比較先 74x4002 は 4000 系の 4002 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4001BC",
@@ -198,7 +200,8 @@
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4002"
+      "4002",
+      "74x4002"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -209,7 +212,8 @@
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
     ],
     "Pins": 14,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "74 系の比較先 74x4002 は 4000 系の 4002 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4001B",
@@ -240,7 +244,8 @@
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4002"
+      "4002",
+      "74x4002"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -251,6 +256,7 @@
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
     ],
     "Pins": 14,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "74 系の比較先 74x4002 は 4000 系の 4002 を介した機能対応。電源範囲・論理レベルを要照合。"
   }
 ]

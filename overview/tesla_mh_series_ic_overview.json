@@ -392,7 +392,10 @@
     "Description": "One-of-eight decoder",
     "Description_JP": "3入力8出力デコーダ",
     "Rarity": "Rare",
-    "CompatiblePartNumbers": [],
+    "CompatiblePartNumbers": [
+      "8205",
+      "74x405"
+    ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "Schottky TTL",
     "Package": "DIL-16",
@@ -400,10 +403,12 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
     "Pins": 16,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "WEMA 印刷16頁の 3205 行を参照。8205 行の UCY74S405N とは機能で比較。"
   },
   {
     "PartNumber": "MH3212",
@@ -412,7 +417,10 @@
     "Description": "8-bit I/O latch with three-state outputs",
     "Description_JP": "3状態出力付き8ビット入出力ラッチ",
     "Rarity": "",
-    "CompatiblePartNumbers": [],
+    "CompatiblePartNumbers": [
+      "8212",
+      "74x412"
+    ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "Schottky TTL",
     "Package": "1989年版のDIL-16と旧資料のIO-15を要照合",
@@ -420,11 +428,10 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
-    "ExternalNumbers": [
-      "8212"
-    ]
+    "ComparisonNote": "WEMA 印刷16頁の 3212 行を参照。8212 行の UCY74S412N とは機能で比較。"
   },
   {
     "PartNumber": "MH3214",
@@ -444,10 +451,12 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=135"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=135",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
     "Pins": 24,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "WEMA 印刷16頁の 3214 行を参照。8214 行の UCY74S414N とは機能で比較。"
   },
   {
     "PartNumber": "MH3216",
@@ -467,8 +476,10 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131"
-    ]
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=131",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁の 3216 行を参照。8216 行の UCY74S416N とは機能で比較。"
   },
   {
     "PartNumber": "MH3226",
@@ -3449,6 +3460,26 @@
     ]
   },
   {
+    "PartNumber": "MH74184",
+    "LogicNumber": "74x184",
+    "Category": "10_arithmetic",
+    "Description": "BCD to binary converter, open-collector outputs",
+    "Description_JP": "BCD-バイナリ変換器（オープンコレクタ出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x184"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15"
+    ],
+    "ComparisonNote": "WEMA 印刷14頁。機能名は比較先 74x184 による。量産・外形は未確認。"
+  },
+  {
     "PartNumber": "MH74188",
     "LogicNumber": "74x188",
     "Category": "12_memory_storage",
@@ -4194,7 +4225,8 @@
     "Classification": "research-lead",
     "Verification": "research-lead",
     "Sources": [
-      "https://www.hezkyden.cz/shop/tesla-mh74xx/"
+      "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7"
     ]
   },
   {
@@ -4275,7 +4307,8 @@
     "Classification": "research-lead",
     "Verification": "research-lead",
     "Sources": [
-      "https://www.hezkyden.cz/shop/tesla-mh74xx/"
+      "https://www.hezkyden.cz/shop/tesla-mh74xx/",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=7"
     ]
   },
   {
@@ -5380,6 +5413,26 @@
     ]
   },
   {
+    "PartNumber": "MH74S114",
+    "LogicNumber": "74x114",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK negative-edge-triggered flip-flop, preset, shared clock and clear",
+    "Description_JP": "2回路JK負エッジトリガFF（プリセット、共有クロック・クリア）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x114"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "Schottky TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9"
+    ],
+    "ComparisonNote": "WEMA 印刷8頁。機能名は比較先 74x114 による。量産・外形は未確認。"
+  },
+  {
     "PartNumber": "MH74S187",
     "LogicNumber": "74x187",
     "Category": "12_memory_storage",
@@ -5809,6 +5862,90 @@
     "isDIP": true
   },
   {
+    "PartNumber": "MH8205",
+    "LogicNumber": "MH8205",
+    "Category": "06_encoders_decoders",
+    "Description": "High-speed 1-out-of-8 binary decoder",
+    "Description_JP": "3入力8出力バイナリデコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8205",
+      "74x405"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x405 による。量産・外形は未確認。"
+  },
+  {
+    "PartNumber": "MH8212",
+    "LogicNumber": "MH8212",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit input/output port with three-state outputs",
+    "Description_JP": "3状態出力付き8ビット入出力ポート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8212",
+      "74x412"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x412 による。量産・外形は未確認。"
+  },
+  {
+    "PartNumber": "MH8214",
+    "LogicNumber": "MH8214",
+    "Category": "14_system_controllers_timing",
+    "Description": "Eight-level priority interrupt control unit",
+    "Description_JP": "8段階割込み優先度コントローラ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8214",
+      "74x414"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x414 による。量産・外形は未確認。"
+  },
+  {
+    "PartNumber": "MH8216",
+    "LogicNumber": "MH8216",
+    "Category": "15_interfaces_links",
+    "Description": "4-bit non-inverting bidirectional bus driver/receiver, three-state outputs",
+    "Description_JP": "4ビット非反転双方向バス送受信器（3ステート出力）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8216",
+      "74x416"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x416 による。量産・外形は未確認。"
+  },
+  {
     "PartNumber": "MH8224",
     "LogicNumber": "MH8224",
     "Category": "14_system_controllers_timing",
@@ -5838,7 +5975,10 @@
     "Description": "System controller for 8080A",
     "Description_JP": "8080A用システム制御器",
     "Rarity": "",
-    "CompatiblePartNumbers": [],
+    "CompatiblePartNumbers": [
+      "8228",
+      "74x428"
+    ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "Schottky TTL",
     "Package": "DIL-28",
@@ -5846,13 +5986,33 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741",
-      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132"
+      "https://svetelektro.com/Download/Katalog_tesla.pdf#page=132",
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
     ],
     "Pins": 28,
     "isDIP": true,
-    "ExternalNumbers": [
-      "8228"
-    ]
+    "ComparisonNote": "WEMA 印刷16頁の 8228 行を参照。原表の MH8228 に * あり（当時の生産予定）。"
+  },
+  {
+    "PartNumber": "MH8238",
+    "LogicNumber": "MH8238",
+    "Category": "14_system_controllers_timing",
+    "Description": "8080A system controller and bus driver with advanced write signals",
+    "Description_JP": "8080A用システムコントローラ兼バスドライバ（書込み信号先行）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8238",
+      "74x438"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x438 による。原表の型番に * あり（当時の生産予定）。量産・外形は未確認。"
   },
   {
     "PartNumber": "MH82S11",
@@ -8395,7 +8555,8 @@
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4002"
+      "4002",
+      "74x4002"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8406,7 +8567,8 @@
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
     ],
     "Pins": 14,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "74 系の比較先 74x4002 は 4000 系の 4002 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4006",
@@ -8522,7 +8684,8 @@
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4015"
+      "4015",
+      "74x4015"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8531,7 +8694,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4015 は 4000 系の 4015 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4020",
@@ -8541,7 +8705,8 @@
     "Description_JP": "14段2進リップルカウンタ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4020"
+      "4020",
+      "74x4020"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8550,7 +8715,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4020 は 4000 系の 4020 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4024",
@@ -8560,7 +8726,8 @@
     "Description_JP": "7段2進リップルカウンタ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4024"
+      "4024",
+      "74x4024"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8569,7 +8736,29 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4024 は 4000 系の 4024 を介した機能対応。電源範囲・論理レベルを要照合。"
+  },
+  {
+    "PartNumber": "MHB4028",
+    "LogicNumber": "4028",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-decimal decoder",
+    "Description_JP": "BCD→10進デコーダ",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "4028",
+      "74x4028"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "CMOS",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=13"
+    ],
+    "ComparisonNote": "WEMA 印刷12頁の CD4028B 行。原表の * は生産予定。74x4028 は 4000 系を介した機能比較。量産・外形は未確認。"
   },
   {
     "PartNumber": "MHB4029",
@@ -8654,7 +8843,8 @@
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4046"
+      "4046",
+      "74x4046"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8663,7 +8853,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4046 は 4000 系の 4046 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4047",
@@ -8694,7 +8885,8 @@
     "Description_JP": "6回路反転バッファ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4049"
+      "4049",
+      "74x4049"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8703,7 +8895,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4049 は 4000 系の 4049 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4050",
@@ -8713,7 +8906,8 @@
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4050"
+      "4050",
+      "74x4050"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8722,7 +8916,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4050 は 4000 系の 4050 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4051",
@@ -8732,7 +8927,8 @@
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4051"
+      "4051",
+      "74x4051"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8741,7 +8937,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4051 は 4000 系の 4051 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4052",
@@ -8751,7 +8948,8 @@
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4052"
+      "4052",
+      "74x4052"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8760,7 +8958,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4052 は 4000 系の 4052 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4053",
@@ -8770,7 +8969,8 @@
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4053"
+      "4053",
+      "74x4053"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8779,7 +8979,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4053 は 4000 系の 4053 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4066",
@@ -8789,7 +8990,8 @@
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4066"
+      "4066",
+      "74x4066"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -8798,7 +9000,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4068",
@@ -9954,7 +10157,8 @@
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4002"
+      "4002",
+      "74x4002"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -9965,7 +10169,8 @@
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
     ],
     "Pins": 14,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "74 系の比較先 74x4002 は 4000 系の 4002 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4006BC",
@@ -10081,7 +10286,8 @@
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4015"
+      "4015",
+      "74x4015"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10090,7 +10296,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4015 は 4000 系の 4015 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4020BC",
@@ -10100,7 +10307,8 @@
     "Description_JP": "14段2進リップルカウンタ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4020"
+      "4020",
+      "74x4020"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10109,7 +10317,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4020 は 4000 系の 4020 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4024BC",
@@ -10119,7 +10328,8 @@
     "Description_JP": "7段2進リップルカウンタ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4024"
+      "4024",
+      "74x4024"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10128,7 +10338,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4024 は 4000 系の 4024 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4029BC",
@@ -10197,7 +10408,8 @@
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4046"
+      "4046",
+      "74x4046"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10206,7 +10418,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4046 は 4000 系の 4046 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4047BC",
@@ -10237,7 +10450,8 @@
     "Description_JP": "6回路反転バッファ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4049"
+      "4049",
+      "74x4049"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10246,7 +10460,8 @@
     "Verification": "grouped",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4049 は 4000 系の 4049 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4050BC",
@@ -10256,7 +10471,8 @@
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4050"
+      "4050",
+      "74x4050"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10265,7 +10481,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4050 は 4000 系の 4050 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4051BC",
@@ -10275,7 +10492,8 @@
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4051"
+      "4051",
+      "74x4051"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10284,7 +10502,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4051 は 4000 系の 4051 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4052BC",
@@ -10294,7 +10513,8 @@
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4052"
+      "4052",
+      "74x4052"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10303,7 +10523,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4052 は 4000 系の 4052 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4053BC",
@@ -10313,7 +10534,8 @@
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4053"
+      "4053",
+      "74x4053"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10322,7 +10544,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4053 は 4000 系の 4053 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4066BC",
@@ -10332,7 +10555,8 @@
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4066"
+      "4066",
+      "74x4066"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10341,7 +10565,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4068BC",
@@ -10669,7 +10894,8 @@
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4002"
+      "4002",
+      "74x4002"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10680,7 +10906,8 @@
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
     ],
     "Pins": 14,
-    "isDIP": true
+    "isDIP": true,
+    "ComparisonNote": "74 系の比較先 74x4002 は 4000 系の 4002 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4006B",
@@ -10774,7 +11001,8 @@
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4015"
+      "4015",
+      "74x4015"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10783,7 +11011,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4015 は 4000 系の 4015 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4020B",
@@ -10793,7 +11022,8 @@
     "Description_JP": "14段2進リップルカウンタ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4020"
+      "4020",
+      "74x4020"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10802,7 +11032,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4020 は 4000 系の 4020 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4024B",
@@ -10812,7 +11043,8 @@
     "Description_JP": "7段2進リップルカウンタ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4024"
+      "4024",
+      "74x4024"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10821,7 +11053,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4024 は 4000 系の 4024 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4029B",
@@ -10890,7 +11123,8 @@
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4046"
+      "4046",
+      "74x4046"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10899,7 +11133,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4046 は 4000 系の 4046 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4047B",
@@ -10930,7 +11165,8 @@
     "Description_JP": "6回路反転バッファ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4049"
+      "4049",
+      "74x4049"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10939,7 +11175,8 @@
     "Verification": "grouped",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4049 は 4000 系の 4049 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4050B",
@@ -10949,7 +11186,8 @@
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4050"
+      "4050",
+      "74x4050"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10958,7 +11196,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4050 は 4000 系の 4050 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4051B",
@@ -10968,7 +11207,8 @@
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4051"
+      "4051",
+      "74x4051"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10977,7 +11217,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4051 は 4000 系の 4051 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4052B",
@@ -10987,7 +11228,8 @@
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4052"
+      "4052",
+      "74x4052"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -10996,7 +11238,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4052 は 4000 系の 4052 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4053B",
@@ -11006,7 +11249,8 @@
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4053"
+      "4053",
+      "74x4053"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -11015,7 +11259,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4053 は 4000 系の 4053 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4066B",
@@ -11025,7 +11270,8 @@
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4066"
+      "4066",
+      "74x4066"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -11034,7 +11280,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4066 は 4000 系の 4066 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4068B",

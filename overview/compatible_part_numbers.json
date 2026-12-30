@@ -1,5 +1,33 @@
 [
   {
+    "PartNumber": "MH3205",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8205",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+  },
+  {
+    "PartNumber": "MH3205",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x405",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+  },
+  {
+    "PartNumber": "MH3212",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8212",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+  },
+  {
+    "PartNumber": "MH3212",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x412",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+  },
+  {
     "PartNumber": "MH3214",
     "Collection": "VariousDIPSeriesCollection",
     "GenericPartNumber": "8214",
@@ -952,6 +980,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731"
   },
   {
+    "PartNumber": "MH74184",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x184",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=15"
+  },
+  {
     "PartNumber": "MH74188",
     "Collection": "7400SeriesCollection",
     "GenericPartNumber": "74x188",
@@ -1589,6 +1624,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734"
   },
   {
+    "PartNumber": "MH74S114",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x114",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9"
+  },
+  {
     "PartNumber": "MH74S187",
     "Collection": "7400SeriesCollection",
     "GenericPartNumber": "74x187",
@@ -1720,6 +1762,90 @@
     "GenericPartNumber": "74x74",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734"
+  },
+  {
+    "PartNumber": "MH8205",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8205",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8205",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x405",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8212",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8212",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8212",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x412",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8214",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8214",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8214",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x414",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8216",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8216",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8216",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x416",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8228",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8228",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+  },
+  {
+    "PartNumber": "MH8228",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x428",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=741"
+  },
+  {
+    "PartNumber": "MH8238",
+    "Collection": "VariousDIPSeriesCollection",
+    "GenericPartNumber": "8238",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+  },
+  {
+    "PartNumber": "MH8238",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x438",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
   },
   {
     "PartNumber": "MH8400",
@@ -2310,6 +2436,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
   },
   {
+    "PartNumber": "MHB4002",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4002",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+  },
+  {
     "PartNumber": "MHB4006",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4006",
@@ -2345,9 +2478,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHB4015",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4015",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHB4020",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4020",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHB4020",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4020",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
@@ -2357,6 +2504,27 @@
     "GenericPartNumber": "4024",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHB4024",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4024",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHB4028",
+    "Collection": "4000SeriesCollection",
+    "GenericPartNumber": "4028",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=13"
+  },
+  {
+    "PartNumber": "MHB4028",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4028",
+    "Relationship": "機能・番号の比較候補（二次情報）。交換可否は未確認",
+    "Source": "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=13"
   },
   {
     "PartNumber": "MHB4029",
@@ -2387,6 +2555,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
   {
+    "PartNumber": "MHB4046",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4046",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
     "PartNumber": "MHB4047",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4047",
@@ -2401,9 +2576,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
   {
+    "PartNumber": "MHB4049",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4049",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
     "PartNumber": "MHB4050",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4050",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
+    "PartNumber": "MHB4050",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4050",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
@@ -2415,9 +2604,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHB4051",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4051",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHB4052",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4052",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHB4052",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4052",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
@@ -2429,9 +2632,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHB4053",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4053",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHB4066",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4066",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
+    "PartNumber": "MHB4066",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4066",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
@@ -2513,6 +2730,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
   },
   {
+    "PartNumber": "MHC4002BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4002",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+  },
+  {
     "PartNumber": "MHC4006BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4006",
@@ -2548,6 +2772,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHC4015BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4015",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHC4020BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4020",
@@ -2555,9 +2786,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHC4020BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4020",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHC4024BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4024",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHC4024BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4024",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
@@ -2590,6 +2835,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
   {
+    "PartNumber": "MHC4046BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4046",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
     "PartNumber": "MHC4047BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4047",
@@ -2604,9 +2856,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
   {
+    "PartNumber": "MHC4049BC/UBC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4049",
+    "Relationship": "機能・番号の比較候補（併記）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
     "PartNumber": "MHC4050BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4050",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
+    "PartNumber": "MHC4050BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4050",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
@@ -2618,9 +2884,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHC4051BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4051",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHC4052BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4052",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHC4052BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4052",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
@@ -2632,9 +2912,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHC4053BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4053",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHC4066BC",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4066",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
+    "PartNumber": "MHC4066BC",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4066",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
@@ -2730,6 +3024,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
   },
   {
+    "PartNumber": "MHF4002B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4002",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738"
+  },
+  {
     "PartNumber": "MHF4006B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4006",
@@ -2765,6 +3066,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHF4015B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4015",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHF4020B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4020",
@@ -2772,9 +3080,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHF4020B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4020",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHF4024B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4024",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHF4024B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4024",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
@@ -2807,6 +3129,13 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
   {
+    "PartNumber": "MHF4046B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4046",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
     "PartNumber": "MHF4047B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4047",
@@ -2821,9 +3150,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
   {
+    "PartNumber": "MHF4049/UB",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4049",
+    "Relationship": "機能・番号の比較候補（併記）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
     "PartNumber": "MHF4050B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4050",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
+    "PartNumber": "MHF4050B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4050",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },
@@ -2835,9 +3178,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHF4051B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4051",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHF4052B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4052",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
+    "PartNumber": "MHF4052B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4052",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
@@ -2849,9 +3206,23 @@
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
   },
   {
+    "PartNumber": "MHF4053B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4053",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
+  },
+  {
     "PartNumber": "MHF4066B",
     "Collection": "4000SeriesCollection",
     "GenericPartNumber": "4066",
+    "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
+    "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
+  },
+  {
+    "PartNumber": "MHF4066B",
+    "Collection": "7400SeriesCollection",
+    "GenericPartNumber": "74x4066",
     "Relationship": "機能・番号の比較候補（機能掲載）。交換可否は未確認",
     "Source": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=740"
   },

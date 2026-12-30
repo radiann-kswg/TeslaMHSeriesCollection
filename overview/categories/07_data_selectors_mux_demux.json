@@ -475,7 +475,8 @@
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4051"
+      "4051",
+      "74x4051"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -484,7 +485,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4051 は 4000 系の 4051 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4052",
@@ -494,7 +496,8 @@
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4052"
+      "4052",
+      "74x4052"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -503,7 +506,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4052 は 4000 系の 4052 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHB4053",
@@ -513,7 +517,8 @@
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Rare",
     "CompatiblePartNumbers": [
-      "4053"
+      "4053",
+      "74x4053"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -522,7 +527,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4053 は 4000 系の 4053 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4051BC",
@@ -532,7 +538,8 @@
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4051"
+      "4051",
+      "74x4051"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -541,7 +548,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4051 は 4000 系の 4051 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4052BC",
@@ -551,7 +559,8 @@
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4052"
+      "4052",
+      "74x4052"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -560,7 +569,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4052 は 4000 系の 4052 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHC4053BC",
@@ -570,7 +580,8 @@
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4053"
+      "4053",
+      "74x4053"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -579,7 +590,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4053 は 4000 系の 4053 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4051B",
@@ -589,7 +601,8 @@
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4051"
+      "4051",
+      "74x4051"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -598,7 +611,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4051 は 4000 系の 4051 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4052B",
@@ -608,7 +622,8 @@
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4052"
+      "4052",
+      "74x4052"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -617,7 +632,8 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4052 は 4000 系の 4052 を介した機能対応。電源範囲・論理レベルを要照合。"
   },
   {
     "PartNumber": "MHF4053B",
@@ -627,7 +643,8 @@
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "",
     "CompatiblePartNumbers": [
-      "4053"
+      "4053",
+      "74x4053"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
@@ -636,6 +653,7 @@
     "Verification": "catalog-function",
     "Sources": [
       "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739"
-    ]
+    ],
+    "ComparisonNote": "74 系の比較先 74x4053 は 4000 系の 4053 を介した機能対応。電源範囲・論理レベルを要照合。"
   }
 ]

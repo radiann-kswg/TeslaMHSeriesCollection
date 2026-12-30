@@ -29,7 +29,7 @@ def collection(key):
         return "7400SeriesCollection"
     if re.fullmatch(r"4[0-9]{3,4}", key):
         return "4000SeriesCollection"
-    if key in {"8214", "8216"}:
+    if key in {"8205", "8212", "8214", "8216", "8228", "8238"}:
         return "VariousDIPSeriesCollection"
     raise ValueError(f"unknown target: {key}")
 
@@ -112,7 +112,11 @@ def rendered(rows, books, evidence):
             details.append("- 技術　" + row["Technology"])
         if row.get("CatalogYearNote"):
             details.append("- 資料中の年次注記　" + str(row["CatalogYearNote"]))
+        if row.get("ComparisonNote"):
+            details.append("- 対照の根拠　" + row["ComparisonNote"])
         for ref in row["CompatiblePartNumbers"]:
+            if ref != key:
+                groups[ref].append(link)
             target = collection(ref)
             refs.append(dict(PartNumber=part, Collection=target, GenericPartNumber=ref,
                              Relationship=f"機能・番号の比較候補（{status}）。交換可否は未確認",
@@ -128,6 +132,8 @@ def rendered(rows, books, evidence):
                 label = f"{meta['DocumentId']}（{meta['Revision']}）PDF {anchor.removeprefix('page=')}頁"
                 primary.append(dict(ExactPartNumber=part, Manufacturer="TESLA", **meta,
                                     Url=url, Notes=status))
+            elif book.endswith("/service-chip-soviet-replacements-1983.pdf"):
+                label = "WEMA 対照表（1983 年）PDF " + anchor.removeprefix("page=") + " 頁"
             else:
                 label = "二次情報" if row["Verification"] == "research-lead" else "旧版からの参照（再確認待ち）"
             details.append(f"- [{label}]({url})")
@@ -150,7 +156,7 @@ def rendered(rows, books, evidence):
     yield "datasheets/datasheet_sources.json", dump(sources)
     yield "usage/index.md", "\n".join(index) + "\n"
     reverse = ["# ロジック番号から引く", "", "[全型番](index.md) · [他系列への対応表](../overview/compatible_part_numbers.json)",
-               "", "MH で始まるキーは独自番号です。MH3214 と MH3216 の比較候補も対応表にあります。",
+               "", "MH で始まるキーは独自番号です。独自番号に加え、他系列の比較番号からも引けます。各型番の資料区分は型番ページで確認してください。",
                "", "| 番号 | TESLA 型番 |", "|---|---|"]
     for key, links in sorted(groups.items()):
         reverse.append(f"| {key} | {', '.join(links)} |")

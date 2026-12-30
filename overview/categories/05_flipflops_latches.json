@@ -680,6 +680,26 @@
     ]
   },
   {
+    "PartNumber": "MH74S114",
+    "LogicNumber": "74x114",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual JK negative-edge-triggered flip-flop, preset, shared clock and clear",
+    "Description_JP": "2回路JK負エッジトリガFF（プリセット、共有クロック・クリア）",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "74x114"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "Schottky TTL",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=9"
+    ],
+    "ComparisonNote": "WEMA 印刷8頁。機能名は比較先 74x114 による。量産・外形は未確認。"
+  },
+  {
     "PartNumber": "MH74S74",
     "LogicNumber": "74x74",
     "Category": "05_flipflops_latches",
@@ -721,6 +741,27 @@
     ],
     "Pins": 14,
     "isDIP": true
+  },
+  {
+    "PartNumber": "MH8212",
+    "LogicNumber": "MH8212",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit input/output port with three-state outputs",
+    "Description_JP": "3状態出力付き8ビット入出力ポート",
+    "Rarity": "",
+    "CompatiblePartNumbers": [
+      "8212",
+      "74x412"
+    ],
+    "Manufacturer": "TESLA (candidate)",
+    "Technology": "",
+    "Package": "外形未照合",
+    "Classification": "research-lead",
+    "Verification": "research-lead",
+    "Sources": [
+      "https://oldcrap.org/wp-content/uploads/2023/05/service-chip-soviet-replacements-1983.pdf#page=17"
+    ],
+    "ComparisonNote": "WEMA 印刷16頁。機能名は比較先 74x412 による。量産・外形は未確認。"
   },
   {
     "PartNumber": "MH8472",
