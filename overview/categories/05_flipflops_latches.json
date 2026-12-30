@@ -176,7 +176,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x174"
     ],
@@ -197,7 +197,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x175"
     ],
@@ -476,7 +476,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual JK flip-flop",
     "Description_JP": "2回路JKフリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x112"
     ],
@@ -518,7 +518,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x174"
     ],
@@ -539,7 +539,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x175"
     ],
@@ -705,7 +705,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
     "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x74"
     ],
@@ -937,7 +937,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
     "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x74"
     ],

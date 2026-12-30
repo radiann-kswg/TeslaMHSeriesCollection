@@ -5,7 +5,7 @@
     "Category": "04_xor_xnor_gates",
     "Description": "Quad 2-input XOR gate",
     "Description_JP": "4回路2入力XORゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x86"
     ],
@@ -28,7 +28,7 @@
     "Category": "04_xor_xnor_gates",
     "Description": "Quad 2-input XOR gate",
     "Description_JP": "4回路2入力XORゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x86"
     ],

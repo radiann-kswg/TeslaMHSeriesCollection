@@ -36,6 +36,19 @@ class CatalogTest(unittest.TestCase):
             with self.subTest(field=field), self.assertRaisesRegex(ValueError, "MH74ALS00"):
                 validate(rows, books, proof, {})
 
+    def test_catalog_backed_offer_requires_matching_part_price_and_stock(self):
+        from check_overview import MASTER, validate, unique
+        rows = read(MASTER)
+        books = read("datasheets/catalogs.json")
+        evidence = unique(read("docs/rarity-evidence.json"))
+        part = "MH5400S"
+        for field, bad in [("DisplayedQuantity", "0"), ("UnitPrice", "0 Kč"),
+                           ("Package", "DIL-16"), ("PackageSource", "unverified"),
+                           ("Source", "https://www.soucastka.cz/mh5404s")]:
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, part):
+                proof = {**evidence[part], field: bad}
+                validate(rows, books, {**evidence, part: proof}, {})
+
     def test_published_derived_files_match_master(self):
         subprocess.run([sys.executable, "scripts/check_overview.py"], cwd=ROOT, check=True)
         refs = read("overview/compatible_part_numbers.json")

@@ -26,7 +26,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -112,7 +112,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Triple 3-input NAND gate",
     "Description_JP": "3回路3入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x10"
     ],
@@ -414,7 +414,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate with open-collector outputs",
     "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x03"
     ],
@@ -562,7 +562,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -584,7 +584,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate with open-collector outputs",
     "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x03"
     ],
@@ -799,7 +799,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -1035,7 +1035,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Dual expandable AND-OR-invert gate",
     "Description_JP": "拡張入力付き2回路積和反転ゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x50"
     ],
@@ -1251,7 +1251,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Triple 3-input NAND gate",
     "Description_JP": "3回路3入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x10"
     ],
@@ -1593,7 +1593,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -1614,7 +1614,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -1765,7 +1765,7 @@
     "Category": "02_nand_and_gates",
     "Description": "8-input NAND gate",
     "Description_JP": "8入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x30"
     ],
@@ -1915,7 +1915,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Expandable AND-OR-invert gate",
     "Description_JP": "拡張可能な積和反転ゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x53"
     ],
@@ -1980,7 +1980,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],

@@ -4,7 +4,7 @@ from collections import defaultdict
 import json
 from pathlib import Path
 import re
-from urllib.parse import urldefrag
+from urllib.parse import urldefrag, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = "overview/tesla_mh_series_ic_overview.json"
@@ -67,11 +67,20 @@ def validate(rows, books, evidence, external):
             raise ValueError(f"{part}: rarity evidence mismatch")
         if proof and not all(proof.get(k) for k in ("Source", "CheckedOnJST", "Reason")):
             raise ValueError(f"{part}: incomplete evidence")
-        if rating == "Rare" and proof["Source"].startswith("https://www.hezkyden.cz/"):
+        if rating == "Rare":
             case = re.fullmatch(r"DIL-([1-9]\d*)", proof.get("Package", ""))
             if (not case or int(case[1]) != row.get("Pins", int(case[1]))
                     or not re.fullmatch(r">?[1-9]\d*", proof.get("DisplayedQuantity", ""))):
                 raise ValueError(f"{part}: check package and stock")
+            source = urlsplit(proof["Source"])
+            if source.hostname == "www.soucastka.cz" or "PackageSource" in proof:
+                # The manufacturer catalog supplies the package when the shop omits it.
+                if (source.scheme != "https" or source.hostname != "www.soucastka.cz"
+                        or source.path.split("-", 1)[0] != "/" + part.lower()
+                        or not re.fullmatch(r"[1-9]\d* Kč", proof.get("UnitPrice", ""))
+                        or status != "catalog-function" or proof["Package"] != row["Package"]
+                        or proof.get("PackageSource") != urls[0]):
+                    raise ValueError(f"{part}: check offer and catalog package")
         links = row["CompatiblePartNumbers"]
         other = row.get("ExternalNumbers", [])
         if len(set(links + other)) != len(links + other):

@@ -126,6 +126,105 @@
     "Reason": "外形の記載が空欄・不完全または複合表記"
   },
   {
+    "PartNumber": "MH5400S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5400s?ItemIdx=286",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "5",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH5404S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5404s?ItemIdx=283",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH5405",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5405?ItemIdx=578",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "50",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH5410S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5410s?ItemIdx=579",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "140",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54150",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54150?ItemIdx=1737",
+    "Package": "DIL-24",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "3",
+    "UnitPrice": "50 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54154",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54154?ItemIdx=822",
+    "Package": "DIL-24",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "19",
+    "UnitPrice": "60 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54192S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54192s-tesla-io-dil?ItemIdx=304",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "41",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54193",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54193?ItemIdx=288",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "1",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH5437",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5437?ItemIdx=305",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "10",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH5442",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -133,6 +232,149 @@
     "Package": "DIL-16",
     "DisplayedQuantity": "25",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH5490A",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5490a?ItemIdx=1761",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "1",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH5493A",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh5493a?ItemIdx=278",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "4",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS03",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als03?ItemIdx=1739",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "4",
+    "UnitPrice": "25 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS04",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als04-tesla-io-dil?ItemIdx=630",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "4",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS174",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als174-tesla-io-dil?ItemIdx=600",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "12",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS175",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als175?ItemIdx=1509",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "240",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS192",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als192-tesla-io-dil?ItemIdx=614",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+    "DisplayedQuantity": "8",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS38",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als38-tesla-io-dil?ItemIdx=629",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS40",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als40-tesla-io-dil?ItemIdx=628",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "1",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54ALS86",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54als86?ItemIdx=2408",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=206",
+    "DisplayedQuantity": "43",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54S00S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54s00s?ItemIdx=542",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
+    "DisplayedQuantity": "11525",
+    "UnitPrice": "25 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH54S03",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh54s03?ItemIdx=616",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
+    "DisplayedQuantity": "80",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH7400",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh7400?ItemIdx=287",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "3",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH7403",
@@ -153,6 +395,17 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MH7404S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh7404s?ItemIdx=282",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH7405",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -160,6 +413,17 @@
     "Package": "DIL-14",
     "DisplayedQuantity": "80",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7405S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh7405s?ItemIdx=294",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "33",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH7410",
@@ -189,6 +453,17 @@
     "Reason": "端子数の記載が資料と不一致。外形を再照合"
   },
   {
+    "PartNumber": "MH74151",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74151?ItemIdx=1730",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "23",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH74151S",
     "Rarity": "",
     "CheckedOnJST": "2026-12-30",
@@ -198,6 +473,17 @@
     "Reason": "端子数の記載が資料と不一致。外形を再照合"
   },
   {
+    "PartNumber": "MH74154",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74154?ItemIdx=577",
+    "Package": "DIL-24",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "80",
+    "UnitPrice": "40 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH74188",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -205,6 +491,28 @@
     "Package": "DIL-16",
     "DisplayedQuantity": "150",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74192",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74192-tesla-io-dil?ItemIdx=598",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
+    "DisplayedQuantity": "30",
+    "UnitPrice": "60 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74192S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74192s?ItemIdx=602",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "60 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH74193S",
@@ -286,6 +594,17 @@
     "Package": "DIL-14",
     "DisplayedQuantity": "166",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH7450S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh7450s?ItemIdx=1775",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+    "DisplayedQuantity": "6",
+    "UnitPrice": "25 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH7451",
@@ -432,6 +751,94 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MH74ALS04",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als04-tesla-io-dil?ItemIdx=56",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "27",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS05",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als05-tesla-io-dil?ItemIdx=2072",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS10",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als10-tesla-io-dil?ItemIdx=632",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=193",
+    "DisplayedQuantity": "1",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS112",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als112-tesla-io-dil?ItemIdx=2069",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=221",
+    "DisplayedQuantity": "6",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS153",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als153-tesla-io-dil?ItemIdx=2071",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS174",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als174-tesla-io-dil?ItemIdx=698",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "18",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS175",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als175-tesla-io-dil?ItemIdx=55",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "7",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH74ALS192",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als192-tesla-io-dil?ItemIdx=2067",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
+    "DisplayedQuantity": "4",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH74ALS20",
     "Rarity": "",
     "CheckedOnJST": "2026-12-30",
@@ -450,6 +857,17 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MH74ALS37",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als37-tesla-io-dil?ItemIdx=544",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH74ALS40",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -466,6 +884,17 @@
     "Package": "DIL-14",
     "DisplayedQuantity": "2517",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH74ALS86",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74als86-tesla-io-dil?ItemIdx=2073",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=206",
+    "DisplayedQuantity": "4",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH74S00",
@@ -594,6 +1023,17 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MH74S74",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh74s74?ItemIdx=42",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
+    "DisplayedQuantity": "9",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH8224",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -601,6 +1041,39 @@
     "Package": "DIL-16",
     "DisplayedQuantity": "10",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8400",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh8400?ItemIdx=285",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH8400S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh8400s?ItemIdx=284",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+    "DisplayedQuantity": "1",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH8404",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh8404?ItemIdx=296",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH84150",
@@ -637,6 +1110,28 @@
     "Package": "DIL-14",
     "DisplayedQuantity": "38",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MH8430",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh8430?ItemIdx=687",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "51",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH8440",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh8440?ItemIdx=295",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
+    "DisplayedQuantity": "6",
+    "UnitPrice": "35 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MH8440S",
@@ -684,6 +1179,72 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MH8453S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh8453s?ItemIdx=1738",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
+    "DisplayedQuantity": "1",
+    "UnitPrice": "30 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH84S00",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh84s00?ItemIdx=662",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
+    "DisplayedQuantity": "3",
+    "UnitPrice": "25 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH84S40",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh84s40?ItemIdx=1767",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
+    "DisplayedQuantity": "11",
+    "UnitPrice": "20 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH84S74",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh84s74?ItemIdx=1768",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
+    "DisplayedQuantity": "3",
+    "UnitPrice": "20 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH93425",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh93425-tesla-io-dil?ItemIdx=52",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
+    "DisplayedQuantity": "50",
+    "UnitPrice": "98 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MH93425A",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mh93425a-tesla-io-dil?ItemIdx=57",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
+    "DisplayedQuantity": "2",
+    "UnitPrice": "98 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MHB1012",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -700,6 +1261,17 @@
     "Package": "DIL-16",
     "DisplayedQuantity": "95",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB1504",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mhb1504-tesla-io-dil?ItemIdx=631",
+    "Package": "DIL-24",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=725",
+    "DisplayedQuantity": "5",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MHB190",
@@ -997,5 +1569,16 @@
     "Package": "未記載",
     "DisplayedQuantity": "8",
     "Reason": "外形の記載が空欄・不完全または複合表記"
+  },
+  {
+    "PartNumber": "MHC1504",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2026-12-30",
+    "Source": "https://www.soucastka.cz/mhc1504-tesla?ItemIdx=1200",
+    "Package": "DIL-24",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=725",
+    "DisplayedQuantity": "600",
+    "UnitPrice": "45 Kč",
+    "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   }
 ]

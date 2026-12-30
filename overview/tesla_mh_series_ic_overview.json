@@ -582,7 +582,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -668,7 +668,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter",
     "Description_JP": "6回路NOTゲート / 6回路インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x04"
     ],
@@ -690,7 +690,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Six open-collector inverters",
     "Description_JP": "6回路オープンコレクタ・インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x05"
     ],
@@ -754,7 +754,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Triple 3-input NAND gate",
     "Description_JP": "3回路3入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x10"
     ],
@@ -776,7 +776,7 @@
     "Category": "07_data_selectors_mux_demux",
     "Description": "16-input multiplexer",
     "Description_JP": "16入力マルチプレクサ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "TTL",
@@ -864,7 +864,7 @@
     "Category": "06_encoders_decoders",
     "Description": "4-to-16 line decoder/demultiplexer",
     "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x154"
     ],
@@ -967,7 +967,7 @@
     "Category": "08_counters",
     "Description": "Presettable decade up/down counter",
     "Description_JP": "プリセット可能な10進アップダウンカウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x192"
     ],
@@ -989,7 +989,7 @@
     "Category": "08_counters",
     "Description": "Presettable binary up/down counter",
     "Description_JP": "プリセット可能な2進アップダウンカウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x193"
     ],
@@ -1118,7 +1118,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Quad 2-input NAND buffer",
     "Description_JP": "4回路2入力NANDバッファ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x37"
     ],
@@ -1634,7 +1634,7 @@
     "Category": "08_counters",
     "Description": "Decade counter",
     "Description_JP": "10進カウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x90"
     ],
@@ -1696,7 +1696,7 @@
     "Category": "08_counters",
     "Description": "Binary counter",
     "Description_JP": "2進カウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x93"
     ],
@@ -1845,7 +1845,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate with open-collector outputs",
     "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x03"
     ],
@@ -1866,7 +1866,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter",
     "Description_JP": "6回路NOTゲート / 6回路インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x04"
     ],
@@ -2100,7 +2100,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x174"
     ],
@@ -2121,7 +2121,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x175"
     ],
@@ -2142,7 +2142,7 @@
     "Category": "08_counters",
     "Description": "Presettable decade up/down counter",
     "Description_JP": "プリセット可能な10進アップダウンカウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x192"
     ],
@@ -2481,7 +2481,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
     "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x38"
     ],
@@ -2502,7 +2502,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Dual 4-input NAND buffer",
     "Description_JP": "2回路4入力NANDバッファ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x40"
     ],
@@ -2563,7 +2563,7 @@
     "Category": "04_xor_xnor_gates",
     "Description": "Quad 2-input XOR gate",
     "Description_JP": "4回路2入力XORゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x86"
     ],
@@ -2607,7 +2607,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -2629,7 +2629,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate with open-collector outputs",
     "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x03"
     ],
@@ -3059,7 +3059,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -3166,7 +3166,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter",
     "Description_JP": "6回路NOTゲート / 6回路インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x04"
     ],
@@ -3209,7 +3209,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Six open-collector inverters",
     "Description_JP": "6回路オープンコレクタ・インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x05"
     ],
@@ -3340,7 +3340,7 @@
     "Category": "07_data_selectors_mux_demux",
     "Description": "8-input multiplexer",
     "Description_JP": "8入力マルチプレクサ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x151"
     ],
@@ -3383,7 +3383,7 @@
     "Category": "06_encoders_decoders",
     "Description": "4-to-16 line decoder/demultiplexer",
     "Description_JP": "4入力16出力デコーダ/デマルチプレクサ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x154"
     ],
@@ -3506,7 +3506,7 @@
     "Category": "08_counters",
     "Description": "Presettable decade up/down counter",
     "Description_JP": "プリセット可能な10進アップダウンカウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x192"
     ],
@@ -3527,7 +3527,7 @@
     "Category": "08_counters",
     "Description": "Presettable decade up/down counter",
     "Description_JP": "プリセット可能な10進アップダウンカウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x192"
     ],
@@ -3871,7 +3871,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Dual expandable AND-OR-invert gate",
     "Description_JP": "拡張入力付き2回路積和反転ゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x50"
     ],
@@ -4487,7 +4487,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter",
     "Description_JP": "6回路NOTゲート / 6回路インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x04"
     ],
@@ -4508,7 +4508,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Six open-collector inverters",
     "Description_JP": "6回路オープンコレクタ・インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x05"
     ],
@@ -4551,7 +4551,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Triple 3-input NAND gate",
     "Description_JP": "3回路3入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x10"
     ],
@@ -4573,7 +4573,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual JK flip-flop",
     "Description_JP": "2回路JKフリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x112"
     ],
@@ -4678,7 +4678,7 @@
     "Category": "07_data_selectors_mux_demux",
     "Description": "Dual 4-input multiplexer",
     "Description_JP": "2回路4入力マルチプレクサ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x153"
     ],
@@ -4721,7 +4721,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x174"
     ],
@@ -4742,7 +4742,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路D型フリップフロップ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x175"
     ],
@@ -4763,7 +4763,7 @@
     "Category": "08_counters",
     "Description": "Presettable decade up/down counter",
     "Description_JP": "プリセット可能な10進アップダウンカウンタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x192"
     ],
@@ -5035,7 +5035,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Quad 2-input NAND buffer",
     "Description_JP": "4回路2入力NANDバッファ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x37"
     ],
@@ -5184,7 +5184,7 @@
     "Category": "04_xor_xnor_gates",
     "Description": "Quad 2-input XOR gate",
     "Description_JP": "4回路2入力XORゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x86"
     ],
@@ -5824,7 +5824,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
     "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x74"
     ],
@@ -6038,7 +6038,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -6059,7 +6059,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -6124,7 +6124,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter",
     "Description_JP": "6回路NOTゲート / 6回路インバータ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x04"
     ],
@@ -6550,7 +6550,7 @@
     "Category": "02_nand_and_gates",
     "Description": "8-input NAND gate",
     "Description_JP": "8入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x30"
     ],
@@ -6679,7 +6679,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Dual 4-input NAND buffer",
     "Description_JP": "2回路4入力NANDバッファ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x40"
     ],
@@ -6872,7 +6872,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Expandable AND-OR-invert gate",
     "Description_JP": "拡張可能な積和反転ゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x53"
     ],
@@ -7276,7 +7276,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x00"
     ],
@@ -7616,7 +7616,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Dual 4-input NAND buffer",
     "Description_JP": "2回路4入力NANDバッファ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x40"
     ],
@@ -7745,7 +7745,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
     "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x74"
     ],
@@ -7808,7 +7808,7 @@
     "Category": "12_memory_storage",
     "Description": "1024 × 1 bipolar RAM",
     "Description_JP": "1024語×1ビットのバイポーラRAM",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-16",
@@ -7826,7 +7826,7 @@
     "Category": "12_memory_storage",
     "Description": "1024 × 1 bipolar RAM",
     "Description_JP": "1024語×1ビットのバイポーラRAM",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-16",
@@ -8126,7 +8126,7 @@
     "Category": "09_registers",
     "Description": "12-bit successive approximation register",
     "Description_JP": "12ビット逐次比較レジスタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "TTL",
@@ -10114,7 +10114,7 @@
     "Category": "09_registers",
     "Description": "12-bit successive approximation register",
     "Description_JP": "12ビット逐次比較レジスタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "TTL",
