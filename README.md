@@ -4,6 +4,8 @@
 
 ## できること
 
+![刻印の型番ひとつから、型番一覧・番号別索引・他系列との対応表・レア度・資料・回路の 6 つへ同じ型番でたどれる。分類・対応表・型番ページは overview/ の公開マスターから生成する](docs/design/images/collection_features.png)
+
 | 調べたいこと | 入口 |
 |---|---|
 | 型番の機能・外形・確認できた資料 | [型番一覧](usage/index.md) |
@@ -14,6 +16,8 @@
 | 出力段とゲートの接続 | [TeslaMHSeriesStructure](https://github.com/radiann-kswg/TeslaMHSeriesStructure) |
 
 ## 型番の読み方
+
+![MH74S03S を MH・74・S・03・S に分け、系列・温度・回路・番号・信頼性の区分として読む。標準 TTL と CMOS 4000 の接頭辞ごとの使用温度と、読み違えやすい MH7403S・MHF4030B・MHB4032・MHB192 の検索キー](docs/design/images/part_number.png)
 
 [1989年版の標準 TTL 表](https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729) で MH54 は −55〜125 °C、MH84 は −25〜85 °C、MH74 は 0〜70 °C の区分です。[CMOS 4000 表](https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738) では MHB4… が 0〜70 °C、MHF4… が −40〜85 °C、MHC4… が −55〜125 °C です。この規則を同じ接頭辞のメモリや独自番号まで広げることはできません。
 
