@@ -128,7 +128,7 @@
     "Category": "14_system_controllers_timing",
     "Description": "System controller for 8080A",
     "Description_JP": "8080A用システム制御器",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "8228",
       "74x428"
@@ -388,10 +388,10 @@
     "Category": "14_system_controllers_timing",
     "Description": "Dial pulse generator",
     "Description_JP": "電話ダイヤルパルス生成器",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
-    "Package": "外形未照合",
+    "Package": "DIL-18",
     "Classification": "independent-number",
     "Verification": "catalog-function",
     "Sources": [
@@ -404,10 +404,10 @@
     "Category": "14_system_controllers_timing",
     "Description": "Dial pulse generator",
     "Description_JP": "電話ダイヤルパルス生成器",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
-    "Package": "外形未照合",
+    "Package": "DIL-14",
     "Classification": "independent-number",
     "Verification": "catalog-function",
     "Sources": [

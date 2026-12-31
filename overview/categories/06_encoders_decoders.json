@@ -583,13 +583,13 @@
     "Category": "06_encoders_decoders",
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "4555"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
-    "Package": "外形未照合",
+    "Package": "DIL-16",
     "Classification": "number-reference",
     "Verification": "catalog-function",
     "Sources": [

@@ -1586,13 +1586,13 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer with 3-state outputs",
     "Description_JP": "6回路非反転バッファ（3状態出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "4503"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
-    "Package": "外形未照合",
+    "Package": "DIL-16",
     "Classification": "number-reference",
     "Verification": "catalog-function",
     "Sources": [

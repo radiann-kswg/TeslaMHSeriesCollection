@@ -1,6 +1,10 @@
 # TESLA MH のレア度
 
-[567型番](../usage/index.md)のうち **Rare 144件、SuperRare 3件、ManiacRare(SSR) 2件、未判定418件** です。[公開根拠174件](rarity-evidence.json)に暫定査定149件と既存の保留25件を収録しています。日付別の件数は調査時点のものです。
+[567型番](../usage/index.md)のうち **Rare 155件、SuperRare 3件、ManiacRare(SSR) 2件、未判定407件** です。[公開根拠181件](rarity-evidence.json)に暫定査定160件と既存の保留21件を収録しています。日付別の件数は調査時点のものです。
+
+## 2027-01-01 JST の追記
+
+[未判定の一次照合と抜き取り](../work-in-progress/2027-01-01_rarity-next.md)で11品を暫定 Rare としました。[KONDIK](https://www.kondik.cz/io-mhb4099/) の7品は TESLA 名義の単品表示と正の数量を確認し、外形は TESLA Katalog 5（1989年）の頁を目視して照合しました。うち6品はマスターの外形を「外形未照合」から頁の表記へ改めています。ほか4品は販売ページに DIL 外形の記載がある専門店の表示です。MHB7106 と MHB9200 は販売ページに外形の記載が無く、保留のままです。
 
 ## 2026-12-31 JST の再査定
 
