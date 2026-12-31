@@ -1001,13 +1001,13 @@
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "4099"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
-    "Package": "外形未照合",
+    "Package": "DIL-16",
     "Classification": "number-reference",
     "Verification": "catalog-function",
     "Sources": [

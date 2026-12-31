@@ -625,7 +625,7 @@
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate with open-collector outputs",
     "Description_JP": "4回路2入力NANDゲート（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x03"
     ],
@@ -5974,7 +5974,7 @@
     "Category": "14_system_controllers_timing",
     "Description": "System controller for 8080A",
     "Description_JP": "8080A用システム制御器",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "8228",
       "74x428"
@@ -8183,7 +8183,7 @@
     "Category": "12_memory_storage",
     "Description": "1024 × 1 CMOS SRAM",
     "Description_JP": "1024語×1ビットのCMOS SRAM",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-16",
@@ -8806,10 +8806,10 @@
     "Category": "09_registers",
     "Description": "Four 32-bit static shift registers",
     "Description_JP": "4回路32ビットシフトレジスタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
-    "Package": "外形未照合",
+    "Package": "DIL-14",
     "Classification": "independent-number",
     "Verification": "catalog-function",
     "Sources": [
@@ -9070,13 +9070,13 @@
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "4099"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
-    "Package": "外形未照合",
+    "Package": "DIL-16",
     "Classification": "number-reference",
     "Verification": "catalog-function",
     "Sources": [
@@ -9107,7 +9107,7 @@
     "Category": "12_memory_storage",
     "Description": "16K × 1 DRAM",
     "Description_JP": "16K語×1ビットDRAM",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-16",
@@ -9162,13 +9162,13 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer with 3-state outputs",
     "Description_JP": "6回路非反転バッファ（3状態出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "4503"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
-    "Package": "外形未照合",
+    "Package": "DIL-16",
     "Classification": "number-reference",
     "Verification": "catalog-function",
     "Sources": [
@@ -9219,13 +9219,13 @@
     "Category": "06_encoders_decoders",
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "4555"
     ],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Technology": "CMOS",
-    "Package": "外形未照合",
+    "Package": "DIL-16",
     "Classification": "number-reference",
     "Verification": "catalog-function",
     "Sources": [
@@ -9327,7 +9327,7 @@
     "Category": "12_memory_storage",
     "Description": "1024 × 1 CMOS SRAM",
     "Description_JP": "1024語×1ビットのCMOS SRAM",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-16",
@@ -9995,10 +9995,10 @@
     "Category": "14_system_controllers_timing",
     "Description": "Dial pulse generator",
     "Description_JP": "電話ダイヤルパルス生成器",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
-    "Package": "外形未照合",
+    "Package": "DIL-18",
     "Classification": "independent-number",
     "Verification": "catalog-function",
     "Sources": [
@@ -10059,10 +10059,10 @@
     "Category": "14_system_controllers_timing",
     "Description": "Dial pulse generator",
     "Description_JP": "電話ダイヤルパルス生成器",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
-    "Package": "外形未照合",
+    "Package": "DIL-14",
     "Classification": "independent-number",
     "Verification": "catalog-function",
     "Sources": [

@@ -137,6 +137,15 @@
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
+    "PartNumber": "MH5403S",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Source": "https://www.limel.sk/detail/5020/7403-mh5403s-dip14-tesla-sklad-6ks/",
+    "Package": "DIL-14",
+    "DisplayedQuantity": "6",
+    "Reason": "LIMEL electronic の単品表示。商品名に TESLA・DIP14・在庫 6 ks、商品欄は在庫あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH5404S",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -1122,6 +1131,15 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MH8228",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Source": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
+    "Package": "DIL-28",
+    "DisplayedQuantity": "5",
+    "Reason": "海外専門店の単品販売表示。DIL-28 の金めっき端子品が 5 個、通常品は 0 個。暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
     "PartNumber": "MH8400",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -1385,12 +1403,12 @@
   },
   {
     "PartNumber": "MHB1902C",
-    "Rarity": "",
-    "CheckedOnJST": "2026-12-30",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
     "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
-    "Package": "DIL-16 (obr. 2)keramické",
+    "Package": "DIL-16",
     "DisplayedQuantity": "50",
-    "Reason": "外形の記載が空欄・不完全または複合表記"
+    "Reason": "海外専門店の単品販売表示。セラミックの DIL-16 で 50 個。カタログの頁の外形と一致。暫定評価。実在庫・日本配送は未確認。"
   },
   {
     "PartNumber": "MHB191",
@@ -1493,12 +1511,14 @@
   },
   {
     "PartNumber": "MHB4032",
-    "Rarity": "",
-    "CheckedOnJST": "2026-12-30",
-    "Source": "https://www.hezkyden.cz/shop/cmos-4000-tesla/",
-    "Package": "DIL-16",
-    "DisplayedQuantity": "118",
-    "Reason": "端子数の記載が資料と不一致。外形を再照合"
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
+    "Reason": "KONDIK の単品表示 19 ks、TESLA 名義、外形表記 DIP14。DIL-14 はカタログの頁で照合。別店の DIL-16 表記は採らない。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb4032/",
+    "DisplayedQuantity": "19",
+    "UnitPrice": "9 Kč"
   },
   {
     "PartNumber": "MHB4035",
@@ -1582,6 +1602,37 @@
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
   },
   {
+    "PartNumber": "MHB4099",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
+    "Reason": "KONDIK の単品表示 59 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb4099/",
+    "DisplayedQuantity": "59",
+    "UnitPrice": "12 Kč"
+  },
+  {
+    "PartNumber": "MHB4116C",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Source": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
+    "Package": "DIL-16",
+    "DisplayedQuantity": "100",
+    "Reason": "海外専門店の単品販売表示。セラミックの DIL-16 の 3 仕様が 7・100・100 個（合算しない）。カタログの頁の外形と一致。暫定評価。実在庫・日本配送は未確認。"
+  },
+  {
+    "PartNumber": "MHB4503",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739",
+    "Reason": "KONDIK の単品表示 32 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb4503/",
+    "DisplayedQuantity": "32",
+    "UnitPrice": "15 Kč"
+  },
+  {
     "PartNumber": "MHB4518",
     "Rarity": "Rare",
     "CheckedOnJST": "2026-12-30",
@@ -1589,6 +1640,17 @@
     "Package": "DIL-16",
     "DisplayedQuantity": "50",
     "Reason": "海外専門店の単品販売表示。日本配送・実在庫未確認"
+  },
+  {
+    "PartNumber": "MHB4555",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738",
+    "Reason": "KONDIK の単品表示 55 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb4555/",
+    "DisplayedQuantity": "55",
+    "UnitPrice": "12 Kč"
   },
   {
     "PartNumber": "MHB5514",
@@ -1600,6 +1662,17 @@
     "Source": "https://www.soucastka.cz/neni-skladem-mhb5514?ItemIdx=2523",
     "AdditionalSource": "https://www.hezkyden.cz/shop/tesla-pameti-ram/",
     "EvidenceType": "sold-out"
+  },
+  {
+    "PartNumber": "MHB5902",
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-16",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
+    "Reason": "KONDIK の単品表示 21 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb5902/",
+    "DisplayedQuantity": "21",
+    "UnitPrice": "18 Kč"
   },
   {
     "PartNumber": "MHB8035",
@@ -1657,12 +1730,14 @@
   },
   {
     "PartNumber": "MHB9110",
-    "Rarity": "",
-    "CheckedOnJST": "2026-12-30",
-    "Source": "https://www.hezkyden.cz/shop/tesla-telefonni-obvody/",
-    "Package": "未記載",
-    "DisplayedQuantity": "10",
-    "Reason": "外形の記載が空欄・不完全または複合表記"
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-18",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
+    "Reason": "KONDIK の単品表示 3 ks、TESLA 名義、外形表記 DIP18。DIL-18 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb9110/",
+    "DisplayedQuantity": "3",
+    "UnitPrice": "18 Kč"
   },
   {
     "PartNumber": "MHB9200",
@@ -1675,12 +1750,14 @@
   },
   {
     "PartNumber": "MHB9500",
-    "Rarity": "",
-    "CheckedOnJST": "2026-12-30",
-    "Source": "https://www.hezkyden.cz/shop/tesla-telefonni-obvody/",
-    "Package": "未記載",
-    "DisplayedQuantity": "8",
-    "Reason": "外形の記載が空欄・不完全または複合表記"
+    "Rarity": "Rare",
+    "CheckedOnJST": "2027-01-01",
+    "Package": "DIL-14",
+    "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
+    "Reason": "KONDIK の単品表示 23 ks、TESLA 名義、外形表記 DIP14。DIL-14 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
+    "Source": "https://www.kondik.cz/io-mhb9500/",
+    "DisplayedQuantity": "23",
+    "UnitPrice": "18 Kč"
   },
   {
     "PartNumber": "MHC1504",

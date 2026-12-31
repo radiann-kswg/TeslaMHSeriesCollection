@@ -368,10 +368,10 @@
     "Category": "09_registers",
     "Description": "Four 32-bit static shift registers",
     "Description_JP": "4回路32ビットシフトレジスタ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
-    "Package": "外形未照合",
+    "Package": "DIL-14",
     "Classification": "independent-number",
     "Verification": "catalog-function",
     "Sources": [

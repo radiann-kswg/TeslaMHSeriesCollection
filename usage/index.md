@@ -36,7 +36,7 @@
 | [MH5400](parts/MH5400/MH5400.md) | 74x00 | 4回路2入力NANDゲート | 機能掲載 | 未判定 |
 | [MH5400S](parts/MH5400S/MH5400S.md) | 74x00 | 4回路2入力NANDゲート | 機能掲載 | Rare |
 | [MH5403](parts/MH5403/MH5403.md) | 74x03 | 4回路2入力NANDゲート（オープンコレクタ出力） | 機能掲載 | 未判定 |
-| [MH5403S](parts/MH5403S/MH5403S.md) | 74x03 | 4回路2入力NANDゲート（オープンコレクタ出力） | 機能掲載 | 未判定 |
+| [MH5403S](parts/MH5403S/MH5403S.md) | 74x03 | 4回路2入力NANDゲート（オープンコレクタ出力） | 機能掲載 | Rare |
 | [MH5404](parts/MH5404/MH5404.md) | 74x04 | 6回路NOTゲート / 6回路インバータ | 機能掲載 | 未判定 |
 | [MH5404S](parts/MH5404S/MH5404S.md) | 74x04 | 6回路NOTゲート / 6回路インバータ | 機能掲載 | Rare |
 | [MH5405](parts/MH5405/MH5405.md) | 74x05 | 6回路オープンコレクタ・インバータ | 機能掲載 | Rare |
@@ -287,7 +287,7 @@
 | [MH8214](parts/MH8214/MH8214.md) | MH8214 | 8段階割込み優先度コントローラ | 二次情報 | 未判定 |
 | [MH8216](parts/MH8216/MH8216.md) | MH8216 | 4ビット非反転双方向バス送受信器（3ステート出力） | 二次情報 | 未判定 |
 | [MH8224](parts/MH8224/MH8224.md) | MH8224 | 8080A用クロック生成・駆動 | 機能掲載 | Rare |
-| [MH8228](parts/MH8228/MH8228.md) | MH8228 | 8080A用システム制御器 | 機能掲載 | 未判定 |
+| [MH8228](parts/MH8228/MH8228.md) | MH8228 | 8080A用システム制御器 | 機能掲載 | Rare |
 | [MH8238](parts/MH8238/MH8238.md) | MH8238 | 8080A用システムコントローラ兼バスドライバ（書込み信号先行） | 二次情報 | 未判定 |
 | [MH82S11](parts/MH82S11/MH82S11.md) | MH82S11 | 1024語×1ビットのバイポーラRAM | 機能掲載 | 未判定 |
 | [MH8400](parts/MH8400/MH8400.md) | 74x00 | 4回路2入力NANDゲート | 機能掲載 | Rare |
@@ -394,7 +394,7 @@
 | [MHB1504](parts/MHB1504/MHB1504.md) | MHB1504 | 12ビット逐次比較レジスタ | 機能掲載 | Rare |
 | [MHB190](parts/MHB190/MHB190.md) | MHB190 | 記憶機能付き16キーエンコーダ | 機能掲載 | Rare |
 | [MHB1902](parts/MHB1902/MHB1902.md) | MHB1902 | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |
-| [MHB1902C](parts/MHB1902C/MHB1902C.md) | MHB1902C | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |
+| [MHB1902C](parts/MHB1902C/MHB1902C.md) | MHB1902C | 1024語×1ビットのCMOS SRAM | 機能掲載 | Rare |
 | [MHB191](parts/MHB191/MHB191.md) | MHB191 | テレビの同調・バンド表示制御 | 機能掲載 | Rare |
 | [MHB192](parts/MHB192/MHB192.md) | MHB192 | 1桁半のLED表示デコーダ兼ドライバ | 機能掲載 | Rare |
 | [MHB193](parts/MHB193/MHB193.md) | MHB193 | 選局メモリ付き電圧シンセサイザ制御 | 機能掲載 | Rare |
@@ -427,7 +427,7 @@
 | [MHB4028](parts/MHB4028/MHB4028.md) | 4028 | BCD→10進デコーダ | 二次情報 | 未判定 |
 | [MHB4029](parts/MHB4029/MHB4029.md) | 4029 | プリセット付きアップ/ダウンカウンタ（2進/BCD切替） | 機能掲載 | 未判定 |
 | [MHB4030](parts/MHB4030/MHB4030.md) | 4030 | 4回路XORゲート | 機能掲載 | Rare |
-| [MHB4032](parts/MHB4032/MHB4032.md) | MHB4032 | 4回路32ビットシフトレジスタ | 機能掲載 | 未判定 |
+| [MHB4032](parts/MHB4032/MHB4032.md) | MHB4032 | 4回路32ビットシフトレジスタ | 機能掲載 | Rare |
 | [MHB4035](parts/MHB4035/MHB4035.md) | 4035 | 4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力） | 機能掲載 | Rare |
 | [MHB4046](parts/MHB4046/MHB4046.md) | 4046 | 低消費電力PLL（VCO内蔵） | 機能掲載 | Rare |
 | [MHB4047](parts/MHB4047/MHB4047.md) | 4047 | 低消費電力単安定/無安定マルチバイブレータ | 機能掲載 | Rare |
@@ -440,21 +440,21 @@
 | [MHB4068](parts/MHB4068/MHB4068.md) | 4068 | 8入力NANDゲート | 機能掲載 | Rare |
 | [MHB4076](parts/MHB4076/MHB4076.md) | 4076 | 4ビットDレジスタ（3状態出力） | 機能掲載 | Rare |
 | [MHB4081](parts/MHB4081/MHB4081.md) | 4081 | 4回路2入力ANDゲート | 機能掲載 | Rare |
-| [MHB4099](parts/MHB4099/MHB4099.md) | 4099 | 8ビットアドレス指定ラッチ | 機能掲載 | 未判定 |
+| [MHB4099](parts/MHB4099/MHB4099.md) | 4099 | 8ビットアドレス指定ラッチ | 機能掲載 | Rare |
 | [MHB4116](parts/MHB4116/MHB4116.md) | MHB4116 | 16K語×1ビットDRAM | 機能掲載 | 未判定 |
-| [MHB4116C](parts/MHB4116C/MHB4116C.md) | MHB4116C | 16K語×1ビットDRAM | 機能掲載 | 未判定 |
+| [MHB4116C](parts/MHB4116C/MHB4116C.md) | MHB4116C | 16K語×1ビットDRAM | 機能掲載 | Rare |
 | [MHB4164](parts/MHB4164/MHB4164.md) | MHB4164 | 64K語×1ビットDRAM | 機能掲載 | 未判定 |
 | [MHB4311](parts/MHB4311/MHB4311.md) | 4311 | 16進表示用7セグメントデコーダ兼ドライバ | 機能掲載 | 未判定 |
-| [MHB4503](parts/MHB4503/MHB4503.md) | 4503 | 6回路非反転バッファ（3状態出力） | 機能掲載 | 未判定 |
+| [MHB4503](parts/MHB4503/MHB4503.md) | 4503 | 6回路非反転バッファ（3状態出力） | 機能掲載 | Rare |
 | [MHB4518](parts/MHB4518/MHB4518.md) | 4518 | 2回路BCDアップカウンタ | 機能掲載 | Rare |
 | [MHB4543](parts/MHB4543/MHB4543.md) | 4543 | 液晶用BCD→7セグメントラッチ/デコーダ/ドライバ | 機能掲載 | 未判定 |
-| [MHB4555](parts/MHB4555/MHB4555.md) | 4555 | 2回路2→4デコーダ/デマルチプレクサ（選択出力がH） | 機能掲載 | 未判定 |
+| [MHB4555](parts/MHB4555/MHB4555.md) | 4555 | 2回路2→4デコーダ/デマルチプレクサ（選択出力がH） | 機能掲載 | Rare |
 | [MHB5085](parts/MHB5085/MHB5085.md) | MHB5085 | プッシュ電話用トーン送信器 | 機能掲載 | 未判定 |
 | [MHB5085A](parts/MHB5085A/MHB5085A.md) | MHB5085A | プッシュ電話用トーン送信器 | 機能掲載 | 未判定 |
 | [MHB5514](parts/MHB5514/MHB5514.md) | MHB5514 | 1024語×4ビットのCMOS SRAM | 機能掲載 | ManiacRare(SSR) |
 | [MHB5514/4](parts/MHB5514_4/MHB5514_4.md) | MHB5514/4 | 1024語×4ビットのCMOS SRAM | 機能掲載 | 未判定 |
 | [MHB576](parts/MHB576/MHB576.md) | MHB576 | 抵抗負荷用調光制御 | 機能掲載 | 未判定 |
-| [MHB5902](parts/MHB5902/MHB5902.md) | MHB5902 | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |
+| [MHB5902](parts/MHB5902/MHB5902.md) | MHB5902 | 1024語×1ビットのCMOS SRAM | 機能掲載 | Rare |
 | [MHB5902/4](parts/MHB5902_4/MHB5902_4.md) | MHB5902/4 | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |
 | [MHB5902/4C](parts/MHB5902_4C/MHB5902_4C.md) | MHB5902/4C | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |
 | [MHB5902C](parts/MHB5902C/MHB5902C.md) | MHB5902C | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |
@@ -493,11 +493,11 @@
 | [MHB8748C](parts/MHB8748C/MHB8748C.md) | MHB8748C | EPROM内蔵8ビットNMOSマイコン | 機能掲載 | 未判定 |
 | [MHB8804](parts/MHB8804/MHB8804.md) | MHB8804 | 8行4列のアナログスイッチマトリクス | 機能掲載 | Rare |
 | [MHB8862](parts/MHB8862/MHB8862.md) | MHB8862 | プッシュ電話用トーン受信器 | 機能掲載 | 未判定 |
-| [MHB9110](parts/MHB9110/MHB9110.md) | MHB9110 | 電話ダイヤルパルス生成器 | 機能掲載 | 未判定 |
+| [MHB9110](parts/MHB9110/MHB9110.md) | MHB9110 | 電話ダイヤルパルス生成器 | 機能掲載 | Rare |
 | [MHB9200](parts/MHB9200/MHB9200.md) | MHB9200 | ダイヤルパルス記憶回路 | 機能掲載 | 未判定 |
 | [MHB93448C](parts/MHB93448C/MHB93448C.md) | MHB93448C | 512語×8ビットのバイポーラPROM | 機能掲載 | 未判定 |
 | [MHB93451C](parts/MHB93451C/MHB93451C.md) | MHB93451C | 1024語×4ビットのバイポーラPROM | 機能掲載 | 未判定 |
-| [MHB9500](parts/MHB9500/MHB9500.md) | MHB9500 | 電話ダイヤルパルス生成器 | 機能掲載 | 未判定 |
+| [MHB9500](parts/MHB9500/MHB9500.md) | MHB9500 | 電話ダイヤルパルス生成器 | 機能掲載 | Rare |
 | [MHC111](parts/MHC111/MHC111.md) | 74x20 | 2回路4入力NANDゲート | 二次情報 | 未判定 |
 | [MHC1502](parts/MHC1502/MHC1502.md) | MHC1502 | 8ビット逐次比較レジスタ | 機能掲載 | 未判定 |
 | [MHC1504](parts/MHC1504/MHC1504.md) | MHC1504 | 12ビット逐次比較レジスタ | 機能掲載 | Rare |
