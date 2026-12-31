@@ -66,7 +66,7 @@
 | [MH5440](parts/MH5440/MH5440.md) | 74x40 | 2回路4入力NANDバッファ | 機能掲載 | 未判定 |
 | [MH5440S](parts/MH5440S/MH5440S.md) | 74x40 | 2回路4入力NANDバッファ | 機能掲載 | 未判定 |
 | [MH5442](parts/MH5442/MH5442.md) | 74x42 | BCD-10進デコーダ | 機能掲載 | Rare |
-| [MH5442S](parts/MH5442S/MH5442S.md) | 74x42 | BCD-10進デコーダ | 機能掲載 | 未判定 |
+| [MH5442S](parts/MH5442S/MH5442S.md) | 74x42 | BCD-10進デコーダ | 機能掲載 | Rare |
 | [MH5450](parts/MH5450/MH5450.md) | 74x50 | 拡張入力付き2回路積和反転ゲート | 機能掲載 | 未判定 |
 | [MH5450S](parts/MH5450S/MH5450S.md) | 74x50 | 拡張入力付き2回路積和反転ゲート | 機能掲載 | 未判定 |
 | [MH5451](parts/MH5451/MH5451.md) | 74x51 | 2回路積和反転ゲート | 機能掲載 | 未判定 |
@@ -109,7 +109,7 @@
 | [MH54ALS175](parts/MH54ALS175/MH54ALS175.md) | 74x175 | 4回路D型フリップフロップ | 機能掲載 | Rare |
 | [MH54ALS192](parts/MH54ALS192/MH54ALS192.md) | 74x192 | プリセット可能な10進アップダウンカウンタ | 機能掲載 | Rare |
 | [MH54ALS193](parts/MH54ALS193/MH54ALS193.md) | 74x193 | プリセット可能な2進アップダウンカウンタ | 機能掲載 | 未判定 |
-| [MH54ALS20](parts/MH54ALS20/MH54ALS20.md) | 74x20 | 2回路4入力NANDゲート | 機能掲載 | 未判定 |
+| [MH54ALS20](parts/MH54ALS20/MH54ALS20.md) | 74x20 | 2回路4入力NANDゲート | 機能掲載 | Rare |
 | [MH54ALS240](parts/MH54ALS240/MH54ALS240.md) | 74x240 | 8回路バッファ/ラインドライバ（反転、3状態出力） | 計画 | 未判定 |
 | [MH54ALS241](parts/MH54ALS241/MH54ALS241.md) | 74x241 | 8回路バッファ/ラインドライバ（非反転、3状態出力） | 予備資料 | 未判定 |
 | [MH54ALS244](parts/MH54ALS244/MH54ALS244.md) | 74x244 | 8回路バッファ/ラインドライバ（非反転、3状態出力） | 計画 | 未判定 |
@@ -118,13 +118,13 @@
 | [MH54ALS257](parts/MH54ALS257/MH54ALS257.md) | 74x257 | 4回路2入力マルチプレクサ（3状態出力） | 計画 | 未判定 |
 | [MH54ALS27](parts/MH54ALS27/MH54ALS27.md) | 74x27 | 3回路3入力NORゲート | 計画 | 未判定 |
 | [MH54ALS273](parts/MH54ALS273/MH54ALS273.md) | 74x273 | 8ビットD型フリップフロップ（クリア付き） | 計画 | 未判定 |
-| [MH54ALS30](parts/MH54ALS30/MH54ALS30.md) | 74x30 | 8入力NANDゲート | 機能掲載 | 未判定 |
+| [MH54ALS30](parts/MH54ALS30/MH54ALS30.md) | 74x30 | 8入力NANDゲート | 機能掲載 | Rare |
 | [MH54ALS32](parts/MH54ALS32/MH54ALS32.md) | 74x32 | 4回路2入力ORゲート | 予備資料 | 未判定 |
 | [MH54ALS37](parts/MH54ALS37/MH54ALS37.md) | 74x37 | 4回路2入力NANDバッファ | 機能掲載 | 未判定 |
 | [MH54ALS373](parts/MH54ALS373/MH54ALS373.md) | 74x373 | 8ビットトランスペアレントラッチ（3状態出力） | 計画 | 未判定 |
 | [MH54ALS374](parts/MH54ALS374/MH54ALS374.md) | 74x374 | 8ビットD型フリップフロップ（3状態出力） | 計画 | 未判定 |
 | [MH54ALS38](parts/MH54ALS38/MH54ALS38.md) | 74x38 | 4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力） | 機能掲載 | Rare |
-| [MH54ALS40](parts/MH54ALS40/MH54ALS40.md) | 74x40 | 2回路4入力NANDバッファ | 機能掲載 | Rare |
+| [MH54ALS40](parts/MH54ALS40/MH54ALS40.md) | 74x40 | 2回路4入力NANDバッファ | 機能掲載 | SuperRare |
 | [MH54ALS51](parts/MH54ALS51/MH54ALS51.md) | 74x51 | 2回路積和反転ゲート | 予告 | 未判定 |
 | [MH54ALS74](parts/MH54ALS74/MH54ALS74.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | 未判定 |
 | [MH54ALS86](parts/MH54ALS86/MH54ALS86.md) | 74x86 | 4回路2入力XORゲート | 機能掲載 | Rare |
@@ -225,14 +225,14 @@
 | [MH74ALS112A](parts/MH74ALS112A/MH74ALS112A.md) | 74x112 | 2回路JKフリップフロップ | 計画 | 未判定 |
 | [MH74ALS125](parts/MH74ALS125/MH74ALS125.md) | 74x125 | 4回路バスバッファ（3状態出力） | 計画 | 未判定 |
 | [MH74ALS138](parts/MH74ALS138/MH74ALS138.md) | 74x138 | 3入力8出力デコーダ/デマルチプレクサ | 計画 | 未判定 |
-| [MH74ALS151](parts/MH74ALS151/MH74ALS151.md) | 74x151 | 8入力マルチプレクサ | 機能掲載 | 未判定 |
+| [MH74ALS151](parts/MH74ALS151/MH74ALS151.md) | 74x151 | 8入力マルチプレクサ | 機能掲載 | Rare |
 | [MH74ALS153](parts/MH74ALS153/MH74ALS153.md) | 74x153 | 2回路4入力マルチプレクサ | 機能掲載 | Rare |
 | [MH74ALS157](parts/MH74ALS157/MH74ALS157.md) | 74x157 | 4回路2入力マルチプレクサ | 計画 | 未判定 |
 | [MH74ALS174](parts/MH74ALS174/MH74ALS174.md) | 74x174 | 6回路D型フリップフロップ | 機能掲載 | Rare |
 | [MH74ALS175](parts/MH74ALS175/MH74ALS175.md) | 74x175 | 4回路D型フリップフロップ | 機能掲載 | Rare |
 | [MH74ALS192](parts/MH74ALS192/MH74ALS192.md) | 74x192 | プリセット可能な10進アップダウンカウンタ | 機能掲載 | Rare |
 | [MH74ALS193](parts/MH74ALS193/MH74ALS193.md) | 74x193 | プリセット可能な2進アップダウンカウンタ | 機能掲載 | 未判定 |
-| [MH74ALS20](parts/MH74ALS20/MH74ALS20.md) | 74x20 | 2回路4入力NANDゲート | 機能掲載 | 未判定 |
+| [MH74ALS20](parts/MH74ALS20/MH74ALS20.md) | 74x20 | 2回路4入力NANDゲート | 機能掲載 | Rare |
 | [MH74ALS240](parts/MH74ALS240/MH74ALS240.md) | 74x240 | 8回路バッファ/ラインドライバ（反転、3状態出力） | 計画 | 未判定 |
 | [MH74ALS241](parts/MH74ALS241/MH74ALS241.md) | 74x241 | 8回路バッファ/ラインドライバ（非反転、3状態出力） | 予備資料 | 未判定 |
 | [MH74ALS244](parts/MH74ALS244/MH74ALS244.md) | 74x244 | 8回路バッファ/ラインドライバ（非反転、3状態出力） | 計画 | 未判定 |
@@ -246,7 +246,7 @@
 | [MH74ALS37](parts/MH74ALS37/MH74ALS37.md) | 74x37 | 4回路2入力NANDバッファ | 機能掲載 | Rare |
 | [MH74ALS373](parts/MH74ALS373/MH74ALS373.md) | 74x373 | 8ビットトランスペアレントラッチ（3状態出力） | 計画 | 未判定 |
 | [MH74ALS374](parts/MH74ALS374/MH74ALS374.md) | 74x374 | 8ビットD型フリップフロップ（3状態出力） | 計画 | 未判定 |
-| [MH74ALS38](parts/MH74ALS38/MH74ALS38.md) | 74x38 | 4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力） | 機能掲載 | 未判定 |
+| [MH74ALS38](parts/MH74ALS38/MH74ALS38.md) | 74x38 | 4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力） | 機能掲載 | Rare |
 | [MH74ALS40](parts/MH74ALS40/MH74ALS40.md) | 74x40 | 2回路4入力NANDバッファ | 機能掲載 | Rare |
 | [MH74ALS51](parts/MH74ALS51/MH74ALS51.md) | 74x51 | 2回路積和反転ゲート | 予告 | 未判定 |
 | [MH74ALS74](parts/MH74ALS74/MH74ALS74.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | Rare |
@@ -270,7 +270,7 @@
 | [MH74S287](parts/MH74S287/MH74S287.md) | 74x287 | 256語×4ビットのバイポーラPROM | 機能掲載 | Rare |
 | [MH74S37](parts/MH74S37/MH74S37.md) | 74x37 | 4回路2入力NANDバッファ | 機能掲載 | Rare |
 | [MH74S370](parts/MH74S370/MH74S370.md) | 74x370 | 512語×4ビットのバイポーラROM | 機能掲載 | 未判定 |
-| [MH74S37S](parts/MH74S37S/MH74S37S.md) | 74x37 | 4回路2入力NANDバッファ | 機能掲載 | 未判定 |
+| [MH74S37S](parts/MH74S37S/MH74S37S.md) | 74x37 | 4回路2入力NANDバッファ | 機能掲載 | Rare |
 | [MH74S38](parts/MH74S38/MH74S38.md) | 74x38 | 4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力） | 機能掲載 | 未判定 |
 | [MH74S38S](parts/MH74S38S/MH74S38S.md) | 74x38 | 4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力） | 機能掲載 | 未判定 |
 | [MH74S40](parts/MH74S40/MH74S40.md) | 74x40 | 2回路4入力NANDバッファ | 機能掲載 | 未判定 |
@@ -279,7 +279,7 @@
 | [MH74S51S](parts/MH74S51S/MH74S51S.md) | 74x51 | 2回路積和反転ゲート | 機能掲載 | 未判定 |
 | [MH74S571](parts/MH74S571/MH74S571.md) | 74x571 | 512語×4ビットのバイポーラPROM | 機能掲載 | Rare |
 | [MH74S64](parts/MH74S64/MH74S64.md) | 74x64 | 4・2・3・2入力の積和反転ゲート | 機能掲載 | Rare |
-| [MH74S64S](parts/MH74S64S/MH74S64S.md) | 74x64 | 4・2・3・2入力の積和反転ゲート | 機能掲載 | 未判定 |
+| [MH74S64S](parts/MH74S64S/MH74S64S.md) | 74x64 | 4・2・3・2入力の積和反転ゲート | 機能掲載 | Rare |
 | [MH74S74](parts/MH74S74/MH74S74.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | Rare |
 | [MH74S74S](parts/MH74S74S/MH74S74S.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | 未判定 |
 | [MH8205](parts/MH8205/MH8205.md) | MH8205 | 3入力8出力バイナリデコーダ | 二次情報 | 未判定 |
@@ -291,10 +291,10 @@
 | [MH8238](parts/MH8238/MH8238.md) | MH8238 | 8080A用システムコントローラ兼バスドライバ（書込み信号先行） | 二次情報 | 未判定 |
 | [MH82S11](parts/MH82S11/MH82S11.md) | MH82S11 | 1024語×1ビットのバイポーラRAM | 機能掲載 | 未判定 |
 | [MH8400](parts/MH8400/MH8400.md) | 74x00 | 4回路2入力NANDゲート | 機能掲載 | Rare |
-| [MH8400S](parts/MH8400S/MH8400S.md) | 74x00 | 4回路2入力NANDゲート | 機能掲載 | Rare |
+| [MH8400S](parts/MH8400S/MH8400S.md) | 74x00 | 4回路2入力NANDゲート | 機能掲載 | SuperRare |
 | [MH8403](parts/MH8403/MH8403.md) | 74x03 | 4回路2入力NANDゲート（オープンコレクタ出力） | 機能掲載 | 未判定 |
 | [MH8403S](parts/MH8403S/MH8403S.md) | 74x03 | 4回路2入力NANDゲート（オープンコレクタ出力） | 機能掲載 | 未判定 |
-| [MH8404](parts/MH8404/MH8404.md) | 74x04 | 6回路NOTゲート / 6回路インバータ | 機能掲載 | Rare |
+| [MH8404](parts/MH8404/MH8404.md) | 74x04 | 6回路NOTゲート / 6回路インバータ | 機能掲載 | SuperRare |
 | [MH8404S](parts/MH8404S/MH8404S.md) | 74x04 | 6回路NOTゲート / 6回路インバータ | 機能掲載 | 未判定 |
 | [MH8405](parts/MH8405/MH8405.md) | 74x05 | 6回路オープンコレクタ・インバータ | 機能掲載 | 未判定 |
 | [MH8405S](parts/MH8405S/MH8405S.md) | 74x05 | 6回路オープンコレクタ・インバータ | 機能掲載 | 未判定 |
@@ -336,7 +336,7 @@
 | [MH8460S](parts/MH8460S/MH8460S.md) | 74x60 | 2回路4入力エキスパンダ | 機能掲載 | 未判定 |
 | [MH8472](parts/MH8472/MH8472.md) | 74x72 | マスタースレーブJKフリップフロップ | 機能掲載 | 未判定 |
 | [MH8472S](parts/MH8472S/MH8472S.md) | 74x72 | マスタースレーブJKフリップフロップ | 機能掲載 | 未判定 |
-| [MH8474](parts/MH8474/MH8474.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | 未判定 |
+| [MH8474](parts/MH8474/MH8474.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | Rare |
 | [MH8474S](parts/MH8474S/MH8474S.md) | 74x74 | 2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き） | 機能掲載 | 未判定 |
 | [MH8475](parts/MH8475/MH8475.md) | 74x75 | 4ビットバイスタブルラッチ | 機能掲載 | 未判定 |
 | [MH8475S](parts/MH8475S/MH8475S.md) | 74x75 | 4ビットバイスタブルラッチ | 機能掲載 | 未判定 |
@@ -382,7 +382,7 @@
 | [MHB1012](parts/MHB1012/MHB1012.md) | MHB1012 | 非同期シリアル送受信器（UART） | 機能掲載 | Rare |
 | [MHB1012A](parts/MHB1012A/MHB1012A.md) | MHB1012A | 非同期シリアル送受信器（UART） | 機能掲載 | 未判定 |
 | [MHB1012AC](parts/MHB1012AC/MHB1012AC.md) | MHB1012AC | 非同期シリアル送受信器（UART） | 機能掲載 | 未判定 |
-| [MHB1012C](parts/MHB1012C/MHB1012C.md) | MHB1012C | 非同期シリアル送受信器（UART） | 機能掲載 | 未判定 |
+| [MHB1012C](parts/MHB1012C/MHB1012C.md) | MHB1012C | 非同期シリアル送受信器（UART） | 機能掲載 | ManiacRare(SSR) |
 | [MHB1032](parts/MHB1032/MHB1032.md) | MHB1032 | 32ビットスタティックシフトレジスタ | 機能掲載 | 未判定 |
 | [MHB108](parts/MHB108/MHB108.md) | MHB108 | 10進カウンタ | 機能掲載 | 未判定 |
 | [MHB111](parts/MHB111/MHB111.md) | 74x10 | 3回路3入力NANDゲート | 二次情報 | 未判定 |
@@ -451,7 +451,7 @@
 | [MHB4555](parts/MHB4555/MHB4555.md) | 4555 | 2回路2→4デコーダ/デマルチプレクサ（選択出力がH） | 機能掲載 | 未判定 |
 | [MHB5085](parts/MHB5085/MHB5085.md) | MHB5085 | プッシュ電話用トーン送信器 | 機能掲載 | 未判定 |
 | [MHB5085A](parts/MHB5085A/MHB5085A.md) | MHB5085A | プッシュ電話用トーン送信器 | 機能掲載 | 未判定 |
-| [MHB5514](parts/MHB5514/MHB5514.md) | MHB5514 | 1024語×4ビットのCMOS SRAM | 機能掲載 | 未判定 |
+| [MHB5514](parts/MHB5514/MHB5514.md) | MHB5514 | 1024語×4ビットのCMOS SRAM | 機能掲載 | ManiacRare(SSR) |
 | [MHB5514/4](parts/MHB5514_4/MHB5514_4.md) | MHB5514/4 | 1024語×4ビットのCMOS SRAM | 機能掲載 | 未判定 |
 | [MHB576](parts/MHB576/MHB576.md) | MHB576 | 抵抗負荷用調光制御 | 機能掲載 | 未判定 |
 | [MHB5902](parts/MHB5902/MHB5902.md) | MHB5902 | 1024語×1ビットのCMOS SRAM | 機能掲載 | 未判定 |

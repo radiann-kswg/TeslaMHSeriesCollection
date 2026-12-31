@@ -41,6 +41,24 @@ def unique(items):
     return by_part
 
 
+def check_catalog_offer(part, proof):
+    """Match the shop's product path and local price to the exact TESLA part."""
+    source = urlsplit(proof["Source"])
+    key = re.escape(part.lower())
+    shops = {
+        "www.soucastka.cz": (rf"/{key}(?:-.*)?", "Kč"),
+        "www.kondik.cz": (rf"/io-{key}/", "Kč"),
+        "mkompleks.ru": (rf"/brand/product/{key}-\d+-[a-f0-9]+", "₽"),
+    }
+    if source.hostname not in shops and "PackageSource" not in proof:
+        return  # Legacy offers state the DIL package on the sales page.
+    path, currency = shops.get(source.hostname, ("", ""))
+    if (source.scheme != "https" or not currency or not proof.get("PackageSource")
+            or not re.fullmatch(path, source.path)
+            or not re.fullmatch(r"[1-9]\d* " + currency, proof.get("UnitPrice", ""))):
+        raise ValueError(f"{part}: check offer and catalog package")
+
+
 def validate(rows, books, evidence, external):
     parts = unique(rows)
     ratings = set(read("schemas/rarity.enum.json")["enum"]) | {""}
@@ -67,20 +85,25 @@ def validate(rows, books, evidence, external):
             raise ValueError(f"{part}: rarity evidence mismatch")
         if proof and not all(proof.get(k) for k in ("Source", "CheckedOnJST", "Reason")):
             raise ValueError(f"{part}: incomplete evidence")
-        if rating == "Rare":
+        if "PackageSource" in proof or rating in ("SuperRare", "ManiacRare(SSR)"):
+            if (status != "catalog-function" or proof.get("Package") != row["Package"]
+                    or proof.get("PackageSource") != urls[0]):
+                raise ValueError(f"{part}: check catalog package")
+        if rating in ("Rare", "SuperRare"):
             case = re.fullmatch(r"DIL-([1-9]\d*)", proof.get("Package", ""))
             if (not case or int(case[1]) != row.get("Pins", int(case[1]))
                     or not re.fullmatch(r">?[1-9]\d*", proof.get("DisplayedQuantity", ""))):
                 raise ValueError(f"{part}: check package and stock")
+            check_catalog_offer(part, proof)
+        if rating == "ManiacRare(SSR)":
             source = urlsplit(proof["Source"])
-            if source.hostname == "www.soucastka.cz" or "PackageSource" in proof:
-                # The manufacturer catalog supplies the package when the shop omits it.
-                if (source.scheme != "https" or source.hostname != "www.soucastka.cz"
-                        or source.path.split("-", 1)[0] != "/" + part.lower()
-                        or not re.fullmatch(r"[1-9]\d* Kč", proof.get("UnitPrice", ""))
-                        or status != "catalog-function" or proof["Package"] != row["Package"]
-                        or proof.get("PackageSource") != urls[0]):
-                    raise ValueError(f"{part}: check offer and catalog package")
+            other = urlsplit(proof.get("AdditionalSource", ""))
+            host = {"sold-out": "www.soucastka.cz", "closed-auction": "aukro.cz"}.get(proof.get("EvidenceType"))
+            if (not host or source.hostname != host or source.scheme != "https"
+                    or not re.search(rf"\b{re.escape(part.lower())}\b", source.path)
+                    or other.scheme != "https" or not other.hostname or other.hostname == host
+                    or "DisplayedQuantity" in proof):
+                raise ValueError(f"{part}: check unavailable listing and independent source")
         links = row["CompatiblePartNumbers"]
         other = row.get("ExternalNumbers", [])
         if len(set(links + other)) != len(links + other):
@@ -156,7 +179,10 @@ def rendered(rows, books, evidence):
             details.append("- [ALS ゲート図](../../../structures/patterns/README.md)")
         if part in evidence:
             proof = evidence[part]
-            details.extend(["", f"[{proof['CheckedOnJST']} の販売表示]({proof['Source']})　{proof['Reason']}"])
+            label = {"sold-out": "欠品表示", "closed-auction": "終了済み出品"}.get(proof.get("EvidenceType"), "販売表示")
+            details.extend(["", f"[{proof['CheckedOnJST']} の{label}]({proof['Source']})　{proof['Reason']}"])
+            if "AdditionalSource" in proof:
+                details.append(f"[別店の掲載]({proof['AdditionalSource']})")
         details.extend(["", "番号の一致だけではピン配置や電気的な互換性は確定できません。"])
         yield f"usage/parts/{slug}/{slug}.md", "\n".join(details) + "\n"
     for name, items in categories.items():

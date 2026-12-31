@@ -1,6 +1,14 @@
 # TESLA MH のレア度
 
-[567型番](../usage/index.md)のうち **138件を暫定 Rare、429件を未判定** としています。[公開根拠164件](rarity-evidence.json)に査定138件と初回調査時の保留26件を収録しています。
+[567型番](../usage/index.md)のうち **Rare 144件、SuperRare 3件、ManiacRare(SSR) 2件、未判定418件** です。[公開根拠174件](rarity-evidence.json)に暫定査定149件と既存の保留25件を収録しています。日付別の件数は調査時点のものです。
+
+## 2026-12-31 JST の再査定
+
+[TESLA の資料と販売条件を照合](../work-in-progress/2026-12-31_scarcity.md)し、[KONDIK](https://www.kondik.cz/io-mh74als20/) と [mkompleks.ru](https://mkompleks.ru/brand/tesla-i-) の販売表示で9品を Rare としました。MH74ALS20 は他店の重複行を除外しました。
+
+[MH54ALS40](https://www.soucastka.cz/mh54als40-tesla-io-dil?ItemIdx=628)、[MH8400S](https://www.soucastka.cz/mh8400s?ItemIdx=284)、[MH8404](https://www.soucastka.cz/mh8404?ItemIdx=296) は別日に再確認した単品表示が順に1、1、2個。専門店・個人市場を照合し、同一型番の小口販売先が限られるため Rare から SuperRare に変更しました。
+
+[MHB1012C の終了済み出品](https://aukro.cz/integrovany-obvod-tesla-mhb1012c-7007209211)と[専門店の掲載](https://www.hezkyden.cz/shop/tesla-periferni-obvody/)、[MHB5514 の欠品](https://www.soucastka.cz/neni-skladem-mhb5514?ItemIdx=2523)と[別店の掲載](https://www.hezkyden.cz/shop/tesla-pameti-ram/)を照合しました。型番を指定した調査でも単品を確保できる販売先を確認できず、両品を ManiacRare(SSR) としました。「–」は数量不明とし、欠品と区別しています。
 
 ## 2026-12-30 JST の調査
 

@@ -283,7 +283,7 @@
     "Category": "07_data_selectors_mux_demux",
     "Description": "8-input multiplexer",
     "Description_JP": "8入力マルチプレクサ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x151"
     ],

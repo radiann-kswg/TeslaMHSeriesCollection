@@ -812,7 +812,7 @@
     "Category": "05_flipflops_latches",
     "Description": "Dual D flip-flop, positive-edge-triggered, set and reset",
     "Description_JP": "2回路D型フリップフロップ（正論理エッジトリガ、セット・リセット付き）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x74"
     ],

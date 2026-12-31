@@ -1,6 +1,6 @@
 # MH74ALS38　4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）
 
-レア度 **未判定** · [型番一覧](../../index.md) · [番号別](../../checklist.md) · [査定](../../../docs/rarity.md)
+レア度 **Rare** · [型番一覧](../../index.md) · [番号別](../../checklist.md) · [査定](../../../docs/rarity.md)
 
 Quad 2-input NAND buffer/driver with open-collector outputs
 
@@ -13,5 +13,7 @@ Quad 2-input NAND buffer/driver with open-collector outputs
 ## 資料
 
 - [TESLA Katalog 5（1989）PDF 735頁](https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735)
+
+[2026-12-31 の販売表示](https://www.kondik.cz/io-mh74als38/)　KONDIKの単品表示 9 ks・9 Kč、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。
 
 番号の一致だけではピン配置や電気的な互換性は確定できません。

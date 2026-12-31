@@ -49,6 +49,27 @@ class CatalogTest(unittest.TestCase):
                 proof = {**evidence[part], field: bad}
                 validate(rows, books, {**evidence, part: proof}, {})
 
+    def test_new_offers_and_unavailable_parts(self):
+        from check_overview import MASTER, validate, unique
+        rows = read(MASTER)
+        books = read("datasheets/catalogs.json")
+        evidence = unique(read("docs/rarity-evidence.json"))
+        validate(rows, books, evidence, {})
+        for part, field, bad in [
+            ("MH74ALS20", "Source", "https://www.kondik.cz/io-mh74als200/"),
+            ("MH74ALS20", "UnitPrice", "9 ₽"),
+            ("MH54ALS30", "Source", evidence["MH54ALS20"]["Source"]),
+            ("MH54ALS30", "UnitPrice", "53 Kč"),
+            ("MH8404", "DisplayedQuantity", "0"),
+            ("MHB1012C", "EvidenceType", "sold-out"),
+            ("MHB5514", "AdditionalSource", ""),
+            ("MHB5514", "DisplayedQuantity", "1"),
+            ("MHB5514", "PackageSource", "unverified"),
+        ]:
+            with self.subTest(part=part, field=field), self.assertRaisesRegex(ValueError, part):
+                proof = {**evidence[part], field: bad}
+                validate(rows, books, {**evidence, part: proof}, {})
+
     def test_published_derived_files_match_master(self):
         subprocess.run([sys.executable, "scripts/check_overview.py"], cwd=ROOT, check=True)
         refs = read("overview/compatible_part_numbers.json")

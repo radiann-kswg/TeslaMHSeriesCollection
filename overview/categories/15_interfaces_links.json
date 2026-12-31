@@ -217,7 +217,7 @@
     "Category": "15_interfaces_links",
     "Description": "Universal asynchronous receiver/transmitter",
     "Description_JP": "非同期シリアル送受信器（UART）",
-    "Rarity": "",
+    "Rarity": "ManiacRare(SSR)",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-40",

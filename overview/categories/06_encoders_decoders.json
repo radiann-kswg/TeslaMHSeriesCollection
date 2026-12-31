@@ -184,7 +184,7 @@
     "Category": "06_encoders_decoders",
     "Description": "BCD to decimal decoder",
     "Description_JP": "BCD-10進デコーダ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x42"
     ],

@@ -388,7 +388,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Dual 4-input NAND buffer",
     "Description_JP": "2回路4入力NANDバッファ",
-    "Rarity": "Rare",
+    "Rarity": "SuperRare",
     "CompatiblePartNumbers": [
       "74x40"
     ],
@@ -943,7 +943,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Quad 2-input NAND buffer/driver with open-collector outputs",
     "Description_JP": "4回路2入力NANDバッファ/ドライバ（オープンコレクタ出力）",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x38"
     ],
@@ -1049,7 +1049,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Quad 2-input NAND buffer",
     "Description_JP": "4回路2入力NANDバッファ",
-    "Rarity": "",
+    "Rarity": "Rare",
     "CompatiblePartNumbers": [
       "74x37"
     ],
@@ -1157,7 +1157,7 @@
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter",
     "Description_JP": "6回路NOTゲート / 6回路インバータ",
-    "Rarity": "Rare",
+    "Rarity": "SuperRare",
     "CompatiblePartNumbers": [
       "74x04"
     ],

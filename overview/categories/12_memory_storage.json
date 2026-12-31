@@ -580,7 +580,7 @@
     "Category": "12_memory_storage",
     "Description": "1024 × 4 CMOS SRAM",
     "Description_JP": "1024語×4ビットのCMOS SRAM",
-    "Rarity": "",
+    "Rarity": "ManiacRare(SSR)",
     "CompatiblePartNumbers": [],
     "Manufacturer": "TESLA (Czechoslovakia)",
     "Package": "DIL-18",
