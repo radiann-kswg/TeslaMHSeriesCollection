@@ -1,6 +1,8 @@
 # TESLA MH のレア度
 
-[567型番](../usage/index.md)のうち **Rare 155件、SuperRare 3件、ManiacRare(SSR) 2件、未判定407件** です。[公開根拠181件](rarity-evidence.json)に暫定査定160件と既存の保留21件を収録しています。日付別の件数は調査時点のものです。
+世界的にほぼすべての人が入手できる場合は、在庫・価格・相場の制約で評価します。生産停止中または再入荷未定では N+・R+・SR+・UR を使います。一部の個人・法人しか入手できない場合は供給状態を問わず LU、世界的に誰も入手できない廃盤は XU です。根拠不足は保留します。[全件の再査定記録](../work-in-progress/2027-01-01_world-rarity.md)を参照してください。
+
+567型番。現行の保存値は未判定 407件、Rare 155件、SuperRare 3件、ManiacRare(SSR) 2件。以下の日付別の記録は各時点の結果です。
 
 ## 2027-01-01 JST の追記
 
@@ -26,8 +28,8 @@
 
 ## 再査定の目安
 
-[共通手順](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/rarity-appraisal.md)と[10区分](../schemas/rarity.enum.json)を使います。Tesla の評価単位は `PartNumber` です。他社互換品や同じ `LogicNumber` の流通を合算しません。
+[共通手順](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/rarity-appraisal.md)と[11区分](../schemas/rarity.enum.json)を使います。Tesla の評価単位は `PartNumber` です。他社互換品や同じ `LogicNumber` の流通を合算しません。
 
-- 国内通常流通を示せれば Normal、複数経路を調べても極めてまれな流通なら SuperRare を検討します。
+- 広域の個人向け供給と地域が限定される供給を区別します。
 - 例として [MH74S201E](https://www.hezkyden.cz/shop/tesla-pameti-ram/) は DIL-16 の表示5個です。1店の概数だけでは供給全体の希少性を確定できません。[MH3002](https://www.hezkyden.cz/shop/tesla-procesorove-obvody/) は別の出品もあり、[MHB192](https://www.soucastka.cz/mhb192?ItemIdx=68) にも別店の表示があります。日本向けの通常流通は未確認です。
-- 型番・外形の生産終了を確認した場合は Normal → Normal+、Rare → Abolition(R+)、SuperRare → Maniac(SR+) とします。旧版掲載、終息予定、店舗の在庫限りだけでは変更しません。
+- 生産停止中または再入荷未定なら N+・R+・SR+・UR 側を検討します。単なる欠品は除外します。
