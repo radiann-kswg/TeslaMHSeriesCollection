@@ -49,6 +49,17 @@ class CatalogTest(unittest.TestCase):
                 proof = {**evidence[part], field: bad}
                 validate(rows, books, {**evidence, part: proof}, {})
 
+    def test_catalog_backed_offer_without_price(self):
+        from check_overview import MASTER, validate, unique
+        rows = read(MASTER)
+        books = read("datasheets/catalogs.json")
+        evidence = unique(read("docs/rarity-evidence.json"))
+        part = "MHB4099"
+        self.assertNotIn("UnitPrice", evidence[part])
+        validate(rows, books, evidence, {})
+        proof = {key: value for key, value in evidence["MH5400S"].items() if key != "UnitPrice"}
+        validate(rows, books, {**evidence, "MH5400S": proof}, {})
+
     def test_new_offers_and_unavailable_parts(self):
         from check_overview import MASTER, validate, unique
         rows = read(MASTER)

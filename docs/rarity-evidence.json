@@ -1517,8 +1517,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
     "Reason": "KONDIK の単品表示 19 ks、TESLA 名義、外形表記 DIP14。DIL-14 はカタログの頁で照合。別店の DIL-16 表記は採らない。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb4032/",
-    "DisplayedQuantity": "19",
-    "UnitPrice": "9 Kč"
+    "DisplayedQuantity": "19"
   },
   {
     "PartNumber": "MHB4035",
@@ -1609,8 +1608,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
     "Reason": "KONDIK の単品表示 59 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb4099/",
-    "DisplayedQuantity": "59",
-    "UnitPrice": "12 Kč"
+    "DisplayedQuantity": "59"
   },
   {
     "PartNumber": "MHB4116C",
@@ -1629,8 +1627,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=739",
     "Reason": "KONDIK の単品表示 32 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb4503/",
-    "DisplayedQuantity": "32",
-    "UnitPrice": "15 Kč"
+    "DisplayedQuantity": "32"
   },
   {
     "PartNumber": "MHB4518",
@@ -1649,8 +1646,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=738",
     "Reason": "KONDIK の単品表示 55 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb4555/",
-    "DisplayedQuantity": "55",
-    "UnitPrice": "12 Kč"
+    "DisplayedQuantity": "55"
   },
   {
     "PartNumber": "MHB5514",
@@ -1671,8 +1667,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
     "Reason": "KONDIK の単品表示 21 ks、TESLA 名義、外形表記 DIP16。DIL-16 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb5902/",
-    "DisplayedQuantity": "21",
-    "UnitPrice": "18 Kč"
+    "DisplayedQuantity": "21"
   },
   {
     "PartNumber": "MHB8035",
@@ -1736,8 +1731,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
     "Reason": "KONDIK の単品表示 3 ks、TESLA 名義、外形表記 DIP18。DIL-18 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb9110/",
-    "DisplayedQuantity": "3",
-    "UnitPrice": "18 Kč"
+    "DisplayedQuantity": "3"
   },
   {
     "PartNumber": "MHB9200",
@@ -1756,8 +1750,7 @@
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=744",
     "Reason": "KONDIK の単品表示 23 ks、TESLA 名義、外形表記 DIP14。DIL-14 はカタログの頁で照合。暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mhb9500/",
-    "DisplayedQuantity": "23",
-    "UnitPrice": "18 Kč"
+    "DisplayedQuantity": "23"
   },
   {
     "PartNumber": "MHC1504",
