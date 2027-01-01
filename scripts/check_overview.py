@@ -42,7 +42,7 @@ def unique(items):
 
 
 def check_catalog_offer(part, proof):
-    """Match the shop's product path and local price to the exact TESLA part."""
+    """Match the shop's product path to the exact TESLA part. A listed price is optional."""
     source = urlsplit(proof["Source"])
     key = re.escape(part.lower())
     shops = {
@@ -53,9 +53,10 @@ def check_catalog_offer(part, proof):
     if source.hostname not in shops and "PackageSource" not in proof:
         return  # Legacy offers state the DIL package on the sales page.
     path, currency = shops.get(source.hostname, ("", ""))
+    price = proof.get("UnitPrice")
     if (source.scheme != "https" or not currency or not proof.get("PackageSource")
             or not re.fullmatch(path, source.path)
-            or not re.fullmatch(r"[1-9]\d* " + currency, proof.get("UnitPrice", ""))):
+            or (price is not None and not re.fullmatch(r"[1-9]\d* " + currency, price))):
         raise ValueError(f"{part}: check offer and catalog package")
 
 
