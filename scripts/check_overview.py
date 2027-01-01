@@ -91,7 +91,9 @@ def validate(rows, books, evidence, external):
             if (status != "catalog-function" or proof.get("Package") != row["Package"]
                     or proof.get("PackageSource") != urls[0]):
                 raise ValueError(f"{part}: check catalog package")
-        if rating in ("Rare", "SuperRare"):
+        if rating == "LegendaryNerd(LU)" and not proof.get("RouteSource", "").startswith("https://"):
+            raise ValueError(f"{part}: missing route evidence")
+        if rating in ("Rare", "SuperRare", "LegendaryNerd(LU)"):
             case = re.fullmatch(r"DIL-([1-9]\d*)", proof.get("Package", ""))
             if (not case or int(case[1]) != row.get("Pins", int(case[1]))
                     or not re.fullmatch(r">?[1-9]\d*", proof.get("DisplayedQuantity", ""))):
