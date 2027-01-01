@@ -36,29 +36,30 @@ class CatalogTest(unittest.TestCase):
             with self.subTest(field=field), self.assertRaisesRegex(ValueError, "MH74ALS00"):
                 validate(rows, books, proof, {})
 
-    def test_catalog_backed_offer_requires_matching_part_price_and_stock(self):
+    def test_catalog_backed_offer_requires_matching_part_and_stock(self):
         from check_overview import MASTER, validate, unique
         rows = read(MASTER)
         books = read("datasheets/catalogs.json")
         evidence = unique(read("docs/rarity-evidence.json"))
         part = "MH5400S"
-        for field, bad in [("DisplayedQuantity", "0"), ("UnitPrice", "0 Kč"),
+        for field, bad in [("DisplayedQuantity", "0"),
                            ("Package", "DIL-16"), ("PackageSource", "unverified"),
                            ("Source", "https://www.soucastka.cz/mh5404s")]:
             with self.subTest(field=field), self.assertRaisesRegex(ValueError, part):
                 proof = {**evidence[part], field: bad}
                 validate(rows, books, {**evidence, part: proof}, {})
 
-    def test_catalog_backed_offer_without_price(self):
+    def test_shop_prices_are_not_published(self):
         from check_overview import MASTER, validate, unique
         rows = read(MASTER)
         books = read("datasheets/catalogs.json")
         evidence = unique(read("docs/rarity-evidence.json"))
-        part = "MHB4099"
-        self.assertNotIn("UnitPrice", evidence[part])
         validate(rows, books, evidence, {})
-        proof = {key: value for key, value in evidence["MH5400S"].items() if key != "UnitPrice"}
-        validate(rows, books, {**evidence, "MH5400S": proof}, {})
+        part = "MH5400S"
+        for field, bad in [("UnitPrice", "35 Kč"), ("Reason", "単品1個・35 Kč。"),
+                           ("Reason", "小売単価 41 ₽・19個の表示。")]:
+            with self.subTest(field=field, bad=bad), self.assertRaisesRegex(ValueError, part):
+                validate(rows, books, {**evidence, part: {**evidence[part], field: bad}}, {})
 
     def test_new_offers_and_unavailable_parts(self):
         from check_overview import MASTER, validate, unique
@@ -68,9 +69,7 @@ class CatalogTest(unittest.TestCase):
         validate(rows, books, evidence, {})
         for part, field, bad in [
             ("MH74ALS20", "Source", "https://www.kondik.cz/io-mh74als200/"),
-            ("MH74ALS20", "UnitPrice", "9 ₽"),
             ("MH54ALS30", "Source", evidence["MH54ALS20"]["Source"]),
-            ("MH54ALS30", "UnitPrice", "53 Kč"),
             ("MH8404", "DisplayedQuantity", "0"),
             ("MHB1012C", "EvidenceType", "sold-out"),
             ("MHB5514", "AdditionalSource", ""),

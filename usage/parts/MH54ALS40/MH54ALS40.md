@@ -14,6 +14,6 @@ Dual 4-input NAND buffer
 
 - [TESLA Katalog 5（1989）PDF 735頁](https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735)
 
-[2026-12-31 の販売表示](https://www.soucastka.cz/mh54als40-tesla-io-dil?ItemIdx=628)　単品1個・45 Kč。検索抜粋では同一店の時点違いに2個・4個表示もある。別店のDIL-14は数量「–」。54ALS38や74ALS40を除外。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。
+[2026-12-31 の販売表示](https://www.soucastka.cz/mh54als40-tesla-io-dil?ItemIdx=628)　単品1個。検索抜粋では同一店の時点違いに2個・4個表示もある。別店のDIL-14は数量「–」。54ALS38や74ALS40を除外。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。
 
 番号の一致だけではピン配置や電気的な互換性は確定できません。
