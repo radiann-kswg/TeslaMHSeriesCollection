@@ -16,6 +16,6 @@ Dual 4-input NAND gate
 - [TESLA Katalog 5（1989）PDF 735頁](https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735)
 - [ALS ゲート図](../../../structures/patterns/README.md)
 
-[2026-12-31 の販売表示](https://www.kondik.cz/io-mh74als20/)　KONDIKの単品表示 74 ks・9 Kč、TESLA名義。DIL-14 はカタログで照合。別店 Hezký den の重複行は使わず。 暫定評価。実在庫・日本配送は未確認。
+[2026-12-31 の販売表示](https://www.kondik.cz/io-mh74als20/)　KONDIKの単品表示 74 ks、TESLA名義。DIL-14 はカタログで照合。別店 Hezký den の重複行は使わず。 暫定評価。実在庫・日本配送は未確認。
 
 番号の一致だけではピン配置や電気的な互換性は確定できません。

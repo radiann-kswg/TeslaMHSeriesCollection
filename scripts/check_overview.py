@@ -11,6 +11,7 @@ MASTER = "overview/tesla_mh_series_ic_overview.json"
 COLLECTIONS = {"7400_series_ic_overview.json": "7400SeriesCollection",
                "4000_series_ic_overview.json": "4000SeriesCollection",
                "various_dip_series_ic_overview.json": "VariousDIPSeriesCollection"}
+PRICE = r"\d\s*(?:Kč|CZK|₽|EUR|USD|[$€¥])"  # 販売店の表示価格は公開根拠に載せない
 STATUS = {"catalog-function": "機能掲載", "catalog-number": "番号掲載",
           "planned": "計画", "preliminary": "予備資料", "announcement": "予告",
           "grouped": "併記", "research-lead": "二次情報"}
@@ -42,21 +43,19 @@ def unique(items):
 
 
 def check_catalog_offer(part, proof):
-    """Match the shop's product path to the exact TESLA part. A listed price is optional."""
+    """Match the shop's product path to the exact TESLA part."""
     source = urlsplit(proof["Source"])
     key = re.escape(part.lower())
     shops = {
-        "www.soucastka.cz": (rf"/{key}(?:-.*)?", "Kč"),
-        "www.kondik.cz": (rf"/io-{key}/", "Kč"),
-        "mkompleks.ru": (rf"/brand/product/{key}-\d+-[a-f0-9]+", "₽"),
+        "www.soucastka.cz": rf"/{key}(?:-.*)?",
+        "www.kondik.cz": rf"/io-{key}/",
+        "mkompleks.ru": rf"/brand/product/{key}-\d+-[a-f0-9]+",
     }
     if source.hostname not in shops and "PackageSource" not in proof:
         return  # Legacy offers state the DIL package on the sales page.
-    path, currency = shops.get(source.hostname, ("", ""))
-    price = proof.get("UnitPrice")
-    if (source.scheme != "https" or not currency or not proof.get("PackageSource")
-            or not re.fullmatch(path, source.path)
-            or (price is not None and not re.fullmatch(r"[1-9]\d* " + currency, price))):
+    path = shops.get(source.hostname)
+    if (source.scheme != "https" or not path or not proof.get("PackageSource")
+            or not re.fullmatch(path, source.path)):
         raise ValueError(f"{part}: check offer and catalog package")
 
 
@@ -86,6 +85,8 @@ def validate(rows, books, evidence, external):
             raise ValueError(f"{part}: rarity evidence mismatch")
         if proof and not all(proof.get(k) for k in ("Source", "CheckedOnJST", "Reason")):
             raise ValueError(f"{part}: incomplete evidence")
+        if "UnitPrice" in proof or re.search(PRICE, proof.get("Reason", "")):
+            raise ValueError(f"{part}: shop prices are not published")
         if "PackageSource" in proof or rating in ("SuperRare", "ManiacRare(SSR)"):
             if (status != "catalog-function" or proof.get("Package") != row["Package"]
                     or proof.get("PackageSource") != urls[0]):

@@ -14,6 +14,6 @@ Quad 2-input NAND buffer/driver with open-collector outputs
 
 - [TESLA Katalog 5（1989）PDF 735頁](https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735)
 
-[2026-12-31 の販売表示](https://www.kondik.cz/io-mh74als38/)　KONDIKの単品表示 9 ks・9 Kč、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。
+[2026-12-31 の販売表示](https://www.kondik.cz/io-mh74als38/)　KONDIKの単品表示 9 ks、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。
 
 番号の一致だけではピン配置や電気的な互換性は確定できません。

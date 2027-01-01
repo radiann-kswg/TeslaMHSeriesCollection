@@ -133,7 +133,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "5",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -153,7 +152,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "2",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -164,7 +162,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
     "DisplayedQuantity": "50",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -175,7 +172,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "140",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -186,7 +182,6 @@
     "Package": "DIL-24",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "3",
-    "UnitPrice": "50 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -197,7 +192,6 @@
     "Package": "DIL-24",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "19",
-    "UnitPrice": "60 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -208,7 +202,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "41",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -219,7 +212,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "1",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -230,7 +222,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
     "DisplayedQuantity": "10",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -248,10 +239,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
-    "Reason": "mkompleks.ru のTesla欄に小売単価 41 ₽・19個の表示。DIL-16 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "mkompleks.ru のTesla欄に19個の表示。DIL-16 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://mkompleks.ru/brand/product/mh5442s-4-46b7991405444c4ee92a4ddd70f2f498",
-    "DisplayedQuantity": "19",
-    "UnitPrice": "41 ₽"
+    "DisplayedQuantity": "19"
   },
   {
     "PartNumber": "MH5490A",
@@ -261,7 +251,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "1",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -272,7 +261,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "4",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -283,7 +271,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "4",
-    "UnitPrice": "25 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -294,7 +281,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "4",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -305,7 +291,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "12",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -316,7 +301,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "240",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -327,7 +311,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
     "DisplayedQuantity": "8",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -336,10 +319,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=195",
-    "Reason": "mkompleks.ru のTesla欄に小売単価 53 ₽・570個の表示。DIL-14 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "mkompleks.ru のTesla欄に570個の表示。DIL-14 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://mkompleks.ru/brand/product/mh54als20-4-5bd0a127f39cc5f798cc8e3235dd30b3",
-    "DisplayedQuantity": "570",
-    "UnitPrice": "53 ₽"
+    "DisplayedQuantity": "570"
   },
   {
     "PartNumber": "MH54ALS30",
@@ -347,10 +329,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
-    "Reason": "mkompleks.ru のTesla欄に小売単価 53 ₽・973個の表示。DIL-14 は資料で照合。KONDIKは欠品。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "mkompleks.ru のTesla欄に973個の表示。DIL-14 は資料で照合。KONDIKは欠品。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://mkompleks.ru/brand/product/mh54als30-4-ab2a6f370fe930e7d0b226f4e4507ea6",
-    "DisplayedQuantity": "973",
-    "UnitPrice": "53 ₽"
+    "DisplayedQuantity": "973"
   },
   {
     "PartNumber": "MH54ALS38",
@@ -360,7 +341,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "2",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -369,10 +349,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
-    "Reason": "単品1個・45 Kč。検索抜粋では同一店の時点違いに2個・4個表示もある。別店のDIL-14は数量「–」。54ALS38や74ALS40を除外。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "単品1個。検索抜粋では同一店の時点違いに2個・4個表示もある。別店のDIL-14は数量「–」。54ALS38や74ALS40を除外。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.soucastka.cz/mh54als40-tesla-io-dil?ItemIdx=628",
-    "DisplayedQuantity": "1",
-    "UnitPrice": "45 Kč"
+    "DisplayedQuantity": "1"
   },
   {
     "PartNumber": "MH54ALS86",
@@ -382,7 +361,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=206",
     "DisplayedQuantity": "43",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -393,7 +371,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
     "DisplayedQuantity": "11525",
-    "UnitPrice": "25 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -404,7 +381,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
     "DisplayedQuantity": "80",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -415,7 +391,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
     "DisplayedQuantity": "3",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -444,7 +419,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "2",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -464,7 +438,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "33",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -502,7 +475,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "23",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -522,7 +494,6 @@
     "Package": "DIL-24",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "80",
-    "UnitPrice": "40 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -542,7 +513,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
     "DisplayedQuantity": "30",
-    "UnitPrice": "60 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -553,7 +523,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=731",
     "DisplayedQuantity": "2",
-    "UnitPrice": "60 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -645,7 +614,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
     "DisplayedQuantity": "6",
-    "UnitPrice": "25 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -800,7 +768,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "27",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -811,7 +778,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "2",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -822,7 +788,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=193",
     "DisplayedQuantity": "1",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -833,7 +798,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=221",
     "DisplayedQuantity": "6",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -842,10 +806,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
-    "Reason": "KONDIKの単品表示 14 ks・15 Kč、TESLA名義。DIL-16 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "KONDIKの単品表示 14 ks、TESLA名義。DIL-16 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mh74als151/",
-    "DisplayedQuantity": "14",
-    "UnitPrice": "15 Kč"
+    "DisplayedQuantity": "14"
   },
   {
     "PartNumber": "MH74ALS153",
@@ -855,7 +818,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
     "DisplayedQuantity": "2",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -866,7 +828,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "18",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -877,7 +838,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "7",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -888,7 +848,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=736",
     "DisplayedQuantity": "4",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -897,10 +856,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=195",
-    "Reason": "KONDIKの単品表示 74 ks・9 Kč、TESLA名義。DIL-14 はカタログで照合。別店 Hezký den の重複行は使わず。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "KONDIKの単品表示 74 ks、TESLA名義。DIL-14 はカタログで照合。別店 Hezký den の重複行は使わず。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mh74als20/",
-    "DisplayedQuantity": "74",
-    "UnitPrice": "9 Kč"
+    "DisplayedQuantity": "74"
   },
   {
     "PartNumber": "MH74ALS30",
@@ -919,7 +877,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
     "DisplayedQuantity": "2",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -928,10 +885,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=735",
-    "Reason": "KONDIKの単品表示 9 ks・9 Kč、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "KONDIKの単品表示 9 ks、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mh74als38/",
-    "DisplayedQuantity": "9",
-    "UnitPrice": "9 Kč"
+    "DisplayedQuantity": "9"
   },
   {
     "PartNumber": "MH74ALS40",
@@ -959,7 +915,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=206",
     "DisplayedQuantity": "4",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1067,10 +1022,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
-    "Reason": "mkompleks.ru のTesla欄に小売単価 36 ₽・1000個の表示。DIL-14 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "mkompleks.ru のTesla欄に1000個の表示。DIL-14 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://mkompleks.ru/brand/product/mh74s37s-4-561e234411cfdf6880af6eb45057da57",
-    "DisplayedQuantity": "1000",
-    "UnitPrice": "36 ₽"
+    "DisplayedQuantity": "1000"
   },
   {
     "PartNumber": "MH74S51",
@@ -1105,10 +1059,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=734",
-    "Reason": "mkompleks.ru のTesla欄に小売単価 46 ₽・100個の表示。DIL-14 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "mkompleks.ru のTesla欄に100個の表示。DIL-14 は資料で照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://mkompleks.ru/brand/product/mh74s64s-4-434524bcb6d990464ad4bb1ea2549d91",
-    "DisplayedQuantity": "100",
-    "UnitPrice": "46 ₽"
+    "DisplayedQuantity": "100"
   },
   {
     "PartNumber": "MH74S74",
@@ -1118,7 +1071,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
     "DisplayedQuantity": "9",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1147,7 +1099,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
     "DisplayedQuantity": "2",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。長期保管・要試験の表示あり。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1156,10 +1107,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
-    "Reason": "単品1個・35 Kč、長期保管・要試験。別店DIL-14は数量「–」。Jotrinの他製品欄は販売の証拠に含めず、MH8400も区別。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "単品1個、長期保管・要試験。別店DIL-14は数量「–」。Jotrinの他製品欄は販売の証拠に含めず、MH8400も区別。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.soucastka.cz/mh8400s?ItemIdx=284",
-    "DisplayedQuantity": "1",
-    "UnitPrice": "35 Kč"
+    "DisplayedQuantity": "1"
   },
   {
     "PartNumber": "MH8404",
@@ -1167,10 +1117,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
-    "Reason": "単品2個・35 Kč。販売ページの複数の検索ヒットは同一店。MH8404S・MH7404などを除き、ほかの小口販売先は確認できず。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "単品2個。販売ページの複数の検索ヒットは同一店。MH8404S・MH7404などを除き、ほかの小口販売先は確認できず。 専門店・個人市場の横断照合で小口の経路が限定的。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.soucastka.cz/mh8404?ItemIdx=296",
-    "DisplayedQuantity": "2",
-    "UnitPrice": "35 Kč"
+    "DisplayedQuantity": "2"
   },
   {
     "PartNumber": "MH84150",
@@ -1216,7 +1165,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
     "DisplayedQuantity": "51",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1227,7 +1175,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=729",
     "DisplayedQuantity": "6",
-    "UnitPrice": "35 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1283,7 +1230,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=732",
     "DisplayedQuantity": "1",
-    "UnitPrice": "30 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1292,10 +1238,9 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=730",
-    "Reason": "KONDIKの単品表示 25 ks・6 Kč、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "KONDIKの単品表示 25 ks、TESLA名義。DIL-14 はカタログで照合。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://www.kondik.cz/io-mh8474/",
-    "DisplayedQuantity": "25",
-    "UnitPrice": "6 Kč"
+    "DisplayedQuantity": "25"
   },
   {
     "PartNumber": "MH84S00",
@@ -1305,7 +1250,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
     "DisplayedQuantity": "3",
-    "UnitPrice": "25 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1316,7 +1260,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
     "DisplayedQuantity": "11",
-    "UnitPrice": "20 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1327,7 +1270,6 @@
     "Package": "DIL-14",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=733",
     "DisplayedQuantity": "3",
-    "UnitPrice": "20 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1338,7 +1280,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
     "DisplayedQuantity": "50",
-    "UnitPrice": "98 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1349,7 +1290,6 @@
     "Package": "DIL-16",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=742",
     "DisplayedQuantity": "2",
-    "UnitPrice": "98 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1367,7 +1307,7 @@
     "CheckedOnJST": "2026-12-31",
     "Package": "DIL-40",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=296",
-    "Reason": "DIL-40。Aukro に2022年3月29日終了の落札例（240 Kč）、専門店は数量「–」。基板搭載品と無印は別に扱い、現在の単品流通を裏付けられず。 暫定評価。実在庫・日本配送は未確認。",
+    "Reason": "DIL-40。Aukro に2022年3月29日終了の落札例、専門店は数量「–」。基板搭載品と無印は別に扱い、現在の単品流通を裏付けられず。 暫定評価。実在庫・日本配送は未確認。",
     "Source": "https://aukro.cz/integrovany-obvod-tesla-mhb1012c-7007209211",
     "AdditionalSource": "https://www.hezkyden.cz/shop/tesla-periferni-obvody/",
     "EvidenceType": "closed-auction"
@@ -1389,7 +1329,6 @@
     "Package": "DIL-24",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=725",
     "DisplayedQuantity": "5",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   },
   {
@@ -1760,7 +1699,6 @@
     "Package": "DIL-24",
     "PackageSource": "https://teslakatalog.cz/download/tesla_katalog_5_1989_bw.pdf#page=725",
     "DisplayedQuantity": "600",
-    "UnitPrice": "45 Kč",
     "Reason": "TESLA の型番とメーカー、販売単価、数量を確認。外形はカタログに基づく。海外専門店での暫定評価。実在庫・日本配送は未確認。"
   }
 ]
