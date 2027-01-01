@@ -13,6 +13,12 @@ def read(name):
 
 
 class CatalogTest(unittest.TestCase):
+    def test_top_grades(self):
+        schema = read("schemas/rarity.enum.json")
+        grades = dict(zip(schema["x-enumNames"], schema["enum"], strict=True))
+        self.assertEqual(grades["Archived"], "Archived(XU)")
+        self.assertEqual(grades["LegendaryNerd"], "LegendaryNerd(LU)")
+
     def test_number_families_and_original_spelling(self):
         rows = {r["PartNumber"]: r for r in read("overview/tesla_mh_series_ic_overview.json")}
         for part, key in [("MH74S03S", "74x03"), ("MH7403S", "74x03"),
